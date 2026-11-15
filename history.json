@@ -572,5 +572,19 @@
     "branchCoverage": 30.8,
     "coveredBranches": 28847,
     "totalBranches": 93564
+  },
+  {
+    "generatedAt": "2026-11-15T09:21:56.079Z",
+    "coverageDate": "11/15/2026 - 09:15:01 - 11/15/2026 - 09:20:40",
+    "parser": "MultiReport (2x Cobertura)",
+    "assemblies": 5,
+    "classes": 3289,
+    "files": 2199,
+    "lineCoverage": 8.5,
+    "coveredLines": 60991,
+    "coverableLines": 714797,
+    "branchCoverage": 30.8,
+    "coveredBranches": 28848,
+    "totalBranches": 93564
   }
 ]
