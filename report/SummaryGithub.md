@@ -3,20 +3,20 @@
 
 |||
 |:---|:---|
-| Generated on: | 11/15/2026 - 09:21:10 |
-| Coverage date: | 11/15/2026 - 09:15:01 - 11/15/2026 - 09:20:40 |
+| Generated on: | 11/16/2026 - 09:41:09 |
+| Coverage date: | 11/16/2026 - 09:31:15 - 11/16/2026 - 09:40:44 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
-| Classes: | 3289 |
-| Files: | 2199 |
-| **Line coverage:** | 8.5% (60991 of 714797) |
-| Covered lines: | 60991 |
-| Uncovered lines: | 653806 |
-| Coverable lines: | 714797 |
-| Total lines: | 898434 |
-| **Branch coverage:** | 30.8% (28848 of 93564) |
-| Covered branches: | 28848 |
-| Total branches: | 93564 |
+| Classes: | 3300 |
+| Files: | 2204 |
+| **Line coverage:** | 8.5% (61461 of 715411) |
+| Covered lines: | 61461 |
+| Uncovered lines: | 653950 |
+| Coverable lines: | 715411 |
+| Total lines: | 898910 |
+| **Branch coverage:** | 31% (29138 of 93964) |
+| Covered branches: | 29138 |
+| Total branches: | 93964 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
 </details>
@@ -280,11 +280,11 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>FD1EB2003989FAC7<br/>9BE6464720841C72544341B3094C7BE296B61D2524CC4E18A__NumericTag_0|79.6%|70.5%|
 
 </details>
-<details><summary>OzonOrdersWeb - 25.8%</summary>
+<details><summary>OzonOrdersWeb - 25.9%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonOrdersWeb**|**25.8%**|**18.6%**|
+|**OzonOrdersWeb**|**25.9%**|**18.6%**|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views__ViewStart|0%||
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Details|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Index|0%|0%|
@@ -1186,7 +1186,7 @@
 |OzonOrdersWeb.Extensions.IdentityExtensions|86.9%|100%|
 |OzonOrdersWeb.Extensions.LocalRedirectUrlEncoder|100%||
 |OzonOrdersWeb.Extensions.MiddlewareExtensions|0%||
-|OzonOrdersWeb.Extensions.PartnerOfficeExtensions|1.8%|0%|
+|OzonOrdersWeb.Extensions.PartnerOfficeExtensions|1.7%|0%|
 |OzonOrdersWeb.Extensions.RepositoryExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.RuntimeSettingsConfigurationExtensions|0%||
 |OzonOrdersWeb.Extensions.SecurityExtensions|0%|0%|
@@ -1512,7 +1512,7 @@
 |OzonOrdersWeb.WebServices.Orders.OrdersStatusSyncHealthStore|94.1%|91.6%|
 |OzonOrdersWeb.WebServices.Orders.OrderSupplierStateInfoService|88.5%|36.9%|
 |OzonOrdersWeb.WebServices.OrderSearch.OrderSearchDriftPrometheusReporter|0%||
-|OzonOrdersWeb.WebServices.Partners.PartnerActionResult|62.5%||
+|OzonOrdersWeb.WebServices.Partners.PartnerActionResult|87.5%||
 |OzonOrdersWeb.WebServices.Partners.PartnerActionResult`1|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerAuditGridRow|41.6%||
 |OzonOrdersWeb.WebServices.Partners.PartnerCountryOption|0%||
@@ -1523,8 +1523,13 @@
 |OzonOrdersWeb.WebServices.Partners.PartnerGridRows|82.7%|64.2%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOneCWarehouses|100%|90%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService|24.4%|18.7%|
+|OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService|86.4%|65.3%|
+|OzonOrdersWeb.WebServices.Partners.PartnerOzonAssembly|0%|0%|
+|OzonOrdersWeb.WebServices.Partners.PartnerOzonAssemblyResult|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerPrintedLabel|0%||
 |OzonOrdersWeb.WebServices.Partners.PartnerShipRequirements|0%||
+|OzonOrdersWeb.WebServices.Partners.PartnerStatusChange|100%||
+|OzonOrdersWeb.WebServices.Partners.PartnerStatusNotifier|0%|0%|
 |OzonOrdersWeb.WebServices.Sidebar.NavigationPageRow|58.3%||
 |OzonOrdersWeb.WebServices.Sidebar.NavigationPageRows|100%|94.4%|
 |OzonOrdersWeb.WebServices.Sidebar.SidebarNavigationCatalog|100%|100%|
@@ -1859,11 +1864,11 @@
 |OzonRepositories.Utils.TransactionHelper|83.6%|75%|
 
 </details>
-<details><summary>Services - 52.2%</summary>
+<details><summary>Services - 52.5%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Services**|**52.2%**|**45.9%**|
+|**Services**|**52.5%**|**46.2%**|
 |AppRepository.ApiServices.OzonApi.Filters.Chat|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatFilter|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatHistoryRequest|0%||
@@ -3129,18 +3134,21 @@
 |Services.PartnerServices.PartnerManagementService|86.3%|77.9%|
 |Services.PartnerServices.PartnerOfficeOptions|100%||
 |Services.PartnerServices.PartnerOpResult`1|100%||
-|Services.PartnerServices.PartnerOrderDetailsDto|37.5%||
+|Services.PartnerServices.PartnerOrderDetailsDto|50%||
 |Services.PartnerServices.PartnerOrderFilters|100%||
 |Services.PartnerServices.PartnerOrderListItemDto|100%||
 |Services.PartnerServices.PartnerOrderQuery|100%||
 |Services.PartnerServices.PartnerOrderScope|95.8%|79.6%|
-|Services.PartnerServices.PartnerOrdersService|100%|75%|
+|Services.PartnerServices.PartnerOrdersRevision|100%||
+|Services.PartnerServices.PartnerOrdersService|100%|84.6%|
+|Services.PartnerServices.PartnerOrderStatusRules|93.7%|85%|
 |Services.PartnerServices.PartnerOrderSuggestion|100%||
 |Services.PartnerServices.PartnerPage`1|100%||
 |Services.PartnerServices.PartnerPermissionService|100%||
 |Services.PartnerServices.PartnerRuleConditionDto|100%||
 |Services.PartnerServices.PartnerRuleDto|100%||
 |Services.PartnerServices.PartnerRulesPreview|100%||
+|Services.PartnerServices.PartnerWording|88.8%|75%|
 |Services.PartnerServices.UpdatePartnerRequest|100%||
 |Services.PriceСlculationServices.CurrencyRateFetcher|0%|0%|
 |Services.PriceСlculationServices.OrderPriceCalculationException|100%||
@@ -3172,7 +3180,7 @@
 |Services.SearchServices.OrderSearch.OrderSearchSyncService|88.6%|79.4%|
 |Services.SignalRServices.JobProgressHub|0%|0%|
 |Services.SignalRServices.NotificationHub|0%|0%|
-|Services.SignalRServices.NotificationService|47.8%|50%|
+|Services.SignalRServices.NotificationService|52.1%|50%|
 |Services.SignalRServices.OrderHistoryHub|0%|0%|
 |Services.SignalRServices.UserSessionInfo|0%||
 |Services.StockSyncServices.GoogleServiceAccountOptions|100%||
@@ -3265,7 +3273,7 @@
 |SlqStudio.Application.Services.EmailService.Models.SmtpSettings|0%||
 |StockItemForUpdate|0%||
 |SupplierResponse|75%||
-|System.Text.RegularExpressions.Generated|46.3%|40.2%|
+|System.Text.RegularExpressions.Generated|47.1%|41.1%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__AppStatusRegex_16|74.6%|67.7%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__ArticleRegex_18|20.8%|15.9%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__BarcodeRegex_51|85.7%|66.6%|
@@ -3280,6 +3288,7 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__DeliveryNameRegex_27|15.2%|11.3%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__DeliveryProviderRegex_25|16.4%|11.1%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__DocumentDateRegex_47|79.8%|59.2%|
+|System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__ExtraSpaces_61|58.1%|54.1%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__FieldChangedNameRegex_37|11.9%|5.9%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__FieldChangedToValueRegex<br/>_38|22.4%|16.2%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__ForArticleRegex_2|91%|90%|
@@ -3293,7 +3302,7 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__MinQuantityRegex_9|16.3%|13.2%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__MoneyRegex_49|85.3%|77.2%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__NaKlienteRegex_22|71.1%|63.7%|
-|System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__NonAlnum_60|100%|100%|
+|System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__NonAlnum_63|100%|100%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__NonAlphanumeric_57|100%|100%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__OfferKeyPattern_56|86.9%|71.4%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__OrderIdHashRegex_6|0%|0%|
@@ -3313,8 +3322,10 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__RussianDateRegex_52|91.6%|92.3%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__Shape_59|95.5%|87%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__ShipmentNumberRegex_4|0%|0%|
+|System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__SpaceBeforePunctuation_6<br/>2|80.7%|85.7%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__SquashSuffix_54|75.5%|60.8%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__StatusNameRegex_41|87%|80.7%|
+|System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__StudioMention_60|88.6%|89.3%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__SupplierNameRegex_40|86.2%|80.1%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__SupplierOrderNumberRegex<br/>_5|0%|0%|
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>F3AFAE55489EF7DD<br/>D329F6F5E314E5C94BC0ED740169416BF024C1E9D6E7F4560__SupplierRegex_13|53.6%|52.5%|
