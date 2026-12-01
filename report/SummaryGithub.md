@@ -3,30 +3,30 @@
 
 |||
 |:---|:---|
-| Generated on: | 11/16/2026 - 09:41:09 |
-| Coverage date: | 11/16/2026 - 09:31:15 - 11/16/2026 - 09:40:44 |
+| Generated on: | 12/01/2026 - 19:23:44 |
+| Coverage date: | 12/01/2026 - 19:13:53 - 12/01/2026 - 19:23:15 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
-| Classes: | 3300 |
-| Files: | 2204 |
-| **Line coverage:** | 8.5% (61461 of 715411) |
-| Covered lines: | 61461 |
-| Uncovered lines: | 653950 |
-| Coverable lines: | 715411 |
-| Total lines: | 898910 |
-| **Branch coverage:** | 31% (29138 of 93964) |
-| Covered branches: | 29138 |
-| Total branches: | 93964 |
+| Classes: | 3352 |
+| Files: | 2243 |
+| **Line coverage:** | 8.2% (63256 of 768555) |
+| Covered lines: | 63256 |
+| Uncovered lines: | 705299 |
+| Coverable lines: | 768555 |
+| Total lines: | 955238 |
+| **Branch coverage:** | 31.6% (30162 of 95420) |
+| Covered branches: | 30162 |
+| Total branches: | 95420 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
 </details>
 
 ## Coverage
-<details><summary>OzonDomains - 70.8%</summary>
+<details><summary>OzonDomains - 71%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonDomains**|**70.8%**|**72.9%**|
+|**OzonDomains**|**71%**|**72.9%**|
 |BIblockElementProperty|0%||
 |OzonDomains.DateTimeAbbreviationService|92.8%|100%|
 |OzonDomains.Delivery|100%||
@@ -63,7 +63,7 @@
 |OzonDomains.Models.Authorization.UserDataScope|50%||
 |OzonDomains.Models.Authorization.UserFieldOverride|71.4%||
 |OzonDomains.Models.Authorization.UserPageOverride|80%||
-|OzonDomains.Models.BackgroundJobExecution|77.2%||
+|OzonDomains.Models.BackgroundJobExecution|90.9%||
 |OzonDomains.Models.BackgroundJobSchedule|84.6%||
 |OzonDomains.Models.BackgroundJobStep|83.3%||
 |OzonDomains.Models.BackgroundOrderMatch|0%||
@@ -203,10 +203,13 @@
 |OzonDomains.Models.Partners.Partner|100%||
 |OzonDomains.Models.Partners.PartnerAuditLog|100%||
 |OzonDomains.Models.Partners.PartnerLoginCode|80%||
+|OzonDomains.Models.Partners.PartnerOrderReturnMark|100%||
 |OzonDomains.Models.Partners.PartnerPermission|50%||
 |OzonDomains.Models.Partners.PartnerReturnClient|40%||
 |OzonDomains.Models.Partners.PartnerRule|83.3%||
 |OzonDomains.Models.Partners.PartnerRuleCondition|40%||
+|OzonDomains.Models.Partners.PartnerShelfReturn|100%||
+|OzonDomains.Models.Partners.PartnerShipmentConfirmation|100%||
 |OzonDomains.Models.PriceIndexes|0%||
 |OzonDomains.Models.Product|100%||
 |OzonDomains.Models.ProfitLigaCartItem|100%||
@@ -250,6 +253,9 @@
 |OzonDomains.Models.WarehouseNameNormalizer|91.6%|90%|
 |OzonDomains.Models.WarehouseStockSnapshot|96.5%||
 |OzonDomains.Models.WarehouseStockSyncRun|58.3%||
+|OzonDomains.Models.Waybills.Waybill|94.1%||
+|OzonDomains.Models.Waybills.WaybillFile|57.1%||
+|OzonDomains.Models.Waybills.WaybillItem|40%||
 |OzonDomains.Models.ZZapCartItem|100%||
 |OzonDomains.Models.ZZapCartItemStatus|100%||
 |OzonDomains.Nomenclature.ArticleKey|100%|100%|
@@ -280,11 +286,11 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>FD1EB2003989FAC7<br/>9BE6464720841C72544341B3094C7BE296B61D2524CC4E18A__NumericTag_0|79.6%|70.5%|
 
 </details>
-<details><summary>OzonOrdersWeb - 25.9%</summary>
+<details><summary>OzonOrdersWeb - 26.8%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonOrdersWeb**|**25.9%**|**18.6%**|
+|**OzonOrdersWeb**|**26.8%**|**19.4%**|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views__ViewStart|0%||
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Details|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Index|0%|0%|
@@ -353,6 +359,8 @@
 |AspNetCoreGeneratedDocument.Areas_Settlements_Views_Home_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Settlements_Views_Sviat_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Settlements_Views_Sviat_Invoice|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Settlements_Views_Waybills_Details|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Settlements_Views_Waybills_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views__ViewStart|0%||
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_AcceptedToWarehouseTransact<br/>ion_AcceptedToWarehouseTransaction|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_AccessProfiles_Create|0%|0%|
@@ -461,6 +469,7 @@
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_JobLogs_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_Labels_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_LostByCommissionerTransacti<br/>on_CreateLostByCommissionerTransaction|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Create|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Edit|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_MatchFileData_ExtendMatched<br/>Data|0%|0%|
@@ -534,6 +543,8 @@
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Details|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Edit|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Index|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Create|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Edit|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_ProductAnalysis__OzonErrors|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_ProductAnalysis__Products|0%|0%|
@@ -655,34 +666,41 @@
 |OzonOrdersWeb.Api.OzonHandoverImportController|0%|0%|
 |OzonOrdersWeb.Api.OzonHandoverOptions|100%||
 |OzonOrdersWeb.Api.OzonHandoverPartner|75%||
-|OzonOrdersWeb.Api.OzonHandoverPartnersController|100%|100%|
+|OzonOrdersWeb.Api.OzonHandoverPartnersController|100%|90%|
 |OzonOrdersWeb.Api.OzonHandoverPartnersResponse|100%||
+|OzonOrdersWeb.Api.OzonReturnDecisionStatusController|23.8%|0%|
 |OzonOrdersWeb.Api.OzonReturnReviewNoticeController|78.5%|71.6%|
+|OzonOrdersWeb.Api.OzonShelfWarehouseStockController|0%|0%|
 |OzonOrdersWeb.Api.Partner.PartnerAuthController|0%|0%|
 |OzonOrdersWeb.Api.Partner.PartnerCodeVerifyRequest|100%||
 |OzonOrdersWeb.Api.Partner.PartnerEmailRequest|100%||
+|OzonOrdersWeb.Api.Partner.PartnerGiveoutController|83.5%|63.9%|
 |OzonOrdersWeb.Api.Partner.PartnerOrdersController|0%|0%|
-|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkItem|0%||
-|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkRequest|0%||
-|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkResponse|0%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkItem|60%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkRequest|100%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkResponse|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnCabinet|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnChanges|0%||
-|OzonOrdersWeb.Api.Partner.PartnerReturnCounts|0%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnCounts|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnDecision|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnDecisionOneC|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnEvent|100%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnFacets|50%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnMark|37.5%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnMarkRequest|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnOneC|0%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnPair|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnRow|100%||
-|OzonOrdersWeb.Api.Partner.PartnerReturnsController|50%|46.6%|
+|OzonOrdersWeb.Api.Partner.PartnerReturnsController|77%|68.9%|
 |OzonOrdersWeb.Api.Partner.PartnerReturnShelfAck|100%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnShelfAckRequest|100%||
-|OzonOrdersWeb.Api.Partner.PartnerReturnsResponse|33.3%||
+|OzonOrdersWeb.Api.Partner.PartnerReturnsResponse|38.4%||
 |OzonOrdersWeb.Api.Partner.PartnerReturnTtn|100%||
+|OzonOrdersWeb.Api.Partner.PartnerShelfReservation|75%||
 |OzonOrdersWeb.Api.Partner.SetCountriesBody|0%||
 |OzonOrdersWeb.Api.Partner.SetExemplarsBody|0%||
+|OzonOrdersWeb.Api.WaybillForm|0%||
+|OzonOrdersWeb.Api.WaybillsBotApiController|0%|0%|
 |OzonOrdersWeb.Areas.Admin.Controllers.AdminAreaControllerBase|0%|0%|
 |OzonOrdersWeb.Areas.Admin.Controllers.AuditLogController|0%|0%|
 |OzonOrdersWeb.Areas.Admin.Controllers.DataScopesController|0%|0%|
@@ -760,14 +778,15 @@
 |OzonOrdersWeb.Areas.PartnerOffice.Models.RuleLookupOption|0%||
 |OzonOrdersWeb.Areas.PartnerOffice.Models.RuleLookups|0%||
 |OzonOrdersWeb.Areas.Public.AssemblyListOgMetadata|0%|0%|
-|OzonOrdersWeb.Areas.Public.Controllers.AssemblyListController|0%|0%|
+|OzonOrdersWeb.Areas.Public.Controllers.AssemblyListController|13.7%|4.3%|
 |OzonOrdersWeb.Areas.Public.Controllers.PublicGenerateRequest|0%||
 |OzonOrdersWeb.Areas.Public.OgHtml|0%|0%|
 |OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController|0%|0%|
-|OzonOrdersWeb.Areas.Settlements.Controllers.HomeController|0%||
+|OzonOrdersWeb.Areas.Settlements.Controllers.HomeController|0%|0%|
 |OzonOrdersWeb.Areas.Settlements.Controllers.SviatController|0%|0%|
+|OzonOrdersWeb.Areas.Settlements.Controllers.WaybillsController|30.5%|26.6%|
 |OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoiceHeaderRow|100%||
-|OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel|96.1%|85.1%|
+|OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel|96.4%|86.2%|
 |OzonOrdersWeb.Areas.Settlements.Models.ArmtekSettlementsPageViewModel|0%||
 |OzonOrdersWeb.Areas.Settlements.Models.SviatInvoiceHeaderRow|100%||
 |OzonOrdersWeb.Areas.Settlements.Models.SviatInvoicePageViewModel|78%|66.2%|
@@ -952,7 +971,7 @@
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionFilesController|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionGridLoadBody|0%||
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionGridPreviewBody|0%||
-|OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController|0%|0%|
+|OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController|31.1%|5.8%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobsController|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.AcceptedToWarehouseTra<br/>nsactionController|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.CancelledTransactionCo<br/>ntroller|0%|0%|
@@ -989,7 +1008,7 @@
 |OzonOrdersWeb.Areas.Studio2.DTOs.TrendAnalysisDto|0%||
 |OzonOrdersWeb.Areas.Studio2.DTOs.WarehouseAnalysisDto|0%||
 |OzonOrdersWeb.Areas.Studio2.DTOs.WarehouseRegionAnalysisDto|0%||
-|OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand|38.7%|14.3%|
+|OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand|41.9%|29.1%|
 |OzonOrdersWeb.Areas.Studio2.Helpers.LostByCommissionerTransitHelper|23.6%|27.3%|
 |OzonOrdersWeb.Areas.Studio2.Helpers.LostOrdersPreparationResult|0%||
 |OzonOrdersWeb.Areas.Studio2.Helpers.OneCStockConfirmationJson|71.4%||
@@ -1161,6 +1180,9 @@
 |OzonOrdersWeb.Authorization.Studio2OrderContextMenuCatalog|0%||
 |OzonOrdersWeb.Authorization.Studio2PimNavMenuCatalog|0%||
 |OzonOrdersWeb.Authorization.Studio2RolePageMenuCatalog|86.9%|33.3%|
+|OzonOrdersWeb.Authorization.TurnstileValidator|0%|0%|
+|OzonOrdersWeb.Authorization.UserIpAccessPolicy|100%|100%|
+|OzonOrdersWeb.Authorization.UserIpAccessStore|100%|77.7%|
 |OzonOrdersWeb.Controllers.AppStatusController|0%|0%|
 |OzonOrdersWeb.Controllers.CartController|0%|0%|
 |OzonOrdersWeb.Controllers.HomeController|84.6%|62.5%|
@@ -1175,7 +1197,7 @@
 |OzonOrdersWeb.Controllers.SidebarSaveSettingRequest|0%||
 |OzonOrdersWeb.Controllers.SidebarSettingsController|0%|0%|
 |OzonOrdersWeb.Controllers.TransactionController|0%|0%|
-|OzonOrdersWeb.Controllers.UserController|6.2%|0%|
+|OzonOrdersWeb.Controllers.UserController|6.1%|0%|
 |OzonOrdersWeb.Extensions.ApiClientsExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.ApplicationServicesExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.AuthorizationExtensions|41.3%|0%|
@@ -1183,10 +1205,10 @@
 |OzonOrdersWeb.Extensions.DatabaseExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.DatabaseMigrationExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.HangfireExtensions|0%|0%|
-|OzonOrdersWeb.Extensions.IdentityExtensions|86.9%|100%|
-|OzonOrdersWeb.Extensions.LocalRedirectUrlEncoder|100%||
+|OzonOrdersWeb.Extensions.IdentityExtensions|69.4%|100%|
+|OzonOrdersWeb.Extensions.LocalRedirectUrlEncoder|100%|100%|
 |OzonOrdersWeb.Extensions.MiddlewareExtensions|0%||
-|OzonOrdersWeb.Extensions.PartnerOfficeExtensions|1.7%|0%|
+|OzonOrdersWeb.Extensions.PartnerOfficeExtensions|1.6%|0%|
 |OzonOrdersWeb.Extensions.RepositoryExtensions|0%|0%|
 |OzonOrdersWeb.Extensions.RuntimeSettingsConfigurationExtensions|0%||
 |OzonOrdersWeb.Extensions.SecurityExtensions|0%|0%|
@@ -1206,7 +1228,9 @@
 |OzonOrdersWeb.Middleware.ImpersonationMiddleware|0%|0%|
 |OzonOrdersWeb.Middleware.OzonIpWhitelistFilter|88.1%|76.1%|
 |OzonOrdersWeb.Middleware.SecurityHeadersMiddleware|0%||
+|OzonOrdersWeb.Middleware.TrustedProxyMiddleware|100%|87.5%|
 |OzonOrdersWeb.Middleware.UserHistoryMiddleware|0%|0%|
+|OzonOrdersWeb.Middleware.UserIpAccessMiddleware|100%|80%|
 |OzonOrdersWeb.Middleware.UserScopeInitializerMiddleware|0%|0%|
 |OzonOrdersWeb.ModelBinding.OrderNavigationValidationMetadataProvider|100%|100%|
 |OzonOrdersWeb.Observability.AppInstanceInfo|0%||
@@ -1214,6 +1238,7 @@
 |OzonOrdersWeb.Observability.BusinessFailureLoggingFilter|61.2%|42.4%|
 |OzonOrdersWeb.Observability.ClientTelemetryController|97.6%|75%|
 |OzonOrdersWeb.Observability.ClientTelemetryEvent|100%||
+|OzonOrdersWeb.Observability.ExternalTimeoutExceptionFilter|96.2%|78.5%|
 |OzonOrdersWeb.Observability.FirstWithoutOrderByDiagnostics|100%|75%|
 |OzonOrdersWeb.Observability.FrontendOutageNoiseClassifier|94.8%|89.7%|
 |OzonOrdersWeb.Observability.HangfireDistributedLockContentionFilter|90%|69%|
@@ -1226,7 +1251,7 @@
 |OzonOrdersWeb.Observability.ObservabilityOptions|100%||
 |OzonOrdersWeb.Observability.OutboundRequestLoggingHandler|95.5%|91.5%|
 |OzonOrdersWeb.Observability.OutboundTransportFailureClassifier|63.3%|57.6%|
-|OzonOrdersWeb.Observability.RequestObservabilityMiddleware|96.5%|91.5%|
+|OzonOrdersWeb.Observability.RequestObservabilityMiddleware|96.6%|91.6%|
 |OzonOrdersWeb.Observability.SafeDistributedLockWrapper|100%|83.3%|
 |OzonOrdersWeb.Observability.SensitiveDataRedactor|89.4%|80%|
 |OzonOrdersWeb.Observability.SlowDbCommandInterceptor|0%|0%|
@@ -1363,7 +1388,7 @@
 |OzonOrdersWeb.WebServices.Admin.AdminAuditGridDefinition|95.4%|100%|
 |OzonOrdersWeb.WebServices.Admin.AdminGridRows|100%|92.8%|
 |OzonOrdersWeb.WebServices.Admin.AdminPageGridRow|100%||
-|OzonOrdersWeb.WebServices.Admin.AdminUserGridRow|66.6%||
+|OzonOrdersWeb.WebServices.Admin.AdminUserGridRow|57.1%||
 |OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingColumn|87.5%||
 |OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingGrid|76.9%||
 |OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingGridBuilders|96.1%|75%|
@@ -1375,9 +1400,9 @@
 |OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiWarehouseRow|100%||
 |OzonOrdersWeb.WebServices.AppBuildInfoDisplay|0%|0%|
 |OzonOrdersWeb.WebServices.ArmtekEtp.ArmtekEtpGridDefinitions|96.4%|100%|
-|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview|95%|58.6%|
-|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierSummary|36.3%||
-|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierTile|54.5%||
+|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview|95%|66.2%|
+|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierSummary|54.5%||
+|OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierTile|72.7%||
 |OzonOrdersWeb.WebServices.Cookies.CookiesManeger|0%|0%|
 |OzonOrdersWeb.WebServices.Currency.CurrencyRateFetchTasks|0%||
 |OzonOrdersWeb.WebServices.Currency.CurrencyRatesSnapshot|0%||
@@ -1385,7 +1410,7 @@
 |OzonOrdersWeb.WebServices.Currency.CurrencyRatesViewModelExtensions|0%||
 |OzonOrdersWeb.WebServices.DailySummary.DailyWorkSummaryJob|0%|0%|
 |OzonOrdersWeb.WebServices.Directories.ApiProviderBadge|100%||
-|OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalog|0%|0%|
+|OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalog|58.3%|0%|
 |OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalogRow|0%||
 |OzonOrdersWeb.WebServices.Directories.CounterpartyMatch|100%||
 |OzonOrdersWeb.WebServices.Directories.DirectoryGridDefinitions|97.4%||
@@ -1430,7 +1455,7 @@
 |OzonOrdersWeb.WebServices.Orders.Grid.AgGridExtraFlags|100%||
 |OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem|100%||
 |OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestLimits|100%|81.5%|
-|OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper|87.3%|60.2%|
+|OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper|87.4%|60.2%|
 |OzonOrdersWeb.WebServices.Orders.Grid.AgGridSortModelItem|100%||
 |OzonOrdersWeb.WebServices.Orders.Grid.BsxGridSettings|100%|50%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrderGridExtraExpenseDto|0%||
@@ -1448,7 +1473,7 @@
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridExtraFilters|40.7%|20.7%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsRequest|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsResult|0%||
-|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService|3.3%|29.4%|
+|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService|19%|28.3%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFeedPriceService|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFilterOptionsDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFilterOptionsService|0%|0%|
@@ -1458,7 +1483,7 @@
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFormulaTranslator|66.3%|48.1%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridGrouping|14.2%|1.3%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridHistoryItemDto|0%||
-|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters|17.6%|0%|
+|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters|41.6%|53.1%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOption|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOrderCardDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOrderCardService|0%|0%|
@@ -1469,13 +1494,13 @@
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridRowHydrator|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridScopedQuery|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetDto|66.6%||
-|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService|41.3%|67.1%|
+|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService|42%|67.1%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSorting|95.8%|71.4%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusHistoryItemDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshResult|100%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshService|95%|75%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserContext|100%||
-|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService|91.8%|84.6%|
+|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService|92.9%|78.1%|
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductAnalogsDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardAnalogDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardBrandDto|0%||
@@ -1523,10 +1548,13 @@
 |OzonOrdersWeb.WebServices.Partners.PartnerGridRows|82.7%|64.2%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOneCWarehouses|100%|90%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService|24.4%|18.7%|
-|OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService|86.4%|65.3%|
+|OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService|85.3%|64.2%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOzonAssembly|0%|0%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOzonAssemblyResult|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerPrintedLabel|0%||
+|OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnRecovery|0%|0%|
+|OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnService|86.5%|70.1%|
+|OzonOrdersWeb.WebServices.Partners.PartnerShelfStockService|98.7%|82.6%|
 |OzonOrdersWeb.WebServices.Partners.PartnerShipRequirements|0%||
 |OzonOrdersWeb.WebServices.Partners.PartnerStatusChange|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerStatusNotifier|0%|0%|
@@ -1697,6 +1725,11 @@
 |OzonOrdersWeb.WebServices.WarehouseStock.OzonArticleInfo|0%||
 |OzonOrdersWeb.WebServices.WarehouseStock.OzonClientListing|0%||
 |OzonOrdersWeb.WebServices.WarehouseStock.WarehouseStockOzonEnricher|0%|0%|
+|OzonOrdersWeb.WebServices.Waybills.WaybillDuplicateException|100%||
+|OzonOrdersWeb.WebServices.Waybills.WaybillSaveRequest|100%||
+|OzonOrdersWeb.WebServices.Waybills.WaybillSaveResult|100%||
+|OzonOrdersWeb.WebServices.Waybills.WaybillSaveService|74.2%|65.1%|
+|OzonOrdersWeb.WebServices.Waybills.WaybillUploadPage|100%||
 |OzonWebApp.Controllers.ExcludedArticlesController|0%|0%|
 |PartsInfo.Cache.UrlResponseCacheService|100%||
 |PartsInfo.HttpUtils.ProxyHttpClientService|94.7%|100%|
@@ -1738,7 +1771,7 @@
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonRepositories**|**0.4%**|**18.4%**|
+|**OzonRepositories**|**0.4%**|**18.7%**|
 |ColumnMappingExcel|0%||
 |ExcelMappingRepository|0%|0%|
 |OzonOrdersWeb.Areas.OzonCards.ViewModels.ExcelMappingRequest|0%||
@@ -1764,7 +1797,7 @@
 |OzonRepositories.Data.EmailMessageInboxRepository|46.5%||
 |OzonRepositories.Data.EmailRoutingRuleRepository|30%|50%|
 |OzonRepositories.Data.EtProducerMarketPrefixResolver|22.9%|12.5%|
-|OzonRepositories.Data.EtProducerRepository|6.4%|0%|
+|OzonRepositories.Data.EtProducerRepository|14.1%|0%|
 |OzonRepositories.Data.ExcludedArticleRepository|0%|0%|
 |OzonRepositories.Data.ExpenseTypeRepository|0%||
 |OzonRepositories.Data.FidStatRepository|0%|0%|
@@ -1780,7 +1813,7 @@
 |OzonRepositories.Data.OrderHistoryOneCPostingRepository|0%|0%|
 |OzonRepositories.Data.OrderHistoryRepository|0%||
 |OzonRepositories.Data.OrderItemRepository|0%|0%|
-|OzonRepositories.Data.OrderRepository|30.8%|21.2%|
+|OzonRepositories.Data.OrderRepository|31.5%|22.6%|
 |OzonRepositories.Data.OrderReturnRepository|41.8%|33%|
 |OzonRepositories.Data.OrderReturnUpsertResult|66.6%||
 |OzonRepositories.Data.OrdersFileMetadataRepository|0%||
@@ -1829,14 +1862,19 @@
 |OzonRepositories.Migrations.AddOrdersGridUserSettingsVersion|0%||
 |OzonRepositories.Migrations.AddOrdersUpdatedAtIndex|0%||
 |OzonRepositories.Migrations.AddOrderTriggers|0%||
+|OzonRepositories.Migrations.AddOzonHandoverAppStatus|0%||
 |OzonRepositories.Migrations.AddOzonHandoverImport|0%||
 |OzonRepositories.Migrations.AddOzonHandoverReturnDetails|0%||
 |OzonRepositories.Migrations.AddOzonStatusTransitionOutbox|0%||
 |OzonRepositories.Migrations.AddPartnerEmailLogin|0%||
 |OzonRepositories.Migrations.AddPartnerOffice|0%||
 |OzonRepositories.Migrations.AddPartnerOneCWarehouse|0%||
+|OzonRepositories.Migrations.AddPartnerOrderReturnMark|0%||
 |OzonRepositories.Migrations.AddPartnerReturnClients|0%||
+|OzonRepositories.Migrations.AddPartnerShelfReturn|0%||
+|OzonRepositories.Migrations.AddPartnerShipmentConfirmation|0%||
 |OzonRepositories.Migrations.AddPriceSourceToOneCOzonSyncProfile|0%||
+|OzonRepositories.Migrations.AddReturnToShelfAppStatus|0%||
 |OzonRepositories.Migrations.AddSupplierOrderIntents|0%||
 |OzonRepositories.Migrations.AddSupplierReceiptContractLink|0%||
 |OzonRepositories.Migrations.AddSviatInvoiceItemCountry|0%||
@@ -1847,6 +1885,7 @@
 |OzonRepositories.Migrations.AddTransactionTypeSettings|0%||
 |OzonRepositories.Migrations.AddUserSidebarSettings|0%||
 |OzonRepositories.Migrations.AddWarehouseTargetFlag|0%||
+|OzonRepositories.Migrations.AddWaybills|0%||
 |OzonRepositories.Migrations.AddZZapCartItems|0%||
 |OzonRepositories.Migrations.ApplicationDbContextModelSnapshot|0%||
 |OzonRepositories.Migrations.Baseline|0%||
@@ -1864,11 +1903,11 @@
 |OzonRepositories.Utils.TransactionHelper|83.6%|75%|
 
 </details>
-<details><summary>Services - 52.5%</summary>
+<details><summary>Services - 53.1%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Services**|**52.5%**|**46.2%**|
+|**Services**|**53.1%**|**46.6%**|
 |AppRepository.ApiServices.OzonApi.Filters.Chat|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatFilter|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatHistoryRequest|0%||
@@ -1889,7 +1928,7 @@
 |AppRepository.ApiServices.OzonApi.OzonChatManager|0%|0%|
 |AppRepository.ApiServices.OzonApi.OzonOnlyWebProxy|80%|100%|
 |CurrencyNormalizer|100%|100%|
-|InterpartsApiConfig|0%||
+|InterpartsApiConfig|100%||
 |OrderSummaryCache|0%|0%|
 |OServices.FiltersServices.FilterModels.CategoryCommissionFilterModel|0%||
 |OServices.FiltersServices.FilterModels.OrderFilterModel|100%|100%|
@@ -1903,7 +1942,7 @@
 |ProductPriceItemResponse|75%||
 |ProductPriceMarketingAction|0%||
 |ProductPricesResponse|0%||
-|ProductStocksRequestFilter|0%||
+|ProductStocksRequestFilter|100%||
 |Role|0%||
 |Services.AccessControl.DataScopeEvaluator|71.2%|68.9%|
 |Services.AccessControl.UserDataScope|100%||
@@ -1993,6 +2032,7 @@
 |Services.ApiServices._1CApi.OData.GtdCreateResult|100%||
 |Services.ApiServices._1CApi.OData.IOneCNomenclatureService|100%|75%|
 |Services.ApiServices._1CApi.OData.IOneCODataReferenceService|0%||
+|Services.ApiServices._1CApi.OData.Models.ODataAccountingStockBalance|100%||
 |Services.ApiServices._1CApi.OData.Models.ODataContract|100%||
 |Services.ApiServices._1CApi.OData.Models.ODataContractFull|0%||
 |Services.ApiServices._1CApi.OData.Models.ODataCounterparty|100%|100%|
@@ -2054,13 +2094,13 @@
 |Services.ApiServices._1CApi.OData.OneCNomenclatureMapSyncJob|0%|0%|
 |Services.ApiServices._1CApi.OData.OneCNomenclatureOrigin|100%||
 |Services.ApiServices._1CApi.OData.OneCNomenclatureResult|100%||
-|Services.ApiServices._1CApi.OData.OneCNomenclatureService|86.8%|76.4%|
+|Services.ApiServices._1CApi.OData.OneCNomenclatureService|86.7%|76.3%|
 |Services.ApiServices._1CApi.OData.OneCODataConfig|100%||
 |Services.ApiServices._1CApi.OData.OneCODataConstants|100%|100%|
 |Services.ApiServices._1CApi.OData.OneCODataError|94.4%|87.5%|
 |Services.ApiServices._1CApi.OData.OneCODataErrorFormatter|68.7%|71.8%|
 |Services.ApiServices._1CApi.OData.OneCODataException|100%||
-|Services.ApiServices._1CApi.OData.OneCODataHttpClient|93.7%|82%|
+|Services.ApiServices._1CApi.OData.OneCODataHttpClient|93.6%|82%|
 |Services.ApiServices._1CApi.OData.OneCODataReferenceService|31.9%|21.4%|
 |Services.ApiServices._1CApi.OData.OneCProducerAliasEntry|100%||
 |Services.ApiServices._1CApi.OData.OneCReceiptDuplicateFinder|100%|92.3%|
@@ -2075,7 +2115,7 @@
 |Services.ApiServices._1CApi.OneCReceiptManager|7.1%|15.9%|
 |Services.ApiServices._1CApi.OneCReceiptWarehouseHistoryResolver|24.4%|50%|
 |Services.ApiServices._1CApi.OneCReceiptWarehouseSuggestion|80%||
-|Services.ApiServices._1CApi.OneCTransferManager|7.5%|9.6%|
+|Services.ApiServices._1CApi.OneCTransferManager|9.9%|12.2%|
 |Services.ApiServices._1CApi.ReceiptPartialMove|100%|100%|
 |Services.ApiServices._1CApi.Stock.Confirmations.OneCStockConfirmationDto|100%||
 |Services.ApiServices._1CApi.Stock.Confirmations.OneCStockConfirmationListFi<br/>lter|100%||
@@ -2097,7 +2137,7 @@
 |Services.ApiServices._1CApi.Stock.OneCWarehouseStockQueryBuilder|88.7%|76.1%|
 |Services.ApiServices._1CApi.Stock.OneCWarehouseStockResult|78.5%||
 |Services.ApiServices._1CApi.Stock.OneCWarehouseStockRow|100%||
-|Services.ApiServices._1CApi.Stock.OneCWarehouseStockService|95.5%|87.9%|
+|Services.ApiServices._1CApi.Stock.OneCWarehouseStockService|95.3%|86.9%|
 |Services.ApiServices._1CApi.Stock.PositionInfo.OneCPositionInfoOptions|100%||
 |Services.ApiServices._1CApi.Stock.PositionInfo.OneCPositionInfoService|98.5%|72.7%|
 |Services.ApiServices._1CApi.Stock.PositionInfo.OzonCabinetProductSource|0%|0%|
@@ -2113,6 +2153,7 @@
 |Services.ApiServices._1CApi.Stock.StockCheckLine|100%||
 |Services.ApiServices._1CApi.Stock.StockCheckResult|100%||
 |Services.ApiServices._1CApi.Stock.StockShortage|100%||
+|Services.ApiServices._1CApi.Stock.WarehouseArticleBalances|100%||
 |Services.ApiServices._1CApi.Stock.WarehouseStockPosition|100%||
 |Services.ApiServices._1CApi.Stock.WarehouseStockSnapshot|75%||
 |Services.ApiServices.ApiSupplierIntegration.ApiSupplierConnectorRegistry|83.3%|50%|
@@ -2316,7 +2357,7 @@
 |Services.ApiServices.MoskvorechieApi.MoskvorechieApiException|100%||
 |Services.ApiServices.MoskvorechieApi.MoskvorechieIstraConfig|100%||
 |Services.ApiServices.MoskvorechieApi.MoskvorechieIstraDataManager|66.6%||
-|Services.ApiServices.MoskvorechieApi.MoskvorechieIstraHttpClient|87%|77.7%|
+|Services.ApiServices.MoskvorechieApi.MoskvorechieIstraHttpClient|90.2%|77.7%|
 |Services.ApiServices.MoskvorechieApi.MoskvorechieIstraPriceMapper|98%|67.3%|
 |Services.ApiServices.MoskvorechieApi.MoskvorechieIstraSupplierConnector|0%||
 |Services.ApiServices.MoskvorechieApi.MoskvorechiePortalPriceClient|65.7%|40.6%|
@@ -2471,7 +2512,7 @@
 |Services.ApiServices.OzonApi.Filters.ProductPricesRequest|100%||
 |Services.ApiServices.OzonApi.Filters.ProductPricesRequestFilter|100%||
 |Services.ApiServices.OzonApi.Filters.ProductsReportRequest|0%||
-|Services.ApiServices.OzonApi.Filters.ProductStocksRequest|0%||
+|Services.ApiServices.OzonApi.Filters.ProductStocksRequest|100%||
 |Services.ApiServices.OzonApi.Filters.Rating|0%||
 |Services.ApiServices.OzonApi.Filters.RatingValue|0%||
 |Services.ApiServices.OzonApi.Filters.RatingValueStatus|0%||
@@ -2516,7 +2557,7 @@
 |Services.ApiServices.OzonApi.Filters.WarehouseStockReportRequest|0%||
 |Services.ApiServices.OzonApi.GenerationRequest|0%||
 |Services.ApiServices.OzonApi.OzonApiClient|64.1%|61.2%|
-|Services.ApiServices.OzonApi.OzonApiDataManager|19.2%|9.6%|
+|Services.ApiServices.OzonApi.OzonApiDataManager|22.2%|11.3%|
 |Services.ApiServices.OzonApi.OzonCancelExecutionResult|0%||
 |Services.ApiServices.OzonApi.OzonCancelFormRequest|100%||
 |Services.ApiServices.OzonApi.OzonCancelReasonOption|66.6%||
@@ -2562,9 +2603,9 @@
 |Services.ApiServices.ShateMApi.ShateMDataManager|66.6%||
 |Services.ApiServices.ShateMApi.ShateMHttpClient|91.3%|68.7%|
 |Services.ApiServices.ShateMApi.ShateMSupplierConnector|0%||
-|Services.ApiServices.StudioApi.InterpartsApiClient|0%||
+|Services.ApiServices.StudioApi.InterpartsApiClient|21.4%||
 |Services.ApiServices.StudioApi.InterpartsApiUrl|0%||
-|Services.ApiServices.StudioApi.InterpartsDataManager|0%|0%|
+|Services.ApiServices.StudioApi.InterpartsDataManager|4.2%|0%|
 |Services.ApiServices.StudioApi.InterpartsPriceWithSupplierConverter|100%|100%|
 |Services.ApiServices.StudioApi.InterpartsPriceWithSupplierExtensions|0%||
 |Services.ApiServices.StudioApi.Models.Response.Currency|16.6%||
@@ -2572,7 +2613,7 @@
 |Services.ApiServices.StudioApi.Models.Response.ExternalPricesResponse|0%||
 |Services.ApiServices.StudioApi.Models.Response.PriceItem|42.8%||
 |Services.ApiServices.StudioApi.Models.Response.PriceResponse|0%||
-|Services.ApiServices.StudioApi.Models.Response.Producer|0%||
+|Services.ApiServices.StudioApi.Models.Response.Producer|100%||
 |Services.ApiServices.StudioApi.Models.Response.ProducersResponse|0%||
 |Services.ApiServices.StudioApi.Models.Response.Supplier|5.5%||
 |Services.ApiServices.Sviat.SviatAct|100%||
@@ -2663,9 +2704,9 @@
 |Services.ApiSupplierSettingsServices.SupplierDeliverySurcharge|100%|100%|
 |Services.ApiSupplierSettingsServices.SupplierQuotationHistoryService|98.3%|71.4%|
 |Services.ApiSupplierSettingsServices.SupplierQuotationPriceMultiplier|78.5%|83.3%|
-|Services.ArmtekEtpServices.ArmtekEtpSyncJob|68.7%|42.8%|
+|Services.ArmtekEtpServices.ArmtekEtpSyncJob|43.2%|32.1%|
 |Services.ArmtekEtpServices.ArmtekEtpSyncResult|100%|100%|
-|Services.ArmtekEtpServices.ArmtekEtpSyncService|91.5%|66.3%|
+|Services.ArmtekEtpServices.ArmtekEtpSyncService|90.5%|64.2%|
 |Services.ArmtekEtpServices.ArmtekExcelImportResult|100%||
 |Services.ArmtekEtpServices.ArmtekSettlementExcelRow|100%||
 |Services.ArmtekEtpServices.ArmtekSettlementsExcelReader|90.5%|80%|
@@ -2683,9 +2724,9 @@
 |Services.Authorization.Services.MenuService|100%|100%|
 |Services.Authorization.Services.PermissionService|99.6%|94%|
 |Services.Authorization.Services.ScopeFilterValuesService|100%|100%|
-|Services.BackgroundJobsServices.AutomatedTransactionProcessingService|5.9%|8%|
-|Services.BackgroundJobsServices.BackgroundJobLoggingService|0%|0%|
-|Services.BackgroundJobsServices.BackgroundJobScheduleService|58.3%|41.6%|
+|Services.BackgroundJobsServices.AutomatedTransactionProcessingService|9.7%|8.8%|
+|Services.BackgroundJobsServices.BackgroundJobLoggingService|13.6%|5.3%|
+|Services.BackgroundJobsServices.BackgroundJobScheduleService|61.3%|43.7%|
 |Services.BackgroundJobsServices.OzonReportLoaderService|0%|0%|
 |Services.BackgroundJobsServices.ReportDeliveryDateFilter|96.6%|83.3%|
 |Services.BackgroundJobsServices.RussianTimeZoneHelper|33.3%||
@@ -2732,7 +2773,7 @@
 |Services.DataServices.EmailAttachmentProcessingResultDataServices|28.5%||
 |Services.DataServices.EmailMessageInboxDataServices|65%||
 |Services.DataServices.EmailRoutingRuleDataServices|28.5%||
-|Services.DataServices.EtProducerDataServices|16.1%|4.5%|
+|Services.DataServices.EtProducerDataServices|50.4%|47.7%|
 |Services.DataServices.ExcelMapping.ExcelMappingService|0%|0%|
 |Services.DataServices.ExcludedArticleDataServices|0%||
 |Services.DataServices.ExpenseTypeDataServices|0%||
@@ -2758,7 +2799,7 @@
 |Services.DataServices.OrderRollback.OrderRollbackPreview|100%||
 |Services.DataServices.OrderRollback.OrderRollbackResult|100%||
 |Services.DataServices.OrderRollback.RollbackFieldDef|100%||
-|Services.DataServices.OrdersDataServices|20.3%|19.4%|
+|Services.DataServices.OrdersDataServices|20.3%|19.3%|
 |Services.DataServices.OrdersFileMetadataDataService|0%||
 |Services.DataServices.OrderShipmentTotalsDataServices|0%||
 |Services.DataServices.OzonChatOrderDataServices|0%|0%|
@@ -2841,7 +2882,7 @@
 |Services.FidSupplierLinkServices.FidSuppliersFeedCache|100%|85%|
 |Services.FileStorageServices.ServerFileDownload|100%||
 |Services.FileStorageServices.ServerFileInfo|100%||
-|Services.FileStorageServices.ServerFileStorage|91%|70%|
+|Services.FileStorageServices.ServerFileStorage|91%|72.5%|
 |Services.FileStorageServices.ServerFileStorageOptions|100%||
 |Services.FileStorageServices.ServerFileUpload|100%||
 |Services.FiltersServices.DataFilter`1|100%|93.3%|
@@ -2851,7 +2892,7 @@
 |Services.FiltersServices.DataFilterManagers.EtProducerFilterManager|100%|100%|
 |Services.FiltersServices.DataFilterManagers.ExpenseTypeDataFilterManager|100%|100%|
 |Services.FiltersServices.DataFilterManagers.ManufacturerFilterManager|100%||
-|Services.FiltersServices.DataFilterManagers.OrderDataFilterManager|37.5%|39.9%|
+|Services.FiltersServices.DataFilterManagers.OrderDataFilterManager|37.6%|40.4%|
 |Services.FiltersServices.DataFilterManagers.OzonClientDataFilterManager|100%||
 |Services.FiltersServices.DataFilterManagers.ProductDataFilterManager|100%||
 |Services.FiltersServices.DataFilterManagers.SupplierDataFilterManager|100%|100%|
@@ -2922,9 +2963,10 @@
 |Services.LabelServices.OzonExemplarSaveResult|0%||
 |Services.LabelServices.OzonExemplarService|44.6%|51.4%|
 |Services.LabelServices.OzonFbsShipPackageBuilder|100%|100%|
+|Services.LabelServices.OzonLabelFailureHistory|100%|83.3%|
 |Services.LabelServices.OzonLabelOrderEligibility|100%|100%|
-|Services.LabelServices.OzonLabelPrintErrorHelper|74.1%|45%|
-|Services.LabelServices.OzonLabelPrintService|57.5%|53.4%|
+|Services.LabelServices.OzonLabelPrintErrorHelper|75.7%|47.8%|
+|Services.LabelServices.OzonLabelPrintService|58.6%|53.8%|
 |Services.LabelServices.OzonLabelSessionStore|100%|93.3%|
 |Services.LabelServices.OzonLabelStatusHelper|100%|100%|
 |Services.LabelServices.OzonOrderSplitConfig|100%|100%|
@@ -2946,6 +2988,7 @@
 |Services.OneCOzonSyncServices.Formulas.OneCOzonPriceRules|100%||
 |Services.OneCOzonSyncServices.Formulas.OneCOzonPriceScenario|78.5%||
 |Services.OneCOzonSyncServices.OneCOzonBulkPriceProvider|89%|75%|
+|Services.OneCOzonSyncServices.OneCOzonCancellation|100%|50%|
 |Services.OneCOzonSyncServices.OneCOzonCardInfo|100%||
 |Services.OneCOzonSyncServices.OneCOzonCatalogCache|98.4%|94.1%|
 |Services.OneCOzonSyncServices.OneCOzonCatalogCacheInfo|100%||
@@ -2961,10 +3004,10 @@
 |Services.OneCOzonSyncServices.OneCOzonNotifyRetryJob|0%||
 |Services.OneCOzonSyncServices.OneCOzonOzonApiFactory|0%|0%|
 |Services.OneCOzonSyncServices.OneCOzonOzonCommissions|100%||
-|Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier|90.4%|90.2%|
+|Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier|95.4%|90.4%|
 |Services.OneCOzonSyncServices.OneCOzonOzonPriceInfo|90%|50%|
 |Services.OneCOzonSyncServices.OneCOzonOzonStock|100%||
-|Services.OneCOzonSyncServices.OneCOzonOzonStockReader|0%|0%|
+|Services.OneCOzonSyncServices.OneCOzonOzonStockReader|78.3%|46.5%|
 |Services.OneCOzonSyncServices.OneCOzonOzonStockSnapshot|85.7%|100%|
 |Services.OneCOzonSyncServices.OneCOzonPriceKind|0%||
 |Services.OneCOzonSyncServices.OneCOzonPriceOwnership|100%|100%|
@@ -2997,7 +3040,7 @@
 |Services.OneCOzonSyncServices.OneCOzonRunLinesPage|0%||
 |Services.OneCOzonSyncServices.OneCOzonRunLineView|0%||
 |Services.OneCOzonSyncServices.OneCOzonRunLogEntry|100%||
-|Services.OneCOzonSyncServices.OneCOzonRunLogger|100%|96.1%|
+|Services.OneCOzonSyncServices.OneCOzonRunLogger|100%|100%|
 |Services.OneCOzonSyncServices.OneCOzonRunLogPage|100%||
 |Services.OneCOzonSyncServices.OneCOzonRunOffersPage|100%||
 |Services.OneCOzonSyncServices.OneCOzonRunOfferView|100%||
@@ -3023,7 +3066,7 @@
 |Services.OneCOzonSyncServices.OneCOzonSyncReportData|100%||
 |Services.OneCOzonSyncServices.OneCOzonSyncReportService|85%|50%|
 |Services.OneCOzonSyncServices.OneCOzonSyncRetention|0%|0%|
-|Services.OneCOzonSyncServices.OneCOzonSyncRunner|89.6%|83.1%|
+|Services.OneCOzonSyncServices.OneCOzonSyncRunner|89.6%|83.5%|
 |Services.OneCOzonSyncServices.OneCOzonSyncRunQuery|65.5%|69.9%|
 |Services.OneCOzonSyncServices.OneCOzonSyncScheduler|6.4%|8.3%|
 |Services.OneCOzonSyncServices.OneCOzonUnpublished|85.7%|76.1%|
@@ -3039,6 +3082,7 @@
 |Services.OrderControlServices.OrderControlEvaluationJob|0%|0%|
 |Services.OrderControlServices.OrderControlService|78.5%|66.4%|
 |Services.OrderControlServices.OrderDeliveryStatusSynchronizer|96%|63.6%|
+|Services.OrderControlServices.OzonHandoverStatusSynchronizer|100%|81.2%|
 |Services.OrderDailySummaryServices.MissingSystemStatusOrder|0%||
 |Services.OrderDailySummaryServices.OrderDailySummary|100%||
 |Services.OrderDailySummaryServices.OrderDailySummaryService|78.2%|50%|
@@ -3050,22 +3094,27 @@
 |Services.OzonHandoverServices.OzonHandoverImportService|99.5%|58.3%|
 |Services.OzonHandoverServices.OzonHandoverItemDto|100%||
 |Services.OzonHandoverServices.OzonHandoverMatchedOrderDto|100%||
+|Services.OzonHandoverServices.OzonHandoverPhotoNetworkPolicy|68.8%|78.1%|
 |Services.OzonHandoverServices.OzonHandoverPhotoStorage|100%|100%|
 |Services.OzonHandoverServices.OzonHandoverStoredPhoto|100%||
 |Services.OzonHandoverServices.OzonHandoverSummaryBucketDto|0%||
 |Services.OzonHandoverServices.OzonHandoverSummaryDto|0%||
+|Services.OzonHandoverServices.OzonReturnDecisionStatusService|98.9%|74%|
+|Services.OzonHandoverServices.ReturnDecisionItem|100%||
+|Services.OzonHandoverServices.ReturnDecisionStatusRequest|100%||
+|Services.OzonHandoverServices.ReturnDecisionStatusResult|100%||
 |Services.OzonReturnsServices.ClientLoadTotals|100%||
 |Services.OzonReturnsServices.LoadOzonReturnsJob|0%|0%|
 |Services.OzonReturnsServices.NullReturnsLoadProgress|0%||
 |Services.OzonReturnsServices.OrderReturnSyncRunStore|90.5%|93.7%|
-|Services.OzonReturnsServices.OzonReturnsSyncService|7.6%|8.3%|
+|Services.OzonReturnsServices.OzonReturnsSyncService|11.2%|9.2%|
 |Services.OzonReturnsServices.ReturnsIncrementalWindow|100%|100%|
 |Services.OzonReturnsServices.ReturnsLoadOutcome|0%||
 |Services.OzonReturnsServices.ReturnsRunSummary|96.8%|100%|
 |Services.OzonReturnsServices.SignalRReturnsLoadProgress|0%|0%|
 |Services.OzonWebhookServices.Handlers.NewPostingNotificationHandler|73.4%|56.8%|
 |Services.OzonWebhookServices.Handlers.PostingCancelledNotificationHandler|92.5%|81.8%|
-|Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler|96.7%|88.8%|
+|Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler|96.8%|90%|
 |Services.OzonWebhookServices.Handlers.WebhookHandlingResult|66.6%||
 |Services.OzonWebhookServices.Models.OzonCancelReason|100%||
 |Services.OzonWebhookServices.Models.OzonChatClosedNotification|100%||
@@ -3091,7 +3140,7 @@
 |Services.OzonWebhookServices.Models.OzonUpdateMessageNotification|100%||
 |Services.OzonWebhookServices.Models.OzonWarehouseStock|100%||
 |Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityJob|94.4%|80%|
-|Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService|27.1%|33.8%|
+|Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService|50%|39.8%|
 |Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilitySnapshot|97.1%|88.2%|
 |Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityStore|83.7%|81.8%|
 |Services.OzonWebhookServices.Monitoring.OzonWebhookCabinetState|100%|50%|
@@ -3136,11 +3185,13 @@
 |Services.PartnerServices.PartnerOpResult`1|100%||
 |Services.PartnerServices.PartnerOrderDetailsDto|50%||
 |Services.PartnerServices.PartnerOrderFilters|100%||
+|Services.PartnerServices.PartnerOrderGroupCounts|100%||
 |Services.PartnerServices.PartnerOrderListItemDto|100%||
 |Services.PartnerServices.PartnerOrderQuery|100%||
 |Services.PartnerServices.PartnerOrderScope|95.8%|79.6%|
+|Services.PartnerServices.PartnerOrderShelfDto|100%||
 |Services.PartnerServices.PartnerOrdersRevision|100%||
-|Services.PartnerServices.PartnerOrdersService|100%|84.6%|
+|Services.PartnerServices.PartnerOrdersService|99.5%|86.5%|
 |Services.PartnerServices.PartnerOrderStatusRules|93.7%|85%|
 |Services.PartnerServices.PartnerOrderSuggestion|100%||
 |Services.PartnerServices.PartnerPage`1|100%||
@@ -3157,7 +3208,7 @@
 |Services.ProducerAliases.ProducerBrandAliasService|100%|100%|
 |Services.ReleasServices.ReleaseManager.ReleaseManager|0%|0%|
 |Services.SearchServices.OrderSearch.OrderChangeNotifier|0%|0%|
-|Services.SearchServices.OrderSearch.OrderElasticsearchService|24.3%|15.6%|
+|Services.SearchServices.OrderSearch.OrderElasticsearchService|24.3%|15.5%|
 |Services.SearchServices.OrderSearch.OrderSearchDiagnosticsService|100%|97.6%|
 |Services.SearchServices.OrderSearch.OrderSearchDiagnosticsSnapshot|100%||
 |Services.SearchServices.OrderSearch.OrderSearchDiagnosticsStore|97.7%|66.6%|
@@ -3263,14 +3314,15 @@
 |Services.TransactionUtilsServices.TransactionManager|100%|100%|
 |Services.TransactionUtilsServices.TransactionTimeTrackingService|100%|95.4%|
 |Services.TransactionUtilsServices.WarehouseMappingSupplierResolver|100%|80.7%|
+|Services.WaybillServices.WaybillInputValidation|96.1%|94.4%|
 |Services.YandexServices.YandexOrderStatusSyncResult|100%||
 |Services.YandexServices.YandexOrderStatusSyncService|97.9%|80.9%|
 |ShippedToSellerPdfBuilder|0%|0%|
 |SlqStudio.Application.Services.AppSettingsServices.AppSettingsBuilder|0%|0%|
 |SlqStudio.Application.Services.AppSettingsServices.AppSettingsService|0%||
 |SlqStudio.Application.Services.EmailService.Implementation.EmailService|0%|0%|
-|SlqStudio.Application.Services.EmailService.Implementation.HtmlEmailSender|0%|0%|
-|SlqStudio.Application.Services.EmailService.Models.SmtpSettings|0%||
+|SlqStudio.Application.Services.EmailService.Implementation.HtmlEmailSender|77.5%|85.7%|
+|SlqStudio.Application.Services.EmailService.Models.SmtpSettings|57.1%||
 |StockItemForUpdate|0%||
 |SupplierResponse|75%||
 |System.Text.RegularExpressions.Generated|47.1%|41.1%|

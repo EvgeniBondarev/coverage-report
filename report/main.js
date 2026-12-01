@@ -326,7 +326,7 @@ var assemblies = [
       { "name": "OzonDomains.Models.Authorization.UserDataScope", "rp": "OzonDomains_UserDataScope.html", "cl": 3, "ucl": 3, "cal": 6, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Authorization.UserFieldOverride", "rp": "OzonDomains_UserFieldOverride.html", "cl": 5, "ucl": 2, "cal": 7, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Authorization.UserPageOverride", "rp": "OzonDomains_UserPageOverride.html", "cl": 8, "ucl": 2, "cal": 10, "tl": 26, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonDomains.Models.BackgroundJobExecution", "rp": "OzonDomains_BackgroundJobExecution.html", "cl": 17, "ucl": 5, "cal": 22, "tl": 61, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.BackgroundJobExecution", "rp": "OzonDomains_BackgroundJobExecution.html", "cl": 20, "ucl": 2, "cal": 22, "tl": 61, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.BackgroundJobSchedule", "rp": "OzonDomains_BackgroundJobSchedule.html", "cl": 11, "ucl": 2, "cal": 13, "tl": 45, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.BackgroundJobStep", "rp": "OzonDomains_BackgroundJobStep.html", "cl": 10, "ucl": 2, "cal": 12, "tl": 41, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.BackgroundOrderMatch", "rp": "OzonDomains_BackgroundOrderMatch.html", "cl": 0, "ucl": 17, "cal": 17, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -466,10 +466,13 @@ var assemblies = [
       { "name": "OzonDomains.Models.Partners.Partner", "rp": "OzonDomains_Partner.html", "cl": 19, "ucl": 0, "cal": 19, "tl": 64, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerAuditLog", "rp": "OzonDomains_PartnerAuditLog.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 43, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerLoginCode", "rp": "OzonDomains_PartnerLoginCode.html", "cl": 8, "ucl": 2, "cal": 10, "tl": 40, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Partners.PartnerOrderReturnMark", "rp": "OzonDomains_PartnerOrderReturnMark.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerPermission", "rp": "OzonDomains_PartnerPermission.html", "cl": 2, "ucl": 2, "cal": 4, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerReturnClient", "rp": "OzonDomains_PartnerReturnClient.html", "cl": 2, "ucl": 3, "cal": 5, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerRule", "rp": "OzonDomains_PartnerRule.html", "cl": 5, "ucl": 1, "cal": 6, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Partners.PartnerRuleCondition", "rp": "OzonDomains_PartnerRuleCondition.html", "cl": 2, "ucl": 3, "cal": 5, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Partners.PartnerShelfReturn", "rp": "OzonDomains_PartnerShelfReturn.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Partners.PartnerShipmentConfirmation", "rp": "OzonDomains_PartnerShipmentConfirmation.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.PriceIndexes", "rp": "OzonDomains_PriceIndexes.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.Product", "rp": "OzonDomains_Product.html", "cl": 15, "ucl": 0, "cal": 15, "tl": 67, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.ProfitLigaCartItem", "rp": "OzonDomains_ProfitLigaCartItem.html", "cl": 25, "ucl": 0, "cal": 25, "tl": 67, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -513,6 +516,9 @@ var assemblies = [
       { "name": "OzonDomains.Models.WarehouseNameNormalizer", "rp": "OzonDomains_WarehouseNameNormalizer.html", "cl": 11, "ucl": 1, "cal": 12, "tl": 26, "cb": 9, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.WarehouseStockSnapshot", "rp": "OzonDomains_WarehouseStockSnapshot.html", "cl": 28, "ucl": 1, "cal": 29, "tl": 66, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.WarehouseStockSyncRun", "rp": "OzonDomains_WarehouseStockSyncRun.html", "cl": 7, "ucl": 5, "cal": 12, "tl": 59, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Waybills.Waybill", "rp": "OzonDomains_Waybill.html", "cl": 16, "ucl": 1, "cal": 17, "tl": 51, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Waybills.WaybillFile", "rp": "OzonDomains_WaybillFile.html", "cl": 4, "ucl": 3, "cal": 7, "tl": 51, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonDomains.Models.Waybills.WaybillItem", "rp": "OzonDomains_WaybillItem.html", "cl": 2, "ucl": 3, "cal": 5, "tl": 51, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.ZZapCartItem", "rp": "OzonDomains_ZZapCartItem.html", "cl": 29, "ucl": 0, "cal": 29, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Models.ZZapCartItemStatus", "rp": "OzonDomains_ZZapCartItemStatus.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonDomains.Nomenclature.ArticleKey", "rp": "OzonDomains_ArticleKey.html", "cl": 27, "ucl": 0, "cal": 27, "tl": 81, "cb": 26, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -566,8 +572,8 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Shared__AdminLteLayout", "rp": "OzonOrdersWeb_Areas_Admin_Views_Shared__AdminLteLayout.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 197, "cb": 0, "tb": 72, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Shared__AdminSidebar", "rp": "OzonOrdersWeb_Areas_Admin_Views_Shared__AdminSidebar.html", "cl": 0, "ucl": 28, "cal": 28, "tl": 77, "cb": 0, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Create", "rp": "OzonOrdersWeb_Areas_Admin_Views_Users_Create.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 135, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "rp": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 314, "cb": 0, "tb": 74, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Index", "rp": "OzonOrdersWeb_Areas_Admin_Views_Users_Index.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 93, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "rp": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "cl": 0, "ucl": 44, "cal": 44, "tl": 336, "cb": 0, "tb": 86, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Index", "rp": "OzonOrdersWeb_Areas_Admin_Views_Users_Index.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 96, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_CategoryTree_Views__ViewStart", "rp": "OzonOrdersWeb_Areas_CategoryTree_Views__ViewStart.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 3, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_CategoryTree_Views_Category_Index", "rp": "OzonOrdersWeb_Areas_CategoryTree_Views_Category_Index.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 442, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_CategoryTree_Views_Shared__CategoryTree", "rp": "OzonOrdersWeb_Areas_CategoryTree_Views_Shared__CategoryTree.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 62, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -575,7 +581,7 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_AccessDenied", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_AccessDenied.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 155, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_ConfirmEmail", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_ConfirmEmail.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 33, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_ExternalLogin", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_ExternalLogin.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 137, "cb": 0, "tb": 52, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 169, "cb": 0, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Logout", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_Logout.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 331, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Manage__ManageNav", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_Manage__ManageNav.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 15, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Manage_EnableAuthenticator", "rp": "OzonOrdersWeb_Areas_Identity_Pages_Account_Manage_EnableAuthenticator.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 50, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -608,11 +614,13 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Public_Views_AssemblyList_AccessDenied", "rp": "OzonOrdersWeb_Areas_Public_Views_AssemblyList_AccessDenied.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 48, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Public_Views_AssemblyList_Index", "rp": "OzonOrdersWeb_Areas_Public_Views_AssemblyList_Index.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 990, "cb": 0, "tb": 80, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views__ViewStart", "rp": "OzonOrdersWeb_Areas_Settlements_Views__ViewStart.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 3, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Index.html", "cl": 0, "ucl": 29, "cal": 29, "tl": 100, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Invoice", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Invoice.html", "cl": 0, "ucl": 27, "cal": 27, "tl": 89, "cb": 0, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Home_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Home_Index.html", "cl": 0, "ucl": 19, "cal": 19, "tl": 65, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Index.html", "cl": 0, "ucl": 30, "cal": 30, "tl": 112, "cb": 0, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Invoice", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Invoice.html", "cl": 0, "ucl": 29, "cal": 29, "tl": 91, "cb": 0, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Home_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Home_Index.html", "cl": 0, "ucl": 19, "cal": 19, "tl": 66, "cb": 0, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Sviat_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Sviat_Index.html", "cl": 0, "ucl": 31, "cal": 31, "tl": 83, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Sviat_Invoice", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Sviat_Invoice.html", "cl": 0, "ucl": 29, "cal": 29, "tl": 97, "cb": 0, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Waybills_Details", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Waybills_Details.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 26, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Waybills_Index", "rp": "OzonOrdersWeb_Areas_Settlements_Views_Waybills_Index.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 19, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views__ViewStart", "rp": "OzonOrdersWeb_Areas_Studio2_Views__ViewStart.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 3, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_AcceptedToWarehouseTransaction_AcceptedToWarehouseTransaction", "rp": "OzonOrdersWeb_Areas_Studio2_Views_AcceptedToWarehouseTransaction_AcceptedToWarehouseTransaction.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 184, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_AccessProfiles_Create", "rp": "OzonOrdersWeb_Areas_Studio2_Views_AccessProfiles_Create.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 80, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -721,6 +729,7 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_JobLogs_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_JobLogs_Index.html", "cl": 0, "ucl": 159, "cal": 159, "tl": 375, "cb": 0, "tb": 336, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Labels_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Labels_Index.html", "cl": 0, "ucl": 14, "cal": 14, "tl": 71, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_LostByCommissionerTransaction_CreateLostByCommissionerTransaction", "rp": "OzonOrdersWeb_Areas_Studio2_Views_LostByCommissiontion_CreateLostByCommissionerTransaction.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 328, "cb": 0, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Create", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Manufacturers_Create.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 38, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Edit", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Manufacturers_Edit.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 44, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Manufacturers_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Manufacturers_Index.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 74, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_MatchFileData_ExtendMatchedData", "rp": "OzonOrdersWeb_Areas_Studio2_Views_MatchFileData_ExtendMatchedData.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 217, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -794,6 +803,8 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Details", "rp": "OzonOrdersWeb_Areas_Studio2_Views_PriceHistory_Details.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 154, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Edit", "rp": "OzonOrdersWeb_Areas_Studio2_Views_PriceHistory_Edit.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 78, "cb": 0, "tb": 50, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_PriceHistory_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_PriceHistory_Index.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 83, "cb": 0, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Create", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Producers_Create.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 19, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Edit", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Producers_Edit.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 19, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Producers_Index.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 101, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_ProductAnalysis__OzonErrors", "rp": "OzonOrdersWeb_Areas_Studio2_Views_ProductAnalysis__OzonErrors.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 14, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_ProductAnalysis__Products", "rp": "OzonOrdersWeb_Areas_Studio2_Views_ProductAnalysis__Products.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 45, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -827,7 +838,7 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__StatisticsPartial", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__StatisticsPartial.html", "cl": 0, "ucl": 29, "cal": 29, "tl": 142, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionErrorPanel", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionErrorPanel.html", "cl": 0, "ucl": 178, "cal": 178, "tl": 292, "cb": 0, "tb": 91, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionScript", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionScript.html", "cl": 0, "ucl": 79, "cal": 79, "tl": 7348, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionTable", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionTable.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 779, "cb": 0, "tb": 50, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionTable", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionTable.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 779, "cb": 0, "tb": 48, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionTimeTrackingReport", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionTimeTrackingReport.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 47, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__WarehouseSelectorCard", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared__WarehouseSelectorCard.html", "cl": 0, "ucl": 33, "cal": 33, "tl": 136, "cb": 0, "tb": 50, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared_Error", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Shared_Error.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 29, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -862,7 +873,7 @@ var assemblies = [
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_Create", "rp": "OzonOrdersWeb_Areas_Studio2_Views_User_Create.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 48, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_Edit", "rp": "OzonOrdersWeb_Areas_Studio2_Views_User_Edit.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 55, "cb": 0, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_SetUserAccess", "rp": "OzonOrdersWeb_Areas_Studio2_Views_User_SetUserAccess.html", "cl": 0, "ucl": 17, "cal": 17, "tl": 80, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "rp": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "cl": 0, "ucl": 37, "cal": 37, "tl": 238, "cb": 0, "tb": 100, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "rp": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "cl": 0, "ucl": 41, "cal": 41, "tl": 253, "cb": 0, "tb": 104, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Warehouse_Create", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Warehouse_Create.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 97, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Warehouse_Edit", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Warehouse_Edit.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 56, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Warehouse_Index", "rp": "OzonOrdersWeb_Areas_Studio2_Views_Warehouse_Index.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 100, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -914,35 +925,42 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Api.OzonHandoverApiKeyFilter", "rp": "OzonOrdersWeb_OzonHandoverApiKeyFilter.html", "cl": 19, "ucl": 1, "cal": 20, "tl": 57, "cb": 9, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Api.OzonHandoverImportController", "rp": "OzonOrdersWeb_OzonHandoverImportController.html", "cl": 0, "ucl": 17, "cal": 17, "tl": 64, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Api.OzonHandoverOptions", "rp": "OzonOrdersWeb_OzonHandoverOptions.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.OzonHandoverPartner", "rp": "OzonOrdersWeb_OzonHandoverPartner.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 69, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.OzonHandoverPartnersController", "rp": "OzonOrdersWeb_OzonHandoverPartnersController.html", "cl": 19, "ucl": 0, "cal": 19, "tl": 69, "cb": 14, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.OzonHandoverPartnersResponse", "rp": "OzonOrdersWeb_OzonHandoverPartnersResponse.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 69, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.OzonHandoverPartner", "rp": "OzonOrdersWeb_OzonHandoverPartner.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 81, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.OzonHandoverPartnersController", "rp": "OzonOrdersWeb_OzonHandoverPartnersController.html", "cl": 27, "ucl": 0, "cal": 27, "tl": 81, "cb": 18, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.OzonHandoverPartnersResponse", "rp": "OzonOrdersWeb_OzonHandoverPartnersResponse.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 81, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.OzonReturnDecisionStatusController", "rp": "OzonOrdersWeb_OzonReturnDecisionStatusController.html", "cl": 10, "ucl": 32, "cal": 42, "tl": 78, "cb": 0, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Api.OzonReturnReviewNoticeController", "rp": "OzonOrdersWeb_OzonReturnReviewNoticeController.html", "cl": 44, "ucl": 12, "cal": 56, "tl": 87, "cb": 43, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerAuthController", "rp": "OzonOrdersWeb_PartnerAuthController.html", "cl": 0, "ucl": 48, "cal": 48, "tl": 114, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerCodeVerifyRequest", "rp": "OzonOrdersWeb_PartnerCodeVerifyRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 114, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerEmailRequest", "rp": "OzonOrdersWeb_PartnerEmailRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 114, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "rp": "OzonOrdersWeb_PartnerOrdersController.html", "cl": 0, "ucl": 77, "cal": 77, "tl": 265, "cb": 0, "tb": 67, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkItem", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkItem.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkRequest", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkRequest.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkResponse", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkResponse.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnCabinet", "rp": "OzonOrdersWeb_PartnerReturnCabinet.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnChanges", "rp": "OzonOrdersWeb_PartnerReturnChanges.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnCounts", "rp": "OzonOrdersWeb_PartnerReturnCounts.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnDecision", "rp": "OzonOrdersWeb_PartnerReturnDecision.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnDecisionOneC", "rp": "OzonOrdersWeb_PartnerReturnDecisionOneC.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnEvent", "rp": "OzonOrdersWeb_PartnerReturnEvent.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnMark", "rp": "OzonOrdersWeb_PartnerReturnMark.html", "cl": 3, "ucl": 5, "cal": 8, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnMarkRequest", "rp": "OzonOrdersWeb_PartnerReturnMarkRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnOneC", "rp": "OzonOrdersWeb_PartnerReturnOneC.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnPair", "rp": "OzonOrdersWeb_PartnerReturnPair.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnRow", "rp": "OzonOrdersWeb_PartnerReturnRow.html", "cl": 36, "ucl": 0, "cal": 36, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "rp": "OzonOrdersWeb_PartnerReturnsController.html", "cl": 184, "ucl": 184, "cal": 368, "tl": 706, "cb": 181, "tb": 388, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnShelfAck", "rp": "OzonOrdersWeb_PartnerReturnShelfAck.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnShelfAckRequest", "rp": "OzonOrdersWeb_PartnerReturnShelfAckRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnsResponse", "rp": "OzonOrdersWeb_PartnerReturnsResponse.html", "cl": 4, "ucl": 8, "cal": 12, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnTtn", "rp": "OzonOrdersWeb_PartnerReturnTtn.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 706, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.SetCountriesBody", "rp": "OzonOrdersWeb_SetCountriesBody.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 265, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Api.Partner.SetExemplarsBody", "rp": "OzonOrdersWeb_SetExemplarsBody.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 265, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.OzonShelfWarehouseStockController", "rp": "OzonOrdersWeb_OzonShelfWarehouseStockController.html", "cl": 0, "ucl": 23, "cal": 23, "tl": 58, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerAuthController", "rp": "OzonOrdersWeb_PartnerAuthController.html", "cl": 0, "ucl": 49, "cal": 49, "tl": 117, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerCodeVerifyRequest", "rp": "OzonOrdersWeb_PartnerCodeVerifyRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerEmailRequest", "rp": "OzonOrdersWeb_PartnerEmailRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerGiveoutController", "rp": "OzonOrdersWeb_PartnerGiveoutController.html", "cl": 107, "ucl": 21, "cal": 128, "tl": 236, "cb": 78, "tb": 122, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "rp": "OzonOrdersWeb_PartnerOrdersController.html", "cl": 0, "ucl": 94, "cal": 94, "tl": 299, "cb": 0, "tb": 99, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkItem", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkItem.html", "cl": 3, "ucl": 2, "cal": 5, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkRequest", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkRequest.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnBatchMarkResponse", "rp": "OzonOrdersWeb_PartnerReturnBatchMarkResponse.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnCabinet", "rp": "OzonOrdersWeb_PartnerReturnCabinet.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnChanges", "rp": "OzonOrdersWeb_PartnerReturnChanges.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnCounts", "rp": "OzonOrdersWeb_PartnerReturnCounts.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnDecision", "rp": "OzonOrdersWeb_PartnerReturnDecision.html", "cl": 11, "ucl": 0, "cal": 11, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnDecisionOneC", "rp": "OzonOrdersWeb_PartnerReturnDecisionOneC.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnEvent", "rp": "OzonOrdersWeb_PartnerReturnEvent.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnFacets", "rp": "OzonOrdersWeb_PartnerReturnFacets.html", "cl": 3, "ucl": 3, "cal": 6, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnMark", "rp": "OzonOrdersWeb_PartnerReturnMark.html", "cl": 3, "ucl": 5, "cal": 8, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnMarkRequest", "rp": "OzonOrdersWeb_PartnerReturnMarkRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnOneC", "rp": "OzonOrdersWeb_PartnerReturnOneC.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnPair", "rp": "OzonOrdersWeb_PartnerReturnPair.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnRow", "rp": "OzonOrdersWeb_PartnerReturnRow.html", "cl": 36, "ucl": 0, "cal": 36, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "rp": "OzonOrdersWeb_PartnerReturnsController.html", "cl": 377, "ucl": 112, "cal": 489, "tl": 929, "cb": 353, "tb": 512, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnShelfAck", "rp": "OzonOrdersWeb_PartnerReturnShelfAck.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnShelfAckRequest", "rp": "OzonOrdersWeb_PartnerReturnShelfAckRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnsResponse", "rp": "OzonOrdersWeb_PartnerReturnsResponse.html", "cl": 5, "ucl": 8, "cal": 13, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerReturnTtn", "rp": "OzonOrdersWeb_PartnerReturnTtn.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.PartnerShelfReservation", "rp": "OzonOrdersWeb_PartnerShelfReservation.html", "cl": 6, "ucl": 2, "cal": 8, "tl": 929, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.SetCountriesBody", "rp": "OzonOrdersWeb_SetCountriesBody.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 299, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.Partner.SetExemplarsBody", "rp": "OzonOrdersWeb_SetExemplarsBody.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 299, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.WaybillForm", "rp": "OzonOrdersWeb_WaybillForm.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 104, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Api.WaybillsBotApiController", "rp": "OzonOrdersWeb_WaybillsBotApiController.html", "cl": 0, "ucl": 46, "cal": 46, "tl": 104, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.AdminAreaControllerBase", "rp": "OzonOrdersWeb_AdminAreaControllerBase.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 25, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.AuditLogController", "rp": "OzonOrdersWeb_AuditLogController.html", "cl": 0, "ucl": 27, "cal": 27, "tl": 65, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.DataScopesController", "rp": "OzonOrdersWeb_DataScopesController.html", "cl": 0, "ucl": 212, "cal": 212, "tl": 357, "cb": 0, "tb": 94, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -950,7 +968,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.HomeController", "rp": "OzonOrdersWeb_HomeController.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 37, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.PagesController", "rp": "OzonOrdersWeb_PagesController.html", "cl": 0, "ucl": 102, "cal": 102, "tl": 183, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Controllers.RolesController", "rp": "OzonOrdersWeb_RolesController.html", "cl": 0, "ucl": 304, "cal": 304, "tl": 510, "cb": 0, "tb": 120, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "rp": "OzonOrdersWeb_UsersController.html", "cl": 0, "ucl": 444, "cal": 444, "tl": 663, "cb": 0, "tb": 128, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "rp": "OzonOrdersWeb_UsersController.html", "cl": 0, "ucl": 478, "cal": 478, "tl": 713, "cb": 0, "tb": 148, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Models.DataScopeEditVm", "rp": "OzonOrdersWeb_DataScopeEditVm.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 156, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Models.DataScopeFromTemplateVm", "rp": "OzonOrdersWeb_DataScopeFromTemplateVm.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 250, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Models.DataScopeListItemVm", "rp": "OzonOrdersWeb_DataScopeListItemVm.html", "cl": 5, "ucl": 2, "cal": 7, "tl": 156, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -968,26 +986,26 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Admin.Models.RoleListItemVm", "rp": "OzonOrdersWeb_RoleListItemVm.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 104, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Models.RolePageMatrixRow", "rp": "OzonOrdersWeb_RolePageMatrixRow.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 104, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Models.RolePagePermissionInput", "rp": "OzonOrdersWeb_RolePagePermissionInput.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 104, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserCreatePageVm", "rp": "OzonOrdersWeb_UserCreatePageVm.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserCreateVm", "rp": "OzonOrdersWeb_UserCreateVm.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserDataScopeOption", "rp": "OzonOrdersWeb_UserDataScopeOption.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserEditVm", "rp": "OzonOrdersWeb_UserEditVm.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserEmailChangeVm", "rp": "OzonOrdersWeb_UserEmailChangeVm.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserFieldOverrideRow", "rp": "OzonOrdersWeb_UserFieldOverrideRow.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserListItemVm", "rp": "OzonOrdersWeb_UserListItemVm.html", "cl": 11, "ucl": 0, "cal": 11, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserPageOverrideRow", "rp": "OzonOrdersWeb_UserPageOverrideRow.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserPasswordChangeVm", "rp": "OzonOrdersWeb_UserPasswordChangeVm.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Admin.Models.UsersIndexVm", "rp": "OzonOrdersWeb_UsersIndexVm.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 151, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserCreatePageVm", "rp": "OzonOrdersWeb_UserCreatePageVm.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserCreateVm", "rp": "OzonOrdersWeb_UserCreateVm.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserDataScopeOption", "rp": "OzonOrdersWeb_UserDataScopeOption.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserEditVm", "rp": "OzonOrdersWeb_UserEditVm.html", "cl": 0, "ucl": 17, "cal": 17, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserEmailChangeVm", "rp": "OzonOrdersWeb_UserEmailChangeVm.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserFieldOverrideRow", "rp": "OzonOrdersWeb_UserFieldOverrideRow.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserListItemVm", "rp": "OzonOrdersWeb_UserListItemVm.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserPageOverrideRow", "rp": "OzonOrdersWeb_UserPageOverrideRow.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UserPasswordChangeVm", "rp": "OzonOrdersWeb_UserPasswordChangeVm.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Admin.Models.UsersIndexVm", "rp": "OzonOrdersWeb_UsersIndexVm.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 155, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.OrderList.OrderListColumnCatalog", "rp": "OzonOrdersWeb_OrderListColumnCatalog.html", "cl": 37, "ucl": 3, "cal": 40, "tl": 55, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Admin.Services.DataScopeFilterSummaryService", "rp": "OzonOrdersWeb_DataScopeFilterSummaryService.html", "cl": 218, "ucl": 3, "cal": 221, "tl": 388, "cb": 155, "tb": 180, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.AccessDeniedModel", "rp": "OzonOrdersWeb_AccessDeniedModel.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.ConfirmEmailModel", "rp": "OzonOrdersWeb_ConfirmEmailModel.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 52, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "rp": "OzonOrdersWeb_ExternalLoginModel.html", "cl": 0, "ucl": 115, "cal": 115, "tl": 210, "cb": 0, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "rp": "OzonOrdersWeb_LoginModel.html", "cl": 0, "ucl": 156, "cal": 156, "tl": 345, "cb": 0, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "rp": "OzonOrdersWeb_LogoutModel.html", "cl": 0, "ucl": 36, "cal": 36, "tl": 93, "cb": 0, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "rp": "OzonOrdersWeb_ExternalLoginModel.html", "cl": 0, "ucl": 134, "cal": 134, "tl": 239, "cb": 0, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "rp": "OzonOrdersWeb_LoginModel.html", "cl": 0, "ucl": 123, "cal": 123, "tl": 292, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "rp": "OzonOrdersWeb_LogoutModel.html", "cl": 0, "ucl": 36, "cal": 36, "tl": 94, "cb": 0, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.Manage.EnableAuthenticatorModel", "rp": "OzonOrdersWeb_EnableAuthenticatorModel.html", "cl": 0, "ucl": 65, "cal": 65, "tl": 188, "cb": 0, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.Manage.ManageNavPages", "rp": "OzonOrdersWeb_ManageNavPages.html", "cl": 0, "ucl": 19, "cal": 19, "tl": 123, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.RegisterModel", "rp": "OzonOrdersWeb_RegisterModel.html", "cl": 0, "ucl": 55, "cal": 55, "tl": 177, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Identity.Pages.Account.RegisterModel", "rp": "OzonOrdersWeb_RegisterModel.html", "cl": 0, "ucl": 55, "cal": 55, "tl": 178, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.OneCFresh.Controllers.CatalogController", "rp": "OzonOrdersWeb_CatalogController.html", "cl": 0, "ucl": 152, "cal": 152, "tl": 248, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.OneCFresh.Controllers.DocumentController", "rp": "OzonOrdersWeb_DocumentController.html", "cl": 0, "ucl": 285, "cal": 285, "tl": 456, "cb": 0, "tb": 162, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.OneCFresh.Controllers.HomeController", "rp": "OzonOrdersWeb_HomeController.2.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 31, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1020,15 +1038,16 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.PartnerOffice.Models.RuleLookupOption", "rp": "OzonOrdersWeb_RuleLookupOption.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.PartnerOffice.Models.RuleLookups", "rp": "OzonOrdersWeb_RuleLookups.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Public.AssemblyListOgMetadata", "rp": "OzonOrdersWeb_AssemblyListOgMetadata.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 81, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Public.Controllers.AssemblyListController", "rp": "OzonOrdersWeb_AssemblyListController.html", "cl": 0, "ucl": 183, "cal": 183, "tl": 354, "cb": 0, "tb": 138, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Public.Controllers.PublicGenerateRequest", "rp": "OzonOrdersWeb_PublicGenerateRequest.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 354, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Public.Controllers.AssemblyListController", "rp": "OzonOrdersWeb_AssemblyListController.html", "cl": 25, "ucl": 157, "cal": 182, "tl": 355, "cb": 6, "tb": 138, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Public.Controllers.PublicGenerateRequest", "rp": "OzonOrdersWeb_PublicGenerateRequest.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 355, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Public.OgHtml", "rp": "OzonOrdersWeb_OgHtml.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 17, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "rp": "OzonOrdersWeb_ArmtekController.html", "cl": 0, "ucl": 196, "cal": 196, "tl": 355, "cb": 0, "tb": 94, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.HomeController", "rp": "OzonOrdersWeb_HomeController.3.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "rp": "OzonOrdersWeb_ArmtekController.html", "cl": 0, "ucl": 209, "cal": 209, "tl": 387, "cb": 0, "tb": 94, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.HomeController", "rp": "OzonOrdersWeb_HomeController.3.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 29, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.SviatController", "rp": "OzonOrdersWeb_SviatController.html", "cl": 0, "ucl": 204, "cal": 204, "tl": 381, "cb": 0, "tb": 82, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoiceHeaderRow", "rp": "OzonOrdersWeb_ArmtekInvoiceHeaderRow.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 98, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel", "rp": "OzonOrdersWeb_ArmtekInvoicePageViewModel.html", "cl": 50, "ucl": 2, "cal": 52, "tl": 98, "cb": 46, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekSettlementsPageViewModel", "rp": "OzonOrdersWeb_ArmtekSettlementsPageViewModel.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 98, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Controllers.WaybillsController", "rp": "OzonOrdersWeb_WaybillsController.html", "cl": 22, "ucl": 50, "cal": 72, "tl": 125, "cb": 8, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoiceHeaderRow", "rp": "OzonOrdersWeb_ArmtekInvoiceHeaderRow.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 102, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel", "rp": "OzonOrdersWeb_ArmtekInvoicePageViewModel.html", "cl": 54, "ucl": 2, "cal": 56, "tl": 102, "cb": 50, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekSettlementsPageViewModel", "rp": "OzonOrdersWeb_ArmtekSettlementsPageViewModel.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 102, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Settlements.Models.SviatInvoiceHeaderRow", "rp": "OzonOrdersWeb_SviatInvoiceHeaderRow.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 133, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Settlements.Models.SviatInvoicePageViewModel", "rp": "OzonOrdersWeb_SviatInvoicePageViewModel.html", "cl": 57, "ucl": 16, "cal": 73, "tl": 133, "cb": 49, "tb": 74, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Settlements.Models.SviatSelectionRow", "rp": "OzonOrdersWeb_SviatSelectionRow.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 133, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1086,7 +1105,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.ArmtekCartController", "rp": "OzonOrdersWeb_ArmtekCartController.html", "cl": 0, "ucl": 21, "cal": 21, "tl": 49, "cb": 0, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.ArmtekPriceController", "rp": "OzonOrdersWeb_ArmtekPriceController.html", "cl": 51, "ucl": 233, "cal": 284, "tl": 479, "cb": 11, "tb": 205, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.AssemblyListAccessKeysController", "rp": "OzonOrdersWeb_AssemblyListAccessKeysController.html", "cl": 0, "ucl": 62, "cal": 62, "tl": 127, "cb": 0, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.AssemblyListController", "rp": "OzonOrdersWeb_AssemblyListController.2.html", "cl": 0, "ucl": 373, "cal": 373, "tl": 518, "cb": 0, "tb": 124, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.AssemblyListController", "rp": "OzonOrdersWeb_AssemblyListController.2.html", "cl": 0, "ucl": 372, "cal": 372, "tl": 519, "cb": 0, "tb": 124, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.AvdBasketController", "rp": "OzonOrdersWeb_AvdBasketController.html", "cl": 0, "ucl": 34, "cal": 34, "tl": 89, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.AvdPriceController", "rp": "OzonOrdersWeb_AvdPriceController.html", "cl": 0, "ucl": 69, "cal": 69, "tl": 111, "cb": 0, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Base.BaseTransactionController", "rp": "OzonOrdersWeb_BaseTransactionController.html", "cl": 0, "ucl": 1247, "cal": 1247, "tl": 1956, "cb": 0, "tb": 655, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1120,7 +1139,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.InterpartsSutCurrencyController", "rp": "OzonOrdersWeb_InterpartsSutCurrencyController.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 88, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.InterpartsWarehouseLoginController", "rp": "OzonOrdersWeb_InterpartsWarehouseLoginController.html", "cl": 0, "ucl": 52, "cal": 52, "tl": 98, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.JapartsController", "rp": "OzonOrdersWeb_JapartsController.html", "cl": 0, "ucl": 20, "cal": 20, "tl": 48, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ManufacturersController", "rp": "OzonOrdersWeb_ManufacturersController.html", "cl": 0, "ucl": 44, "cal": 44, "tl": 116, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ManufacturersController", "rp": "OzonOrdersWeb_ManufacturersController.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 117, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.MikadoMskHod20Controller", "rp": "OzonOrdersWeb_MikadoMskHod20Controller.html", "cl": 0, "ucl": 26, "cal": 26, "tl": 58, "cb": 0, "tb": 50, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.MlAutoController", "rp": "OzonOrdersWeb_MlAutoController.html", "cl": 0, "ucl": 25, "cal": 25, "tl": 55, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.MlAutoRuController", "rp": "OzonOrdersWeb_MlAutoRuController.html", "cl": 0, "ucl": 27, "cal": 27, "tl": 63, "cb": 0, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1128,7 +1147,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.MotexController", "rp": "OzonOrdersWeb_MotexController.html", "cl": 0, "ucl": 40, "cal": 40, "tl": 77, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.NikeiController", "rp": "OzonOrdersWeb_NikeiController.html", "cl": 0, "ucl": 31, "cal": 31, "tl": 68, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.OzonClientsController", "rp": "OzonOrdersWeb_OzonClientsController.html", "cl": 0, "ucl": 245, "cal": 245, "tl": 478, "cb": 0, "tb": 100, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProducersController", "rp": "OzonOrdersWeb_ProducersController.html", "cl": 0, "ucl": 104, "cal": 104, "tl": 246, "cb": 0, "tb": 70, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProducersController", "rp": "OzonOrdersWeb_ProducersController.html", "cl": 0, "ucl": 105, "cal": 105, "tl": 247, "cb": 0, "tb": 70, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProductsController", "rp": "OzonOrdersWeb_ProductsController.html", "cl": 0, "ucl": 237, "cal": 237, "tl": 548, "cb": 0, "tb": 90, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProfitLigaController", "rp": "OzonOrdersWeb_ProfitLigaController.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 81, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ShateMController", "rp": "OzonOrdersWeb_ShateMController.html", "cl": 0, "ucl": 67, "cal": 67, "tl": 114, "cb": 0, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1164,7 +1183,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.LabelDownloadRequest", "rp": "OzonOrdersWeb_LabelDownloadRequest.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 432, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.LabelGeneratorController", "rp": "OzonOrdersWeb_LabelGeneratorController.html", "cl": 0, "ucl": 49, "cal": 49, "tl": 100, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.LabelsController", "rp": "OzonOrdersWeb_LabelsController.html", "cl": 94, "ucl": 137, "cal": 231, "tl": 432, "cb": 11, "tb": 94, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.ManualTriggerRequest", "rp": "OzonOrdersWeb_ManualTriggerRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 320, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.ManualTriggerRequest", "rp": "OzonOrdersWeb_ManualTriggerRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 367, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.MarkAsReadRequest", "rp": "OzonOrdersWeb_MarkAsReadRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 1996, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.MikadoMskHod20PriceController", "rp": "OzonOrdersWeb_MikadoMskHod20PriceController.html", "cl": 4, "ucl": 48, "cal": 52, "tl": 97, "cb": 3, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.MlAutoPriceController", "rp": "OzonOrdersWeb_MlAutoPriceController.html", "cl": 102, "ucl": 21, "cal": 123, "tl": 185, "cb": 55, "tb": 98, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1212,7 +1231,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionFilesController", "rp": "OzonOrdersWeb_TransactionFilesController.html", "cl": 0, "ucl": 90, "cal": 90, "tl": 172, "cb": 0, "tb": 122, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionGridLoadBody", "rp": "OzonOrdersWeb_TransactionGridLoadBody.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 505, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionGridPreviewBody", "rp": "OzonOrdersWeb_TransactionGridPreviewBody.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 505, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController", "rp": "OzonOrdersWeb_TransactionJobManagementController.html", "cl": 0, "ucl": 162, "cal": 162, "tl": 320, "cb": 0, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController", "rp": "OzonOrdersWeb_TransactionJobManagementController.html", "cl": 63, "ucl": 139, "cal": 202, "tl": 367, "cb": 2, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobsController", "rp": "OzonOrdersWeb_TransactionJobsController.html", "cl": 0, "ucl": 129, "cal": 129, "tl": 246, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.AcceptedToWarehouseTransactionController", "rp": "OzonOrdersWeb_AcceptedToWarehouseTransactionController.html", "cl": 0, "ucl": 31, "cal": 31, "tl": 86, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.CancelledTransactionController", "rp": "OzonOrdersWeb_CancelledTransactionController.html", "cl": 0, "ucl": 297, "cal": 297, "tl": 529, "cb": 0, "tb": 170, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1249,7 +1268,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Areas.Studio2.DTOs.TrendAnalysisDto", "rp": "OzonOrdersWeb_TrendAnalysisDto.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 235, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.DTOs.WarehouseAnalysisDto", "rp": "OzonOrdersWeb_WarehouseAnalysisDto.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 235, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.DTOs.WarehouseRegionAnalysisDto", "rp": "OzonOrdersWeb_WarehouseRegionAnalysisDto.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 235, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand", "rp": "OzonOrdersWeb_ApiProviderBrand.html", "cl": 24, "ucl": 38, "cal": 62, "tl": 76, "cb": 30, "tb": 209, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand", "rp": "OzonOrdersWeb_ApiProviderBrand.html", "cl": 26, "ucl": 36, "cal": 62, "tl": 76, "cb": 61, "tb": 209, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Helpers.LostByCommissionerTransitHelper", "rp": "OzonOrdersWeb_LostByCommissionerTransitHelper.html", "cl": 79, "ucl": 255, "cal": 334, "tl": 526, "cb": 40, "tb": 146, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Helpers.LostOrdersPreparationResult", "rp": "OzonOrdersWeb_LostOrdersPreparationResult.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 526, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.Studio2.Helpers.OneCStockConfirmationJson", "rp": "OzonOrdersWeb_OneCStockConfirmationJson.html", "cl": 15, "ucl": 6, "cal": 21, "tl": 29, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1421,6 +1440,9 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Authorization.Studio2OrderContextMenuCatalog", "rp": "OzonOrdersWeb_Studio2OrderContextMenuCatalog.html", "cl": 0, "ucl": 23, "cal": 23, "tl": 32, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Authorization.Studio2PimNavMenuCatalog", "rp": "OzonOrdersWeb_Studio2PimNavMenuCatalog.html", "cl": 0, "ucl": 32, "cal": 32, "tl": 40, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Authorization.Studio2RolePageMenuCatalog", "rp": "OzonOrdersWeb_Studio2RolePageMenuCatalog.html", "cl": 140, "ucl": 21, "cal": 161, "tl": 225, "cb": 2, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Authorization.TurnstileValidator", "rp": "OzonOrdersWeb_TurnstileValidator.html", "cl": 0, "ucl": 20, "cal": 20, "tl": 39, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Authorization.UserIpAccessPolicy", "rp": "OzonOrdersWeb_UserIpAccessPolicy.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 19, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Authorization.UserIpAccessStore", "rp": "OzonOrdersWeb_UserIpAccessStore.html", "cl": 39, "ucl": 0, "cal": 39, "tl": 76, "cb": 14, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.AppStatusController", "rp": "OzonOrdersWeb_AppStatusController.html", "cl": 0, "ucl": 71, "cal": 71, "tl": 169, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.CartController", "rp": "OzonOrdersWeb_CartController.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 110, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.HomeController", "rp": "OzonOrdersWeb_HomeController.4.html", "cl": 11, "ucl": 2, "cal": 13, "tl": 51, "cb": 5, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1428,26 +1450,26 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Controllers.JobController", "rp": "OzonOrdersWeb_JobController.html", "cl": 0, "ucl": 731, "cal": 731, "tl": 1340, "cb": 0, "tb": 358, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.MatchFileDataController", "rp": "OzonOrdersWeb_MatchFileDataController.html", "cl": 0, "ucl": 180, "cal": 180, "tl": 319, "cb": 0, "tb": 78, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.OrderItemController", "rp": "OzonOrdersWeb_OrderItemController.html", "cl": 0, "ucl": 24, "cal": 24, "tl": 59, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Controllers.OrdersController", "rp": "OzonOrdersWeb_OrdersController.html", "cl": 0, "ucl": 3144, "cal": 3144, "tl": 6836, "cb": 0, "tb": 1493, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Controllers.OzonExemplarSubmission", "rp": "OzonOrdersWeb_OzonExemplarSubmission.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 1632, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Controllers.OzonProductCountrySelection", "rp": "OzonOrdersWeb_OzonProductCountrySelection.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 1632, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Controllers.OrdersController", "rp": "OzonOrdersWeb_OrdersController.html", "cl": 0, "ucl": 3192, "cal": 3192, "tl": 6911, "cb": 0, "tb": 1511, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Controllers.OzonExemplarSubmission", "rp": "OzonOrdersWeb_OzonExemplarSubmission.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 1703, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Controllers.OzonProductCountrySelection", "rp": "OzonOrdersWeb_OzonProductCountrySelection.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 1703, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.ProfileController", "rp": "OzonOrdersWeb_ProfileController.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 75, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.SidebarSaveSettingRequest", "rp": "OzonOrdersWeb_SidebarSaveSettingRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 81, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.SidebarSettingsController", "rp": "OzonOrdersWeb_SidebarSettingsController.html", "cl": 0, "ucl": 20, "cal": 20, "tl": 81, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Controllers.TransactionController", "rp": "OzonOrdersWeb_TransactionController.html", "cl": 0, "ucl": 362, "cal": 362, "tl": 681, "cb": 0, "tb": 241, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Controllers.UserController", "rp": "OzonOrdersWeb_UserController.html", "cl": 12, "ucl": 180, "cal": 192, "tl": 432, "cb": 0, "tb": 102, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Extensions.ApiClientsExtensions", "rp": "OzonOrdersWeb_ApiClientsExtensions.html", "cl": 0, "ucl": 600, "cal": 600, "tl": 737, "cb": 0, "tb": 194, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Controllers.UserController", "rp": "OzonOrdersWeb_UserController.html", "cl": 12, "ucl": 182, "cal": 194, "tl": 438, "cb": 0, "tb": 102, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Extensions.ApiClientsExtensions", "rp": "OzonOrdersWeb_ApiClientsExtensions.html", "cl": 0, "ucl": 604, "cal": 604, "tl": 745, "cb": 0, "tb": 194, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.ApplicationServicesExtensions", "rp": "OzonOrdersWeb_ApplicationServicesExtensions.html", "cl": 0, "ucl": 265, "cal": 265, "tl": 349, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.AuthorizationExtensions", "rp": "OzonOrdersWeb_AuthorizationExtensions.html", "cl": 36, "ucl": 51, "cal": 87, "tl": 139, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.CacheExtensions", "rp": "OzonOrdersWeb_CacheExtensions.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 37, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.DatabaseExtensions", "rp": "OzonOrdersWeb_DatabaseExtensions.html", "cl": 0, "ucl": 122, "cal": 122, "tl": 171, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.DatabaseMigrationExtensions", "rp": "OzonOrdersWeb_DatabaseMigrationExtensions.html", "cl": 0, "ucl": 21, "cal": 21, "tl": 69, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.HangfireExtensions", "rp": "OzonOrdersWeb_HangfireExtensions.html", "cl": 0, "ucl": 151, "cal": 151, "tl": 271, "cb": 0, "tb": 38, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Extensions.IdentityExtensions", "rp": "OzonOrdersWeb_IdentityExtensions.html", "cl": 40, "ucl": 6, "cal": 46, "tl": 80, "cb": 10, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Extensions.LocalRedirectUrlEncoder", "rp": "OzonOrdersWeb_LocalRedirectUrlEncoder.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Extensions.IdentityExtensions", "rp": "OzonOrdersWeb_IdentityExtensions.html", "cl": 41, "ucl": 18, "cal": 59, "tl": 94, "cb": 10, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Extensions.LocalRedirectUrlEncoder", "rp": "OzonOrdersWeb_LocalRedirectUrlEncoder.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 27, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.MiddlewareExtensions", "rp": "OzonOrdersWeb_MiddlewareExtensions.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Extensions.PartnerOfficeExtensions", "rp": "OzonOrdersWeb_PartnerOfficeExtensions.html", "cl": 1, "ucl": 57, "cal": 58, "tl": 98, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Extensions.RepositoryExtensions", "rp": "OzonOrdersWeb_RepositoryExtensions.html", "cl": 0, "ucl": 204, "cal": 204, "tl": 322, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Extensions.PartnerOfficeExtensions", "rp": "OzonOrdersWeb_PartnerOfficeExtensions.html", "cl": 1, "ucl": 60, "cal": 61, "tl": 101, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Extensions.RepositoryExtensions", "rp": "OzonOrdersWeb_RepositoryExtensions.html", "cl": 0, "ucl": 206, "cal": 206, "tl": 324, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.RuntimeSettingsConfigurationExtensions", "rp": "OzonOrdersWeb_RuntimeSettingsConfigurationExtensions.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.SecurityExtensions", "rp": "OzonOrdersWeb_SecurityExtensions.html", "cl": 0, "ucl": 31, "cal": 31, "tl": 67, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Extensions.SignalRExtensions", "rp": "OzonOrdersWeb_SignalRExtensions.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 21, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1466,7 +1488,9 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Middleware.ImpersonationMiddleware", "rp": "OzonOrdersWeb_ImpersonationMiddleware.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 46, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Middleware.OzonIpWhitelistFilter", "rp": "OzonOrdersWeb_OzonIpWhitelistFilter.html", "cl": 67, "ucl": 9, "cal": 76, "tl": 184, "cb": 32, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Middleware.SecurityHeadersMiddleware", "rp": "OzonOrdersWeb_SecurityHeadersMiddleware.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 47, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Middleware.TrustedProxyMiddleware", "rp": "OzonOrdersWeb_TrustedProxyMiddleware.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 35, "cb": 14, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Middleware.UserHistoryMiddleware", "rp": "OzonOrdersWeb_UserHistoryMiddleware.html", "cl": 0, "ucl": 138, "cal": 138, "tl": 197, "cb": 0, "tb": 66, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Middleware.UserIpAccessMiddleware", "rp": "OzonOrdersWeb_UserIpAccessMiddleware.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 34, "cb": 16, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Middleware.UserScopeInitializerMiddleware", "rp": "OzonOrdersWeb_UserScopeInitializerMiddleware.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 24, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.ModelBinding.OrderNavigationValidationMetadataProvider", "rp": "OzonOrdersWeb_OrderNavigationValidationMetadataProvider.html", "cl": 11, "ucl": 0, "cal": 11, "tl": 47, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.AppInstanceInfo", "rp": "OzonOrdersWeb_AppInstanceInfo.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1474,6 +1498,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Observability.BusinessFailureLoggingFilter", "rp": "OzonOrdersWeb_BusinessFailureLoggingFilter.html", "cl": 76, "ucl": 48, "cal": 124, "tl": 211, "cb": 56, "tb": 132, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.ClientTelemetryController", "rp": "OzonOrdersWeb_ClientTelemetryController.html", "cl": 42, "ucl": 1, "cal": 43, "tl": 111, "cb": 15, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.ClientTelemetryEvent", "rp": "OzonOrdersWeb_ClientTelemetryEvent.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 111, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Observability.ExternalTimeoutExceptionFilter", "rp": "OzonOrdersWeb_ExternalTimeoutExceptionFilter.html", "cl": 26, "ucl": 1, "cal": 27, "tl": 69, "cb": 22, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.FirstWithoutOrderByDiagnostics", "rp": "OzonOrdersWeb_FirstWithoutOrderByDiagnostics.html", "cl": 28, "ucl": 0, "cal": 28, "tl": 61, "cb": 15, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.FrontendOutageNoiseClassifier", "rp": "OzonOrdersWeb_FrontendOutageNoiseClassifier.html", "cl": 93, "ucl": 5, "cal": 98, "tl": 204, "cb": 61, "tb": 68, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.HangfireDistributedLockContentionFilter", "rp": "OzonOrdersWeb_HangfireDistributedLockContentionFilter.html", "cl": 36, "ucl": 4, "cal": 40, "tl": 135, "cb": 29, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1486,7 +1511,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.Observability.ObservabilityOptions", "rp": "OzonOrdersWeb_ObservabilityOptions.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.OutboundRequestLoggingHandler", "rp": "OzonOrdersWeb_OutboundRequestLoggingHandler.html", "cl": 260, "ucl": 12, "cal": 272, "tl": 456, "cb": 216, "tb": 236, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.OutboundTransportFailureClassifier", "rp": "OzonOrdersWeb_OutboundTransportFailureClassifier.html", "cl": 19, "ucl": 11, "cal": 30, "tl": 86, "cb": 30, "tb": 52, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "rp": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "cl": 226, "ucl": 8, "cal": 234, "tl": 382, "cb": 218, "tb": 238, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "rp": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "cl": 229, "ucl": 8, "cal": 237, "tl": 395, "cb": 220, "tb": 240, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.SafeDistributedLockWrapper", "rp": "OzonOrdersWeb_SafeDistributedLockWrapper.html", "cl": 16, "ucl": 0, "cal": 16, "tl": 44, "cb": 5, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.SensitiveDataRedactor", "rp": "OzonOrdersWeb_SensitiveDataRedactor.html", "cl": 51, "ucl": 6, "cal": 57, "tl": 627, "cb": 16, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Observability.SlowDbCommandInterceptor", "rp": "OzonOrdersWeb_SlowDbCommandInterceptor.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 110, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1621,9 +1646,9 @@ var assemblies = [
       { "name": "OzonOrdersWeb.ViewModels.WarehouseViewModels.EditWarehouseViewModel", "rp": "OzonOrdersWeb_EditWarehouseViewModel.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.ViewModels.WarehouseViewModels.WarehouseWithOrdersCount", "rp": "OzonOrdersWeb_WarehouseWithOrdersCount.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Admin.AdminAuditGridDefinition", "rp": "OzonOrdersWeb_AdminAuditGridDefinition.html", "cl": 21, "ucl": 1, "cal": 22, "tl": 40, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Admin.AdminGridRows", "rp": "OzonOrdersWeb_AdminGridRows.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 55, "cb": 13, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Admin.AdminPageGridRow", "rp": "OzonOrdersWeb_AdminPageGridRow.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 55, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Admin.AdminUserGridRow", "rp": "OzonOrdersWeb_AdminUserGridRow.html", "cl": 8, "ucl": 4, "cal": 12, "tl": 55, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Admin.AdminGridRows", "rp": "OzonOrdersWeb_AdminGridRows.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 57, "cb": 13, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Admin.AdminPageGridRow", "rp": "OzonOrdersWeb_AdminPageGridRow.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 57, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Admin.AdminUserGridRow", "rp": "OzonOrdersWeb_AdminUserGridRow.html", "cl": 8, "ucl": 6, "cal": 14, "tl": 57, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingColumn", "rp": "OzonOrdersWeb_ApiMappingColumn.html", "cl": 7, "ucl": 1, "cal": 8, "tl": 105, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingGrid", "rp": "OzonOrdersWeb_ApiMappingGrid.html", "cl": 10, "ucl": 3, "cal": 13, "tl": 105, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiMappingGridBuilders", "rp": "OzonOrdersWeb_ApiMappingGridBuilders.html", "cl": 50, "ucl": 2, "cal": 52, "tl": 105, "cb": 3, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1635,9 +1660,9 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.ApiSettingsGrid.ApiWarehouseRow", "rp": "OzonOrdersWeb_ApiWarehouseRow.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 94, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.AppBuildInfoDisplay", "rp": "OzonOrdersWeb_AppBuildInfoDisplay.html", "cl": 0, "ucl": 23, "cal": 23, "tl": 52, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.ArmtekEtpGridDefinitions", "rp": "OzonOrdersWeb_ArmtekEtpGridDefinitions.html", "cl": 110, "ucl": 4, "cal": 114, "tl": 134, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "rp": "OzonOrdersWeb_SettlementSuppliersOverview.html", "cl": 96, "ucl": 5, "cal": 101, "tl": 177, "cb": 34, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierSummary", "rp": "OzonOrdersWeb_SettlementSupplierSummary.html", "cl": 4, "ucl": 7, "cal": 11, "tl": 177, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierTile", "rp": "OzonOrdersWeb_SettlementSupplierTile.html", "cl": 6, "ucl": 5, "cal": 11, "tl": 177, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "rp": "OzonOrdersWeb_SettlementSuppliersOverview.html", "cl": 135, "ucl": 7, "cal": 142, "tl": 226, "cb": 57, "tb": 86, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierSummary", "rp": "OzonOrdersWeb_SettlementSupplierSummary.html", "cl": 6, "ucl": 5, "cal": 11, "tl": 226, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSupplierTile", "rp": "OzonOrdersWeb_SettlementSupplierTile.html", "cl": 8, "ucl": 3, "cal": 11, "tl": 226, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Cookies.CookiesManeger", "rp": "OzonOrdersWeb_CookiesManeger.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 23, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Currency.CurrencyRateFetchTasks", "rp": "OzonOrdersWeb_CurrencyRateFetchTasks.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Currency.CurrencyRatesSnapshot", "rp": "OzonOrdersWeb_CurrencyRatesSnapshot.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 3, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1645,7 +1670,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Currency.CurrencyRatesViewModelExtensions", "rp": "OzonOrdersWeb_CurrencyRatesViewModelExtensions.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 20, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.DailySummary.DailyWorkSummaryJob", "rp": "OzonOrdersWeb_DailyWorkSummaryJob.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 30, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Directories.ApiProviderBadge", "rp": "OzonOrdersWeb_ApiProviderBadge.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 142, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalog", "rp": "OzonOrdersWeb_ApiSupplierCatalog.html", "cl": 0, "ucl": 60, "cal": 60, "tl": 97, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalog", "rp": "OzonOrdersWeb_ApiSupplierCatalog.html", "cl": 35, "ucl": 25, "cal": 60, "tl": 97, "cb": 0, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Directories.ApiSupplierCatalogRow", "rp": "OzonOrdersWeb_ApiSupplierCatalogRow.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 97, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Directories.CounterpartyMatch", "rp": "OzonOrdersWeb_CounterpartyMatch.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 142, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Directories.DirectoryGridDefinitions", "rp": "OzonOrdersWeb_DirectoryGridDefinitions.html", "cl": 38, "ucl": 1, "cal": 39, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1686,12 +1711,12 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.OrderHistory.OrderHistoryVerificationCell", "rp": "OzonOrdersWeb_OrderHistoryVerificationCell.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 367, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.OrderHistory.SupplierQuotationProviderInfo", "rp": "OzonOrdersWeb_SupplierQuotationProviderInfo.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 47, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.OrderHistory.SupplierQuotationProviders", "rp": "OzonOrdersWeb_SupplierQuotationProviders.html", "cl": 0, "ucl": 33, "cal": 33, "tl": 47, "cb": 0, "tb": 202, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridDataRequest", "rp": "OzonOrdersWeb_AgGridDataRequest.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridExtraFlags", "rp": "OzonOrdersWeb_AgGridExtraFlags.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem", "rp": "OzonOrdersWeb_AgGridFilterModelItem.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestLimits", "rp": "OzonOrdersWeb_AgGridRequestLimits.html", "cl": 11, "ucl": 0, "cal": 11, "tl": 117, "cb": 31, "tb": 38, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "rp": "OzonOrdersWeb_AgGridRequestMapper.html", "cl": 173, "ucl": 25, "cal": 198, "tl": 313, "cb": 176, "tb": 292, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridSortModelItem", "rp": "OzonOrdersWeb_AgGridSortModelItem.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 117, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridDataRequest", "rp": "OzonOrdersWeb_AgGridDataRequest.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridExtraFlags", "rp": "OzonOrdersWeb_AgGridExtraFlags.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem", "rp": "OzonOrdersWeb_AgGridFilterModelItem.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestLimits", "rp": "OzonOrdersWeb_AgGridRequestLimits.html", "cl": 11, "ucl": 0, "cal": 11, "tl": 120, "cb": 31, "tb": 38, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "rp": "OzonOrdersWeb_AgGridRequestMapper.html", "cl": 174, "ucl": 25, "cal": 199, "tl": 314, "cb": 176, "tb": 292, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridSortModelItem", "rp": "OzonOrdersWeb_AgGridSortModelItem.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.BsxGridSettings", "rp": "OzonOrdersWeb_BsxGridSettings.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 550, "cb": 2, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrderGridExtraExpenseDto", "rp": "OzonOrdersWeb_OrderGridExtraExpenseDto.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 253, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrderGridProblemDto", "rp": "OzonOrdersWeb_OrderGridProblemDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 253, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1706,9 +1731,9 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridComputedResolver", "rp": "OzonOrdersWeb_OrdersGridComputedResolver.html", "cl": 0, "ucl": 23, "cal": 23, "tl": 51, "cb": 0, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridDataResult", "rp": "OzonOrdersWeb_OrdersGridDataResult.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 253, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridExtraFilters", "rp": "OzonOrdersWeb_OrdersGridExtraFilters.html", "cl": 44, "ucl": 64, "cal": 108, "tl": 184, "cb": 35, "tb": 169, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsRequest", "rp": "OzonOrdersWeb_OrdersGridFacetsRequest.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 203, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsResult", "rp": "OzonOrdersWeb_OrdersGridFacetsResult.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 203, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "rp": "OzonOrdersWeb_OrdersGridFacetsService.html", "cl": 3, "ucl": 86, "cal": 89, "tl": 203, "cb": 30, "tb": 102, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsRequest", "rp": "OzonOrdersWeb_OrdersGridFacetsRequest.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 242, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsResult", "rp": "OzonOrdersWeb_OrdersGridFacetsResult.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 242, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "rp": "OzonOrdersWeb_OrdersGridFacetsService.html", "cl": 21, "ucl": 89, "cal": 110, "tl": 242, "cb": 30, "tb": 106, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFeedPriceService", "rp": "OzonOrdersWeb_OrdersGridFeedPriceService.html", "cl": 0, "ucl": 79, "cal": 79, "tl": 141, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFilterOptionsDto", "rp": "OzonOrdersWeb_OrdersGridFilterOptionsDto.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 140, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFilterOptionsService", "rp": "OzonOrdersWeb_OrdersGridFilterOptionsService.html", "cl": 0, "ucl": 57, "cal": 57, "tl": 140, "cb": 0, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1718,7 +1743,7 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFormulaTranslator", "rp": "OzonOrdersWeb_OrdersGridFormulaTranslator.html", "cl": 148, "ucl": 75, "cal": 223, "tl": 430, "cb": 131, "tb": 272, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridGrouping", "rp": "OzonOrdersWeb_OrdersGridGrouping.html", "cl": 7, "ucl": 42, "cal": 49, "tl": 79, "cb": 2, "tb": 148, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridHistoryItemDto", "rp": "OzonOrdersWeb_OrdersGridHistoryItemDto.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 226, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters", "rp": "OzonOrdersWeb_OrdersGridMultiValueFilters.html", "cl": 6, "ucl": 28, "cal": 34, "tl": 80, "cb": 0, "tb": 47, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters", "rp": "OzonOrdersWeb_OrdersGridMultiValueFilters.html", "cl": 15, "ucl": 21, "cal": 36, "tl": 83, "cb": 25, "tb": 47, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOption", "rp": "OzonOrdersWeb_OrdersGridOption.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 140, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOrderCardDto", "rp": "OzonOrdersWeb_OrdersGridOrderCardDto.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 226, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridOrderCardService", "rp": "OzonOrdersWeb_OrdersGridOrderCardService.html", "cl": 0, "ucl": 108, "cal": 108, "tl": 226, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1728,14 +1753,14 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridRefreshStatusesRequest", "rp": "OzonOrdersWeb_OrdersGridRefreshStatusesRequest.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 112, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridRowHydrator", "rp": "OzonOrdersWeb_OrdersGridRowHydrator.html", "cl": 0, "ucl": 27, "cal": 27, "tl": 66, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridScopedQuery", "rp": "OzonOrdersWeb_OrdersGridScopedQuery.html", "cl": 0, "ucl": 50, "cal": 50, "tl": 113, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetDto", "rp": "OzonOrdersWeb_OrdersGridSidebarPresetDto.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 193, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService", "rp": "OzonOrdersWeb_OrdersGridSidebarPresetsService.html", "cl": 36, "ucl": 51, "cal": 87, "tl": 193, "cb": 47, "tb": 70, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetDto", "rp": "OzonOrdersWeb_OrdersGridSidebarPresetDto.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 194, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService", "rp": "OzonOrdersWeb_OrdersGridSidebarPresetsService.html", "cl": 37, "ucl": 51, "cal": 88, "tl": 194, "cb": 47, "tb": 70, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSorting", "rp": "OzonOrdersWeb_OrdersGridSorting.html", "cl": 46, "ucl": 2, "cal": 48, "tl": 83, "cb": 10, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusHistoryItemDto", "rp": "OzonOrdersWeb_OrdersGridStatusHistoryItemDto.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 226, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshResult", "rp": "OzonOrdersWeb_OrdersGridStatusRefreshResult.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 112, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshService", "rp": "OzonOrdersWeb_OrdersGridStatusRefreshService.html", "cl": 38, "ucl": 2, "cal": 40, "tl": 112, "cb": 18, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserContext", "rp": "OzonOrdersWeb_OrdersGridUserContext.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 113, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService", "rp": "OzonOrdersWeb_OrdersGridUserSettingsService.html", "cl": 45, "ucl": 4, "cal": 49, "tl": 124, "cb": 22, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService", "rp": "OzonOrdersWeb_OrdersGridUserSettingsService.html", "cl": 53, "ucl": 4, "cal": 57, "tl": 145, "cb": 25, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.ProductAnalogsDto", "rp": "OzonOrdersWeb_ProductAnalogsDto.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 273, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.ProductCardAnalogDto", "rp": "OzonOrdersWeb_ProductCardAnalogDto.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 273, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.Grid.ProductCardBrandDto", "rp": "OzonOrdersWeb_ProductCardBrandDto.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 273, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1755,8 +1780,8 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Orders.OrderReturnInfoService", "rp": "OzonOrdersWeb_OrderReturnInfoService.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 82, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusReconcileJob", "rp": "OzonOrdersWeb_OrdersClientStatusReconcileJob.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 87, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusRefreshJob", "rp": "OzonOrdersWeb_OrdersClientStatusRefreshJob.html", "cl": 0, "ucl": 19, "cal": 19, "tl": 46, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncResult", "rp": "OzonOrdersWeb_OrdersClientStatusSyncResult.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 271, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncService", "rp": "OzonOrdersWeb_OrdersClientStatusSyncService.html", "cl": 0, "ucl": 152, "cal": 152, "tl": 271, "cb": 0, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncResult", "rp": "OzonOrdersWeb_OrdersClientStatusSyncResult.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 275, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncService", "rp": "OzonOrdersWeb_OrdersClientStatusSyncService.html", "cl": 0, "ucl": 156, "cal": 156, "tl": 275, "cb": 0, "tb": 62, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.OrdersIndexClientStatusRefreshService", "rp": "OzonOrdersWeb_OrdersIndexClientStatusRefreshService.html", "cl": 0, "ucl": 21, "cal": 21, "tl": 65, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.OrdersIndexPageDetailsService", "rp": "OzonOrdersWeb_OrdersIndexPageDetailsService.html", "cl": 0, "ucl": 39, "cal": 39, "tl": 111, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Orders.OrdersIndexPageViewData", "rp": "OzonOrdersWeb_OrdersIndexPageViewData.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 121, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1783,10 +1808,13 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerGridRows", "rp": "OzonOrdersWeb_PartnerGridRows.html", "cl": 24, "ucl": 5, "cal": 29, "tl": 73, "cb": 9, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOneCWarehouses", "rp": "OzonOrdersWeb_PartnerOneCWarehouses.html", "cl": 29, "ucl": 0, "cal": 29, "tl": 81, "cb": 18, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService", "rp": "OzonOrdersWeb_PartnerOrderActionsService.html", "cl": 51, "ucl": 158, "cal": 209, "tl": 381, "cb": 21, "tb": 112, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService", "rp": "OzonOrdersWeb_PartnerOrderStatusService.html", "cl": 64, "ucl": 10, "cal": 74, "tl": 141, "cb": 34, "tb": 52, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService", "rp": "OzonOrdersWeb_PartnerOrderStatusService.html", "cl": 93, "ucl": 16, "cal": 109, "tl": 182, "cb": 45, "tb": 70, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOzonAssembly", "rp": "OzonOrdersWeb_PartnerOzonAssembly.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 48, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerOzonAssemblyResult", "rp": "OzonOrdersWeb_PartnerOzonAssemblyResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 48, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerPrintedLabel", "rp": "OzonOrdersWeb_PartnerPrintedLabel.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 61, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnRecovery", "rp": "OzonOrdersWeb_PartnerShelfReturnRecovery.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 188, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnService", "rp": "OzonOrdersWeb_PartnerShelfReturnService.html", "cl": 109, "ucl": 17, "cal": 126, "tl": 188, "cb": 73, "tb": 104, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Partners.PartnerShelfStockService", "rp": "OzonOrdersWeb_PartnerShelfStockService.html", "cl": 81, "ucl": 1, "cal": 82, "tl": 141, "cb": 38, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerShipRequirements", "rp": "OzonOrdersWeb_PartnerShipRequirements.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 61, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerStatusChange", "rp": "OzonOrdersWeb_PartnerStatusChange.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 38, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.Partners.PartnerStatusNotifier", "rp": "OzonOrdersWeb_PartnerStatusNotifier.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 38, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1957,10 +1985,15 @@ var assemblies = [
       { "name": "OzonOrdersWeb.WebServices.WarehouseStock.OzonArticleInfo", "rp": "OzonOrdersWeb_OzonArticleInfo.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 183, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.WarehouseStock.OzonClientListing", "rp": "OzonOrdersWeb_OzonClientListing.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 183, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.WebServices.WarehouseStock.WarehouseStockOzonEnricher", "rp": "OzonOrdersWeb_WarehouseStockOzonEnricher.html", "cl": 0, "ucl": 97, "cal": 97, "tl": 183, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Waybills.WaybillDuplicateException", "rp": "OzonOrdersWeb_WaybillDuplicateException.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 159, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Waybills.WaybillSaveRequest", "rp": "OzonOrdersWeb_WaybillSaveRequest.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 159, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Waybills.WaybillSaveResult", "rp": "OzonOrdersWeb_WaybillSaveResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 159, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Waybills.WaybillSaveService", "rp": "OzonOrdersWeb_WaybillSaveService.html", "cl": 75, "ucl": 26, "cal": 101, "tl": 159, "cb": 56, "tb": 86, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonOrdersWeb.WebServices.Waybills.WaybillUploadPage", "rp": "OzonOrdersWeb_WaybillUploadPage.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 159, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonWebApp.Controllers.ExcludedArticlesController", "rp": "OzonOrdersWeb_ExcludedArticlesController.html", "cl": 0, "ucl": 55, "cal": 55, "tl": 119, "cb": 0, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PartsInfo.Cache.UrlResponseCacheService", "rp": "OzonOrdersWeb_UrlResponseCacheService.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PartsInfo.HttpUtils.ProxyHttpClientService", "rp": "OzonOrdersWeb_ProxyHttpClientService.html", "cl": 36, "ucl": 2, "cal": 38, "tl": 84, "cb": 16, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Program", "rp": "OzonOrdersWeb_Program.html", "cl": 0, "ucl": 330, "cal": 330, "tl": 481, "cb": 0, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Program", "rp": "OzonOrdersWeb_Program.html", "cl": 0, "ucl": 338, "cal": 338, "tl": 492, "cb": 0, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "ShippedToClientTransactionController", "rp": "OzonOrdersWeb_ShippedToClientTransactionController.html", "cl": 0, "ucl": 695, "cal": 695, "tl": 1163, "cb": 0, "tb": 320, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SlqStudio.Controllers.ConfigController", "rp": "OzonOrdersWeb_ConfigController.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 64, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SlqStudio.Controllers.DatabaseController", "rp": "OzonOrdersWeb_DatabaseController.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 51, "cb": 0, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -1999,7 +2032,7 @@ var assemblies = [
       { "name": "ColumnMappingExcel", "rp": "OzonRepositories_ColumnMappingExcel.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "ExcelMappingRepository", "rp": "OzonRepositories_ExcelMappingRepository.html", "cl": 0, "ucl": 38, "cal": 38, "tl": 72, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.Areas.OzonCards.ViewModels.ExcelMappingRequest", "rp": "OzonRepositories_ExcelMappingRequest.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 14, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonRepositories.Context.ApplicationDbContext", "rp": "OzonRepositories_ApplicationDbContext.html", "cl": 1104, "ucl": 2, "cal": 1106, "tl": 1282, "cb": 4, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Context.ApplicationDbContext", "rp": "OzonRepositories_ApplicationDbContext.html", "cl": 1112, "ucl": 2, "cal": 1114, "tl": 1291, "cb": 4, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Context.ApplicationDbContextFactory", "rp": "OzonRepositories_ApplicationDbContextFactory.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 32, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Context.BitrixContext", "rp": "OzonRepositories_BitrixContext.html", "cl": 32, "ucl": 0, "cal": 32, "tl": 48, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Context.Identity.CustomIdentityUser", "rp": "OzonRepositories_CustomIdentityUser.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2021,7 +2054,7 @@ var assemblies = [
       { "name": "OzonRepositories.Data.EmailMessageInboxRepository", "rp": "OzonRepositories_EmailMessageInboxRepository.html", "cl": 27, "ucl": 31, "cal": 58, "tl": 115, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.EmailRoutingRuleRepository", "rp": "OzonRepositories_EmailRoutingRuleRepository.html", "cl": 9, "ucl": 21, "cal": 30, "tl": 73, "cb": 1, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.EtProducerMarketPrefixResolver", "rp": "OzonRepositories_EtProducerMarketPrefixResolver.html", "cl": 11, "ucl": 37, "cal": 48, "tl": 92, "cb": 4, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonRepositories.Data.EtProducerRepository", "rp": "OzonRepositories_EtProducerRepository.html", "cl": 10, "ucl": 146, "cal": 156, "tl": 309, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Data.EtProducerRepository", "rp": "OzonRepositories_EtProducerRepository.html", "cl": 22, "ucl": 134, "cal": 156, "tl": 309, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.ExcludedArticleRepository", "rp": "OzonRepositories_ExcludedArticleRepository.html", "cl": 0, "ucl": 53, "cal": 53, "tl": 98, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.ExpenseTypeRepository", "rp": "OzonRepositories_ExpenseTypeRepository.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 51, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.FidStatRepository", "rp": "OzonRepositories_FidStatRepository.html", "cl": 0, "ucl": 46, "cal": 46, "tl": 94, "cb": 0, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2037,7 +2070,7 @@ var assemblies = [
       { "name": "OzonRepositories.Data.OrderHistoryOneCPostingRepository", "rp": "OzonRepositories_OrderHistoryOneCPostingRepository.html", "cl": 0, "ucl": 36, "cal": 36, "tl": 78, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.OrderHistoryRepository", "rp": "OzonRepositories_OrderHistoryRepository.html", "cl": 0, "ucl": 43, "cal": 43, "tl": 83, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.OrderItemRepository", "rp": "OzonRepositories_OrderItemRepository.html", "cl": 0, "ucl": 109, "cal": 109, "tl": 208, "cb": 0, "tb": 36, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonRepositories.Data.OrderRepository", "rp": "OzonRepositories_OrderRepository.html", "cl": 235, "ucl": 526, "cal": 761, "tl": 1437, "cb": 63, "tb": 296, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Data.OrderRepository", "rp": "OzonRepositories_OrderRepository.html", "cl": 240, "ucl": 521, "cal": 761, "tl": 1437, "cb": 67, "tb": 296, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.OrderReturnRepository", "rp": "OzonRepositories_OrderReturnRepository.html", "cl": 125, "ucl": 174, "cal": 299, "tl": 496, "cb": 35, "tb": 106, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.OrderReturnUpsertResult", "rp": "OzonRepositories_OrderReturnUpsertResult.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 496, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Data.OrdersFileMetadataRepository", "rp": "OzonRepositories_OrdersFileMetadataRepository.html", "cl": 0, "ucl": 18, "cal": 18, "tl": 48, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2086,14 +2119,19 @@ var assemblies = [
       { "name": "OzonRepositories.Migrations.AddOrdersGridUserSettingsVersion", "rp": "OzonRepositories_AddOrdersGridUserSettingsVersion.html", "cl": 0, "ucl": 10170, "cal": 10170, "tl": 10512, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddOrdersUpdatedAtIndex", "rp": "OzonRepositories_AddOrdersUpdatedAtIndex.html", "cl": 0, "ucl": 10165, "cal": 10165, "tl": 10507, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddOrderTriggers", "rp": "OzonRepositories_AddOrderTriggers.html", "cl": 0, "ucl": 460, "cal": 460, "tl": 506, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddOzonHandoverAppStatus", "rp": "OzonRepositories_AddOzonHandoverAppStatus.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddOzonHandoverImport", "rp": "OzonRepositories_AddOzonHandoverImport.html", "cl": 0, "ucl": 10804, "cal": 10804, "tl": 11168, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddOzonHandoverReturnDetails", "rp": "OzonRepositories_AddOzonHandoverReturnDetails.html", "cl": 0, "ucl": 10988, "cal": 10988, "tl": 11387, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddOzonStatusTransitionOutbox", "rp": "OzonRepositories_AddOzonStatusTransitionOutbox.html", "cl": 0, "ucl": 11292, "cal": 11292, "tl": 11670, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddPartnerEmailLogin", "rp": "OzonRepositories_AddPartnerEmailLogin.html", "cl": 0, "ucl": 11350, "cal": 11350, "tl": 11729, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddPartnerOffice", "rp": "OzonRepositories_AddPartnerOffice.html", "cl": 0, "ucl": 11400, "cal": 11400, "tl": 11787, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddPartnerOneCWarehouse", "rp": "OzonRepositories_AddPartnerOneCWarehouse.html", "cl": 0, "ucl": 12559, "cal": 12559, "tl": 12956, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddPartnerOrderReturnMark", "rp": "OzonRepositories_AddPartnerOrderReturnMark.html", "cl": 0, "ucl": 12795, "cal": 12795, "tl": 13198, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddPartnerReturnClients", "rp": "OzonRepositories_AddPartnerReturnClients.html", "cl": 0, "ucl": 12443, "cal": 12443, "tl": 12839, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddPartnerShelfReturn", "rp": "OzonRepositories_AddPartnerShelfReturn.html", "cl": 0, "ucl": 12767, "cal": 12767, "tl": 13170, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddPartnerShipmentConfirmation", "rp": "OzonRepositories_AddPartnerShipmentConfirmation.html", "cl": 0, "ucl": 12578, "cal": 12578, "tl": 12972, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddPriceSourceToOneCOzonSyncProfile", "rp": "OzonRepositories_AddPriceSourceToOneCOzonSyncProfile.html", "cl": 0, "ucl": 12131, "cal": 12131, "tl": 12523, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddReturnToShelfAppStatus", "rp": "OzonRepositories_AddReturnToShelfAppStatus.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 33, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddSupplierOrderIntents", "rp": "OzonRepositories_AddSupplierOrderIntents.html", "cl": 0, "ucl": 11385, "cal": 11385, "tl": 11761, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddSupplierReceiptContractLink", "rp": "OzonRepositories_AddSupplierReceiptContractLink.html", "cl": 0, "ucl": 11856, "cal": 11856, "tl": 12236, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddSviatInvoiceItemCountry", "rp": "OzonRepositories_AddSviatInvoiceItemCountry.html", "cl": 0, "ucl": 12385, "cal": 12385, "tl": 12778, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2104,8 +2142,9 @@ var assemblies = [
       { "name": "OzonRepositories.Migrations.AddTransactionTypeSettings", "rp": "OzonRepositories_AddTransactionTypeSettings.html", "cl": 0, "ucl": 10413, "cal": 10413, "tl": 10760, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddUserSidebarSettings", "rp": "OzonRepositories_AddUserSidebarSettings.html", "cl": 0, "ucl": 10226, "cal": 10226, "tl": 10572, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddWarehouseTargetFlag", "rp": "OzonRepositories_AddWarehouseTargetFlag.html", "cl": 0, "ucl": 12554, "cal": 12554, "tl": 12951, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.AddWaybills", "rp": "OzonRepositories_AddWaybills.html", "cl": 0, "ucl": 12835, "cal": 12835, "tl": 13245, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.AddZZapCartItems", "rp": "OzonRepositories_AddZZapCartItems.html", "cl": 0, "ucl": 10400, "cal": 10400, "tl": 10750, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OzonRepositories.Migrations.ApplicationDbContextModelSnapshot", "rp": "OzonRepositories_ApplicationDbContextModelSnapshot.html", "cl": 0, "ucl": 12539, "cal": 12539, "tl": 12910, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OzonRepositories.Migrations.ApplicationDbContextModelSnapshot", "rp": "OzonRepositories_ApplicationDbContextModelSnapshot.html", "cl": 0, "ucl": 12775, "cal": 12775, "tl": 13156, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.Baseline", "rp": "OzonRepositories_Baseline.html", "cl": 0, "ucl": 17069, "cal": 17069, "tl": 18075, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.OneCOzonCaseSensitiveOfferIds", "rp": "OzonRepositories_OneCOzonCaseSensitiveOfferIds.html", "cl": 0, "ucl": 12522, "cal": 12522, "tl": 12915, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonRepositories.Migrations.OzonIdentityOrder.Baseline", "rp": "OzonRepositories_Baseline.2.html", "cl": 0, "ucl": 643, "cal": 643, "tl": 729, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2143,10 +2182,10 @@ var assemblies = [
       { "name": "AppRepository.ApiServices.OzonApi.OzonChatManager", "rp": "Services_OzonChatManager.html", "cl": 0, "ucl": 108, "cal": 108, "tl": 257, "cb": 0, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "AppRepository.ApiServices.OzonApi.OzonOnlyWebProxy", "rp": "Services_OzonOnlyWebProxy.html", "cl": 4, "ucl": 1, "cal": 5, "tl": 23, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "CurrencyNormalizer", "rp": "Services_CurrencyNormalizer.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 29, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "InterpartsApiConfig", "rp": "Services_InterpartsApiConfig.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 5, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "InterpartsApiConfig", "rp": "Services_InterpartsApiConfig.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 5, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OrderSummaryCache", "rp": "Services_OrderSummaryCache.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 34, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OServices.FiltersServices.FilterModels.CategoryCommissionFilterModel", "rp": "Services_CategoryCommissionFilterModel.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "OServices.FiltersServices.FilterModels.OrderFilterModel", "rp": "Services_OrderFilterModel.html", "cl": 85, "ucl": 0, "cal": 85, "tl": 260, "cb": 10, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "OServices.FiltersServices.FilterModels.OrderFilterModel", "rp": "Services_OrderFilterModel.html", "cl": 86, "ucl": 0, "cal": 86, "tl": 266, "cb": 10, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OServices.FiltersServices.FilterModels.ProductFilterModel", "rp": "Services_ProductFilterModel.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 14, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "OzonOrdersWeb.ViewModels.OzonClientViewModels.YandexClient", "rp": "Services_YandexClient.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "PdfBuilderFactory", "rp": "Services_PdfBuilderFactory.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 16, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2157,7 +2196,7 @@ var assemblies = [
       { "name": "ProductPriceItemResponse", "rp": "Services_ProductPriceItemResponse.html", "cl": 6, "ucl": 2, "cal": 8, "tl": 29, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "ProductPriceMarketingAction", "rp": "Services_ProductPriceMarketingAction.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "ProductPricesResponse", "rp": "Services_ProductPricesResponse.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "ProductStocksRequestFilter", "rp": "Services_ProductStocksRequestFilter.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "ProductStocksRequestFilter", "rp": "Services_ProductStocksRequestFilter.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 8, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Role", "rp": "Services_Role.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.AccessControl.DataScopeEvaluator", "rp": "Services_DataScopeEvaluator.html", "cl": 67, "ucl": 27, "cal": 94, "tl": 165, "cb": 40, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.AccessControl.UserDataScope", "rp": "Services_UserDataScope.html", "cl": 16, "ucl": 0, "cal": 16, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2242,60 +2281,61 @@ var assemblies = [
       { "name": "Services.ApiServices._1CApi.Nomenclature.ProducerValueResolver", "rp": "Services_ProducerValueResolver.html", "cl": 41, "ucl": 2, "cal": 43, "tl": 91, "cb": 18, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Nomenclature.ProductQuery", "rp": "Services_ProductQuery.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 293, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Nomenclature.ShadowOutcome", "rp": "Services_ShadowOutcome.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 80, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData", "rp": "Services_OData.html", "cl": 1083, "ucl": 875, "cal": 1958, "tl": 3959, "cb": 514, "tb": 853, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData", "rp": "Services_OData.html", "cl": 1085, "ucl": 876, "cal": 1961, "tl": 3975, "cb": 515, "tb": 855, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.ExistingReceipt", "rp": "Services_ExistingReceipt.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 123, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.GtdCreateResult", "rp": "Services_GtdCreateResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 91, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.IOneCNomenclatureService", "rp": "Services_IOneCNomenclatureService.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 872, "cb": 3, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.IOneCNomenclatureService", "rp": "Services_IOneCNomenclatureService.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 875, "cb": 3, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.IOneCODataReferenceService", "rp": "Services_IOneCODataReferenceService.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 415, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataAccountingStockBalance", "rp": "Services_ODataAccountingStockBalance.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataContract", "rp": "Services_ODataContract.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataContractFull", "rp": "Services_ODataContractFull.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataContractFull", "rp": "Services_ODataContractFull.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataCounterparty", "rp": "Services_ODataCounterparty.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 116, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataCounterpartyFull", "rp": "Services_ODataCounterpartyFull.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataCounterpartyFull", "rp": "Services_ODataCounterpartyFull.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataCountry", "rp": "Services_ODataCountry.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataCurrency", "rp": "Services_ODataCurrency.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocHeader", "rp": "Services_ODataDocHeader.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocNomenclatureLine", "rp": "Services_ODataDocNomenclatureLine.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocHeader", "rp": "Services_ODataDocHeader.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocNomenclatureLine", "rp": "Services_ODataDocNomenclatureLine.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocumentResponse", "rp": "Services_ODataDocumentResponse.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 20, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataDocumentWithComment", "rp": "Services_ODataDocumentWithComment.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 20, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataErrorDetail", "rp": "Services_ODataErrorDetail.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataErrorMessage", "rp": "Services_ODataErrorMessage.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataErrorResponse", "rp": "Services_ODataErrorResponse.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseDocHeader", "rp": "Services_ODataExpenseDocHeader.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseDocHeader", "rp": "Services_ODataExpenseDocHeader.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseDocument", "rp": "Services_ODataExpenseDocument.html", "cl": 0, "ucl": 14, "cal": 14, "tl": 65, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseDocumentLine", "rp": "Services_ODataExpenseDocumentLine.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 65, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseLine", "rp": "Services_ODataExpenseLine.html", "cl": 0, "ucl": 20, "cal": 20, "tl": 44, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataExpenseRequest", "rp": "Services_ODataExpenseRequest.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 44, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataGtdCode", "rp": "Services_ODataGtdCode.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryAdjustmentLine", "rp": "Services_ODataInventoryAdjustmentLine.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryAdjustmentRequest", "rp": "Services_ODataInventoryAdjustmentRequest.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryDocumentTemplate", "rp": "Services_ODataInventoryDocumentTemplate.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryAdjustmentLine", "rp": "Services_ODataInventoryAdjustmentLine.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryAdjustmentRequest", "rp": "Services_ODataInventoryAdjustmentRequest.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataInventoryDocumentTemplate", "rp": "Services_ODataInventoryDocumentTemplate.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataListResponse\u003CT\u003E", "rp": "Services_ODataListResponse_1.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataMovementTabRow", "rp": "Services_ODataMovementTabRow.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataMovementTabRow", "rp": "Services_ODataMovementTabRow.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataNomenclature", "rp": "Services_ODataNomenclature.html", "cl": 4, "ucl": 1, "cal": 5, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataNomenclatureFull", "rp": "Services_ODataNomenclatureFull.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataNomenclatureFull", "rp": "Services_ODataNomenclatureFull.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataNomenclatureProperty", "rp": "Services_ODataNomenclatureProperty.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataOrganization", "rp": "Services_ODataOrganization.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataOrganizationFull", "rp": "Services_ODataOrganizationFull.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataPaymentListItem", "rp": "Services_ODataPaymentListItem.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataOrganizationFull", "rp": "Services_ODataOrganizationFull.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataPaymentListItem", "rp": "Services_ODataPaymentListItem.html", "cl": 0, "ucl": 9, "cal": 9, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataPropertyValue", "rp": "Services_ODataPropertyValue.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptDocHeader", "rp": "Services_ODataReceiptDocHeader.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptDocHeader", "rp": "Services_ODataReceiptDocHeader.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptLine", "rp": "Services_ODataReceiptLine.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 46, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptListItem", "rp": "Services_ODataReceiptListItem.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptListItem", "rp": "Services_ODataReceiptListItem.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataReceiptRequest", "rp": "Services_ODataReceiptRequest.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 46, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReserveTabRow", "rp": "Services_ODataReserveTabRow.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockBalance", "rp": "Services_ODataStockBalance.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockMovement", "rp": "Services_ODataStockMovement.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockRecord", "rp": "Services_ODataStockRecord.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockTurnover", "rp": "Services_ODataStockTurnover.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferDocHeader", "rp": "Services_ODataTransferDocHeader.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataReserveTabRow", "rp": "Services_ODataReserveTabRow.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockBalance", "rp": "Services_ODataStockBalance.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockMovement", "rp": "Services_ODataStockMovement.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockRecord", "rp": "Services_ODataStockRecord.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataStockTurnover", "rp": "Services_ODataStockTurnover.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferDocHeader", "rp": "Services_ODataTransferDocHeader.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferDocument", "rp": "Services_ODataTransferDocument.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 65, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferDocumentLine", "rp": "Services_ODataTransferDocumentLine.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 65, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferLine", "rp": "Services_ODataTransferLine.html", "cl": 6, "ucl": 1, "cal": 7, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferListItem", "rp": "Services_ODataTransferListItem.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferListItem", "rp": "Services_ODataTransferListItem.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataTransferRequest", "rp": "Services_ODataTransferRequest.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 24, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataVatRate", "rp": "Services_ODataVatRate.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.Models.ODataWarehouse", "rp": "Services_ODataWarehouse.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 116, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.Models.ODataWarehouseFull", "rp": "Services_ODataWarehouseFull.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.Models.ODataWarehouseFull", "rp": "Services_ODataWarehouseFull.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 237, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCDocumentDetails", "rp": "Services_OneCDocumentDetails.html", "cl": 0, "ucl": 16, "cal": 16, "tl": 248, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCDocumentLineDetails", "rp": "Services_OneCDocumentLineDetails.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 248, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCDocumentPostingException", "rp": "Services_OneCDocumentPostingException.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 32, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2306,15 +2346,15 @@ var assemblies = [
       { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureCreationLock", "rp": "Services_OneCNomenclatureCreationLock.html", "cl": 0, "ucl": 42, "cal": 42, "tl": 97, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureMapStore", "rp": "Services_OneCNomenclatureMapStore.html", "cl": 0, "ucl": 133, "cal": 133, "tl": 283, "cb": 0, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureMapSyncJob", "rp": "Services_OneCNomenclatureMapSyncJob.html", "cl": 0, "ucl": 80, "cal": 80, "tl": 152, "cb": 0, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureOrigin", "rp": "Services_OneCNomenclatureOrigin.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 872, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureResult", "rp": "Services_OneCNomenclatureResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 872, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "rp": "Services_OneCNomenclatureService.html", "cl": 489, "ucl": 74, "cal": 563, "tl": 1139, "cb": 270, "tb": 353, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureOrigin", "rp": "Services_OneCNomenclatureOrigin.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 875, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureResult", "rp": "Services_OneCNomenclatureResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 875, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "rp": "Services_OneCNomenclatureService.html", "cl": 490, "ucl": 75, "cal": 565, "tl": 1142, "cb": 271, "tb": 355, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataConfig", "rp": "Services_OneCODataConfig.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataConstants", "rp": "Services_OneCODataConstants.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 29, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataError", "rp": "Services_OneCODataError.html", "cl": 17, "ucl": 1, "cal": 18, "tl": 52, "cb": 7, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataErrorFormatter", "rp": "Services_OneCODataErrorFormatter.html", "cl": 22, "ucl": 10, "cal": 32, "tl": 76, "cb": 23, "tb": 32, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataException", "rp": "Services_OneCODataException.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 52, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OData.OneCODataHttpClient", "rp": "Services_OneCODataHttpClient.html", "cl": 180, "ucl": 12, "cal": 192, "tl": 393, "cb": 82, "tb": 100, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OData.OneCODataHttpClient", "rp": "Services_OneCODataHttpClient.html", "cl": 177, "ucl": 12, "cal": 189, "tl": 398, "cb": 82, "tb": 100, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCODataReferenceService", "rp": "Services_OneCODataReferenceService.html", "cl": 75, "ucl": 160, "cal": 235, "tl": 415, "cb": 18, "tb": 84, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCProducerAliasEntry", "rp": "Services_OneCProducerAliasEntry.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 283, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OData.OneCReceiptDuplicateFinder", "rp": "Services_OneCReceiptDuplicateFinder.html", "cl": 45, "ucl": 0, "cal": 45, "tl": 123, "cb": 24, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2329,7 +2369,7 @@ var assemblies = [
       { "name": "Services.ApiServices._1CApi.OneCReceiptManager", "rp": "Services_OneCReceiptManager.html", "cl": 27, "ucl": 353, "cal": 380, "tl": 671, "cb": 36, "tb": 226, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OneCReceiptWarehouseHistoryResolver", "rp": "Services_OneCReceiptWarehouseHistoryResolver.html", "cl": 11, "ucl": 34, "cal": 45, "tl": 81, "cb": 4, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.OneCReceiptWarehouseSuggestion", "rp": "Services_OneCReceiptWarehouseSuggestion.html", "cl": 4, "ucl": 1, "cal": 5, "tl": 81, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.OneCTransferManager", "rp": "Services_OneCTransferManager.html", "cl": 40, "ucl": 493, "cal": 533, "tl": 987, "cb": 29, "tb": 300, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.OneCTransferManager", "rp": "Services_OneCTransferManager.html", "cl": 64, "ucl": 577, "cal": 641, "tl": 1169, "cb": 46, "tb": 374, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.ReceiptPartialMove", "rp": "Services_ReceiptPartialMove.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 29, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.Confirmations.OneCStockConfirmationDto", "rp": "Services_OneCStockConfirmationDto.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 93, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.Confirmations.OneCStockConfirmationListFilter", "rp": "Services_OneCStockConfirmationListFilter.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 93, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2351,7 +2391,7 @@ var assemblies = [
       { "name": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockQueryBuilder", "rp": "Services_OneCWarehouseStockQueryBuilder.html", "cl": 103, "ucl": 13, "cal": 116, "tl": 280, "cb": 96, "tb": 126, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockResult", "rp": "Services_OneCWarehouseStockResult.html", "cl": 11, "ucl": 3, "cal": 14, "tl": 119, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockRow", "rp": "Services_OneCWarehouseStockRow.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 119, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "rp": "Services_OneCWarehouseStockService.html", "cl": 385, "ucl": 18, "cal": 403, "tl": 707, "cb": 102, "tb": 116, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "rp": "Services_OneCWarehouseStockService.html", "cl": 408, "ucl": 20, "cal": 428, "tl": 767, "cb": 113, "tb": 130, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.PositionInfo.OneCPositionInfoOptions", "rp": "Services_OneCPositionInfoOptions.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 92, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.PositionInfo.OneCPositionInfoService", "rp": "Services_OneCPositionInfoService.html", "cl": 140, "ucl": 2, "cal": 142, "tl": 258, "cb": 16, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.PositionInfo.OzonCabinetProductSource", "rp": "Services_OzonCabinetProductSource.html", "cl": 0, "ucl": 24, "cal": 24, "tl": 75, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2367,6 +2407,7 @@ var assemblies = [
       { "name": "Services.ApiServices._1CApi.Stock.StockCheckLine", "rp": "Services_StockCheckLine.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 242, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.StockCheckResult", "rp": "Services_StockCheckResult.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 242, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.StockShortage", "rp": "Services_StockShortage.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 242, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices._1CApi.Stock.WarehouseArticleBalances", "rp": "Services_WarehouseArticleBalances.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 767, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.WarehouseStockPosition", "rp": "Services_WarehouseStockPosition.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 119, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices._1CApi.Stock.WarehouseStockSnapshot", "rp": "Services_WarehouseStockSnapshot.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 119, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.ApiSupplierIntegration.ApiSupplierConnectorRegistry", "rp": "Services_ApiSupplierConnectorRegistry.html", "cl": 5, "ucl": 1, "cal": 6, "tl": 20, "cb": 1, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2570,7 +2611,7 @@ var assemblies = [
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieApiException", "rp": "Services_MoskvorechieApiException.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 9, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraConfig", "rp": "Services_MoskvorechieIstraConfig.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraDataManager", "rp": "Services_MoskvorechieIstraDataManager.html", "cl": 6, "ucl": 3, "cal": 9, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraHttpClient", "rp": "Services_MoskvorechieIstraHttpClient.html", "cl": 27, "ucl": 4, "cal": 31, "tl": 63, "cb": 14, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraHttpClient", "rp": "Services_MoskvorechieIstraHttpClient.html", "cl": 37, "ucl": 4, "cal": 41, "tl": 87, "cb": 14, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraPriceMapper", "rp": "Services_MoskvorechieIstraPriceMapper.html", "cl": 50, "ucl": 1, "cal": 51, "tl": 74, "cb": 35, "tb": 52, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechieIstraSupplierConnector", "rp": "Services_MoskvorechieIstraSupplierConnector.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 18, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.MoskvorechieApi.MoskvorechiePortalPriceClient", "rp": "Services_MoskvorechiePortalPriceClient.html", "cl": 75, "ucl": 39, "cal": 114, "tl": 201, "cb": 35, "tb": 86, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2725,7 +2766,7 @@ var assemblies = [
       { "name": "Services.ApiServices.OzonApi.Filters.ProductPricesRequest", "rp": "Services_ProductPricesRequest.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 15, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.Filters.ProductPricesRequestFilter", "rp": "Services_ProductPricesRequestFilter.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.Filters.ProductsReportRequest", "rp": "Services_ProductsReportRequest.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.OzonApi.Filters.ProductStocksRequest", "rp": "Services_ProductStocksRequest.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 14, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.OzonApi.Filters.ProductStocksRequest", "rp": "Services_ProductStocksRequest.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 14, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.Filters.Rating", "rp": "Services_Rating.html", "cl": 0, "ucl": 6, "cal": 6, "tl": 23, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.Filters.RatingValue", "rp": "Services_RatingValue.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 21, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.Filters.RatingValueStatus", "rp": "Services_RatingValueStatus.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2770,7 +2811,7 @@ var assemblies = [
       { "name": "Services.ApiServices.OzonApi.Filters.WarehouseStockReportRequest", "rp": "Services_WarehouseStockReportRequest.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.GenerationRequest", "rp": "Services_GenerationRequest.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 288, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.OzonApiClient", "rp": "Services_OzonApiClient.html", "cl": 125, "ucl": 70, "cal": 195, "tl": 383, "cb": 60, "tb": 98, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.OzonApi.OzonApiDataManager", "rp": "Services_OzonApiDataManager.html", "cl": 225, "ucl": 941, "cal": 1166, "tl": 2231, "cb": 69, "tb": 714, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.OzonApi.OzonApiDataManager", "rp": "Services_OzonApiDataManager.html", "cl": 260, "ucl": 906, "cal": 1166, "tl": 2231, "cb": 81, "tb": 714, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.OzonCancelExecutionResult", "rp": "Services_OzonCancelExecutionResult.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 589, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.OzonCancelFormRequest", "rp": "Services_OzonCancelFormRequest.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 589, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.OzonApi.OzonCancelReasonOption", "rp": "Services_OzonCancelReasonOption.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 589, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2816,9 +2857,9 @@ var assemblies = [
       { "name": "Services.ApiServices.ShateMApi.ShateMDataManager", "rp": "Services_ShateMDataManager.html", "cl": 4, "ucl": 2, "cal": 6, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.ShateMApi.ShateMHttpClient", "rp": "Services_ShateMHttpClient.html", "cl": 85, "ucl": 8, "cal": 93, "tl": 161, "cb": 44, "tb": 64, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.ShateMApi.ShateMSupplierConnector", "rp": "Services_ShateMSupplierConnector.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 20, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.StudioApi.InterpartsApiClient", "rp": "Services_InterpartsApiClient.html", "cl": 0, "ucl": 14, "cal": 14, "tl": 38, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.StudioApi.InterpartsApiClient", "rp": "Services_InterpartsApiClient.html", "cl": 3, "ucl": 11, "cal": 14, "tl": 38, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.InterpartsApiUrl", "rp": "Services_InterpartsApiUrl.html", "cl": 0, "ucl": 11, "cal": 11, "tl": 51, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.StudioApi.InterpartsDataManager", "rp": "Services_InterpartsDataManager.html", "cl": 0, "ucl": 169, "cal": 169, "tl": 323, "cb": 0, "tb": 96, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.StudioApi.InterpartsDataManager", "rp": "Services_InterpartsDataManager.html", "cl": 7, "ucl": 159, "cal": 166, "tl": 324, "cb": 0, "tb": 98, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.InterpartsPriceWithSupplierConverter", "rp": "Services_InterpartsPriceWithSupplierConverter.html", "cl": 35, "ucl": 0, "cal": 35, "tl": 64, "cb": 24, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.InterpartsPriceWithSupplierExtensions", "rp": "Services_InterpartsPriceWithSupplierExtensions.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.Models.Response.Currency", "rp": "Services_Currency.html", "cl": 1, "ucl": 5, "cal": 6, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2826,7 +2867,7 @@ var assemblies = [
       { "name": "Services.ApiServices.StudioApi.Models.Response.ExternalPricesResponse", "rp": "Services_ExternalPricesResponse.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.Models.Response.PriceItem", "rp": "Services_PriceItem.html", "cl": 6, "ucl": 8, "cal": 14, "tl": 22, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.Models.Response.PriceResponse", "rp": "Services_PriceResponse.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ApiServices.StudioApi.Models.Response.Producer", "rp": "Services_Producer.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 30, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ApiServices.StudioApi.Models.Response.Producer", "rp": "Services_Producer.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 30, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.Models.Response.ProducersResponse", "rp": "Services_ProducersResponse.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 10, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.StudioApi.Models.Response.Supplier", "rp": "Services_Supplier.html", "cl": 1, "ucl": 17, "cal": 18, "tl": 25, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiServices.Sviat.SviatAct", "rp": "Services_SviatAct.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 332, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2917,14 +2958,14 @@ var assemblies = [
       { "name": "Services.ApiSupplierSettingsServices.SupplierDeliverySurcharge", "rp": "Services_SupplierDeliverySurcharge.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 36, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiSupplierSettingsServices.SupplierQuotationHistoryService", "rp": "Services_SupplierQuotationHistoryService.html", "cl": 60, "ucl": 1, "cal": 61, "tl": 109, "cb": 20, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ApiSupplierSettingsServices.SupplierQuotationPriceMultiplier", "rp": "Services_SupplierQuotationPriceMultiplier.html", "cl": 11, "ucl": 3, "cal": 14, "tl": 40, "cb": 5, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncJob", "rp": "Services_ArmtekEtpSyncJob.html", "cl": 11, "ucl": 5, "cal": 16, "tl": 64, "cb": 6, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncResult", "rp": "Services_ArmtekEtpSyncResult.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 629, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "rp": "Services_ArmtekEtpSyncService.html", "cl": 359, "ucl": 33, "cal": 392, "tl": 629, "cb": 126, "tb": 190, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ArmtekEtpServices.ArmtekExcelImportResult", "rp": "Services_ArmtekExcelImportResult.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 629, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncJob", "rp": "Services_ArmtekEtpSyncJob.html", "cl": 16, "ucl": 21, "cal": 37, "tl": 99, "cb": 9, "tb": 28, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncResult", "rp": "Services_ArmtekEtpSyncResult.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 679, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "rp": "Services_ArmtekEtpSyncService.html", "cl": 391, "ucl": 41, "cal": 432, "tl": 679, "cb": 149, "tb": 232, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ArmtekEtpServices.ArmtekExcelImportResult", "rp": "Services_ArmtekExcelImportResult.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 679, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ArmtekEtpServices.ArmtekSettlementExcelRow", "rp": "Services_ArmtekSettlementExcelRow.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 229, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ArmtekEtpServices.ArmtekSettlementsExcelReader", "rp": "Services_ArmtekSettlementsExcelReader.html", "cl": 106, "ucl": 11, "cal": 117, "tl": 229, "cb": 80, "tb": 100, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ArmtekEtpServices.ArmtekSettlementsExcelResult", "rp": "Services_ArmtekSettlementsExcelResult.html", "cl": 5, "ucl": 1, "cal": 6, "tl": 229, "cb": 3, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.ArmtekEtpServices.ArmtekSyncPartialException", "rp": "Services_ArmtekSyncPartialException.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 629, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.ArmtekEtpServices.ArmtekSyncPartialException", "rp": "Services_ArmtekSyncPartialException.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 679, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Authorization.AppAuthorizationOptions", "rp": "Services_AppAuthorizationOptions.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 37, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Authorization.Dtos.DataScopeRef", "rp": "Services_DataScopeRef.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 31, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Authorization.Dtos.FieldPermissionDto", "rp": "Services_FieldPermissionDto.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2937,9 +2978,9 @@ var assemblies = [
       { "name": "Services.Authorization.Services.MenuService", "rp": "Services_MenuService.html", "cl": 33, "ucl": 0, "cal": 33, "tl": 60, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Authorization.Services.PermissionService", "rp": "Services_PermissionService.html", "cl": 256, "ucl": 1, "cal": 257, "tl": 381, "cb": 79, "tb": 84, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Authorization.Services.ScopeFilterValuesService", "rp": "Services_ScopeFilterValuesService.html", "cl": 33, "ucl": 0, "cal": 33, "tl": 71, "cb": 22, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "rp": "Services_AutomatedTransactionProcessingService.html", "cl": 81, "ucl": 1280, "cal": 1361, "tl": 2140, "cb": 34, "tb": 422, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.BackgroundJobsServices.BackgroundJobLoggingService", "rp": "Services_BackgroundJobLoggingService.html", "cl": 0, "ucl": 191, "cal": 191, "tl": 322, "cb": 0, "tb": 112, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.BackgroundJobsServices.BackgroundJobScheduleService", "rp": "Services_BackgroundJobScheduleService.html", "cl": 94, "ucl": 67, "cal": 161, "tl": 309, "cb": 25, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "rp": "Services_AutomatedTransactionProcessingService.html", "cl": 134, "ucl": 1239, "cal": 1373, "tl": 2168, "cb": 38, "tb": 428, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.BackgroundJobsServices.BackgroundJobLoggingService", "rp": "Services_BackgroundJobLoggingService.html", "cl": 26, "ucl": 165, "cal": 191, "tl": 322, "cb": 6, "tb": 112, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.BackgroundJobsServices.BackgroundJobScheduleService", "rp": "Services_BackgroundJobScheduleService.html", "cl": 103, "ucl": 65, "cal": 168, "tl": 325, "cb": 28, "tb": 64, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.BackgroundJobsServices.OzonReportLoaderService", "rp": "Services_OzonReportLoaderService.html", "cl": 0, "ucl": 155, "cal": 155, "tl": 275, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.BackgroundJobsServices.ReportDeliveryDateFilter", "rp": "Services_ReportDeliveryDateFilter.html", "cl": 29, "ucl": 1, "cal": 30, "tl": 82, "cb": 5, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.BackgroundJobsServices.RussianTimeZoneHelper", "rp": "Services_RussianTimeZoneHelper.html", "cl": 4, "ucl": 8, "cal": 12, "tl": 34, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -2986,7 +3027,7 @@ var assemblies = [
       { "name": "Services.DataServices.EmailAttachmentProcessingResultDataServices", "rp": "Services_EmailAttachmentProcessingResultDataServices.html", "cl": 4, "ucl": 10, "cal": 14, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.EmailMessageInboxDataServices", "rp": "Services_EmailMessageInboxDataServices.html", "cl": 13, "ucl": 7, "cal": 20, "tl": 74, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.EmailRoutingRuleDataServices", "rp": "Services_EmailRoutingRuleDataServices.html", "cl": 4, "ucl": 10, "cal": 14, "tl": 52, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.DataServices.EtProducerDataServices", "rp": "Services_EtProducerDataServices.html", "cl": 16, "ucl": 83, "cal": 99, "tl": 252, "cb": 2, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.DataServices.EtProducerDataServices", "rp": "Services_EtProducerDataServices.html", "cl": 51, "ucl": 50, "cal": 101, "tl": 241, "cb": 21, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.ExcelMapping.ExcelMappingService", "rp": "Services_ExcelMappingService.html", "cl": 0, "ucl": 42, "cal": 42, "tl": 72, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.ExcludedArticleDataServices", "rp": "Services_ExcludedArticleDataServices.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 65, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.ExpenseTypeDataServices", "rp": "Services_ExpenseTypeDataServices.html", "cl": 0, "ucl": 14, "cal": 14, "tl": 50, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3012,7 +3053,7 @@ var assemblies = [
       { "name": "Services.DataServices.OrderRollback.OrderRollbackPreview", "rp": "Services_OrderRollbackPreview.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 46, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.OrderRollback.OrderRollbackResult", "rp": "Services_OrderRollbackResult.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 46, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.OrderRollback.RollbackFieldDef", "rp": "Services_RollbackFieldDef.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 80, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.DataServices.OrdersDataServices", "rp": "Services_OrdersDataServices.html", "cl": 269, "ucl": 1051, "cal": 1320, "tl": 2626, "cb": 159, "tb": 818, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.DataServices.OrdersDataServices", "rp": "Services_OrdersDataServices.html", "cl": 269, "ucl": 1054, "cal": 1323, "tl": 2638, "cb": 159, "tb": 822, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.OrdersFileMetadataDataService", "rp": "Services_OrdersFileMetadataDataService.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 31, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.OrderShipmentTotalsDataServices", "rp": "Services_OrderShipmentTotalsDataServices.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 25, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.DataServices.OzonChatOrderDataServices", "rp": "Services_OzonChatOrderDataServices.html", "cl": 0, "ucl": 70, "cal": 70, "tl": 203, "cb": 0, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3095,7 +3136,7 @@ var assemblies = [
       { "name": "Services.FidSupplierLinkServices.FidSuppliersFeedCache", "rp": "Services_FidSuppliersFeedCache.html", "cl": 17, "ucl": 0, "cal": 17, "tl": 44, "cb": 17, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FileStorageServices.ServerFileDownload", "rp": "Services_ServerFileDownload.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 168, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FileStorageServices.ServerFileInfo", "rp": "Services_ServerFileInfo.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 168, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.FileStorageServices.ServerFileStorage", "rp": "Services_ServerFileStorage.html", "cl": 71, "ucl": 7, "cal": 78, "tl": 168, "cb": 28, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.FileStorageServices.ServerFileStorage", "rp": "Services_ServerFileStorage.html", "cl": 71, "ucl": 7, "cal": 78, "tl": 168, "cb": 29, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FileStorageServices.ServerFileStorageOptions", "rp": "Services_ServerFileStorageOptions.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 168, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FileStorageServices.ServerFileUpload", "rp": "Services_ServerFileUpload.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 168, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilter\u003CT\u003E", "rp": "Services_DataFilter_1.html", "cl": 67, "ucl": 0, "cal": 67, "tl": 212, "cb": 56, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3105,7 +3146,7 @@ var assemblies = [
       { "name": "Services.FiltersServices.DataFilterManagers.EtProducerFilterManager", "rp": "Services_EtProducerFilterManager.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 81, "cb": 22, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilterManagers.ExpenseTypeDataFilterManager", "rp": "Services_ExpenseTypeDataFilterManager.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 33, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilterManagers.ManufacturerFilterManager", "rp": "Services_ManufacturerFilterManager.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "rp": "Services_OrderDataFilterManager.html", "cl": 365, "ucl": 606, "cal": 971, "tl": 2283, "cb": 194, "tb": 486, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "rp": "Services_OrderDataFilterManager.html", "cl": 367, "ucl": 607, "cal": 974, "tl": 2286, "cb": 199, "tb": 492, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilterManagers.OzonClientDataFilterManager", "rp": "Services_OzonClientDataFilterManager.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 31, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilterManagers.ProductDataFilterManager", "rp": "Services_ProductDataFilterManager.html", "cl": 12, "ucl": 0, "cal": 12, "tl": 34, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.FiltersServices.DataFilterManagers.SupplierDataFilterManager", "rp": "Services_SupplierDataFilterManager.html", "cl": 19, "ucl": 0, "cal": 19, "tl": 49, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3176,9 +3217,10 @@ var assemblies = [
       { "name": "Services.LabelServices.OzonExemplarSaveResult", "rp": "Services_OzonExemplarSaveResult.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 203, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonExemplarService", "rp": "Services_OzonExemplarService.html", "cl": 62, "ucl": 77, "cal": 139, "tl": 361, "cb": 73, "tb": 142, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonFbsShipPackageBuilder", "rp": "Services_OzonFbsShipPackageBuilder.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 43, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.LabelServices.OzonLabelFailureHistory", "rp": "Services_OzonLabelFailureHistory.html", "cl": 24, "ucl": 0, "cal": 24, "tl": 40, "cb": 10, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonLabelOrderEligibility", "rp": "Services_OzonLabelOrderEligibility.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 18, "cb": 10, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.LabelServices.OzonLabelPrintErrorHelper", "rp": "Services_OzonLabelPrintErrorHelper.html", "cl": 43, "ucl": 15, "cal": 58, "tl": 101, "cb": 18, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.LabelServices.OzonLabelPrintService", "rp": "Services_OzonLabelPrintService.html", "cl": 153, "ucl": 113, "cal": 266, "tl": 611, "cb": 93, "tb": 174, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.LabelServices.OzonLabelPrintErrorHelper", "rp": "Services_OzonLabelPrintErrorHelper.html", "cl": 50, "ucl": 16, "cal": 66, "tl": 117, "cb": 22, "tb": 46, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.LabelServices.OzonLabelPrintService", "rp": "Services_OzonLabelPrintService.html", "cl": 163, "ucl": 115, "cal": 278, "tl": 636, "cb": 99, "tb": 184, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonLabelSessionStore", "rp": "Services_OzonLabelSessionStore.html", "cl": 30, "ucl": 0, "cal": 30, "tl": 72, "cb": 28, "tb": 30, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonLabelStatusHelper", "rp": "Services_OzonLabelStatusHelper.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 15, "cb": 14, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.LabelServices.OzonOrderSplitConfig", "rp": "Services_OzonOrderSplitConfig.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 35, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3200,13 +3242,14 @@ var assemblies = [
       { "name": "Services.OneCOzonSyncServices.Formulas.OneCOzonPriceRules", "rp": "Services_OneCOzonPriceRules.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 196, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.Formulas.OneCOzonPriceScenario", "rp": "Services_OneCOzonPriceScenario.html", "cl": 11, "ucl": 3, "cal": 14, "tl": 89, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonBulkPriceProvider", "rp": "Services_OneCOzonBulkPriceProvider.html", "cl": 89, "ucl": 11, "cal": 100, "tl": 228, "cb": 48, "tb": 64, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonCancellation", "rp": "Services_OneCOzonCancellation.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 13, "cb": 1, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCardInfo", "rp": "Services_OneCOzonCardInfo.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 73, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCatalogCache", "rp": "Services_OneCOzonCatalogCache.html", "cl": 65, "ucl": 1, "cal": 66, "tl": 150, "cb": 32, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCatalogCacheInfo", "rp": "Services_OneCOzonCatalogCacheInfo.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 150, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCatalogMapper", "rp": "Services_OneCOzonCatalogMapper.html", "cl": 70, "ucl": 2, "cal": 72, "tl": 141, "cb": 36, "tb": 40, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCatalogRecord", "rp": "Services_OneCOzonCatalogRecord.html", "cl": 14, "ucl": 0, "cal": 14, "tl": 150, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCatalogSnapshot", "rp": "Services_OneCOzonCatalogSnapshot.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 142, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OneCOzonSyncServices.OneCOzonClassifiedError", "rp": "Services_OneCOzonClassifiedError.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 62, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonClassifiedError", "rp": "Services_OneCOzonClassifiedError.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 63, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonClientOption", "rp": "Services_OneCOzonClientOption.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 359, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonCurrentPriceReader", "rp": "Services_OneCOzonCurrentPriceReader.html", "cl": 10, "ucl": 37, "cal": 47, "tl": 142, "cb": 3, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonLinkSuggestion", "rp": "Services_OneCOzonLinkSuggestion.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 359, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3215,10 +3258,10 @@ var assemblies = [
       { "name": "Services.OneCOzonSyncServices.OneCOzonNotifyRetryJob", "rp": "Services_OneCOzonNotifyRetryJob.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 73, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonOzonApiFactory", "rp": "Services_OneCOzonOzonApiFactory.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 33, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonOzonCommissions", "rp": "Services_OneCOzonOzonCommissions.html", "cl": 6, "ucl": 0, "cal": 6, "tl": 142, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier", "rp": "Services_OneCOzonOzonErrorClassifier.html", "cl": 19, "ucl": 2, "cal": 21, "tl": 62, "cb": 83, "tb": 92, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier", "rp": "Services_OneCOzonOzonErrorClassifier.html", "cl": 21, "ucl": 1, "cal": 22, "tl": 63, "cb": 85, "tb": 94, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonOzonPriceInfo", "rp": "Services_OneCOzonOzonPriceInfo.html", "cl": 9, "ucl": 1, "cal": 10, "tl": 142, "cb": 3, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonOzonStock", "rp": "Services_OneCOzonOzonStock.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 144, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OneCOzonSyncServices.OneCOzonOzonStockReader", "rp": "Services_OneCOzonOzonStockReader.html", "cl": 0, "ucl": 60, "cal": 60, "tl": 144, "cb": 0, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonOzonStockReader", "rp": "Services_OneCOzonOzonStockReader.html", "cl": 47, "ucl": 13, "cal": 60, "tl": 144, "cb": 27, "tb": 58, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonOzonStockSnapshot", "rp": "Services_OneCOzonOzonStockSnapshot.html", "cl": 6, "ucl": 1, "cal": 7, "tl": 144, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonPriceKind", "rp": "Services_OneCOzonPriceKind.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 166, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonPriceOwnership", "rp": "Services_OneCOzonPriceOwnership.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 30, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3251,7 +3294,7 @@ var assemblies = [
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunLinesPage", "rp": "Services_OneCOzonRunLinesPage.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunLineView", "rp": "Services_OneCOzonRunLineView.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunLogEntry", "rp": "Services_OneCOzonRunLogEntry.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OneCOzonSyncServices.OneCOzonRunLogger", "rp": "Services_OneCOzonRunLogger.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 97, "cb": 25, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonRunLogger", "rp": "Services_OneCOzonRunLogger.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 97, "cb": 26, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunLogPage", "rp": "Services_OneCOzonRunLogPage.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunOffersPage", "rp": "Services_OneCOzonRunOffersPage.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonRunOfferView", "rp": "Services_OneCOzonRunOfferView.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 244, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3277,7 +3320,7 @@ var assemblies = [
       { "name": "Services.OneCOzonSyncServices.OneCOzonSyncReportData", "rp": "Services_OneCOzonSyncReportData.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 13, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonSyncReportService", "rp": "Services_OneCOzonSyncReportService.html", "cl": 17, "ucl": 3, "cal": 20, "tl": 49, "cb": 6, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonSyncRetention", "rp": "Services_OneCOzonSyncRetention.html", "cl": 0, "ucl": 22, "cal": 22, "tl": 53, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "rp": "Services_OneCOzonSyncRunner.html", "cl": 553, "ucl": 64, "cal": 617, "tl": 974, "cb": 307, "tb": 369, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "rp": "Services_OneCOzonSyncRunner.html", "cl": 553, "ucl": 64, "cal": 617, "tl": 977, "cb": 310, "tb": 371, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonSyncRunQuery", "rp": "Services_OneCOzonSyncRunQuery.html", "cl": 76, "ucl": 40, "cal": 116, "tl": 244, "cb": 72, "tb": 103, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonSyncScheduler", "rp": "Services_OneCOzonSyncScheduler.html", "cl": 2, "ucl": 29, "cal": 31, "tl": 103, "cb": 2, "tb": 24, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OneCOzonSyncServices.OneCOzonUnpublished", "rp": "Services_OneCOzonUnpublished.html", "cl": 12, "ucl": 2, "cal": 14, "tl": 40, "cb": 16, "tb": 21, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3293,6 +3336,7 @@ var assemblies = [
       { "name": "Services.OrderControlServices.OrderControlEvaluationJob", "rp": "Services_OrderControlEvaluationJob.html", "cl": 0, "ucl": 10, "cal": 10, "tl": 33, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OrderControlServices.OrderControlService", "rp": "Services_OrderControlService.html", "cl": 278, "ucl": 76, "cal": 354, "tl": 529, "cb": 89, "tb": 134, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OrderControlServices.OrderDeliveryStatusSynchronizer", "rp": "Services_OrderDeliveryStatusSynchronizer.html", "cl": 72, "ucl": 3, "cal": 75, "tl": 115, "cb": 14, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OrderControlServices.OzonHandoverStatusSynchronizer", "rp": "Services_OzonHandoverStatusSynchronizer.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 63, "cb": 13, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OrderDailySummaryServices.MissingSystemStatusOrder", "rp": "Services_MissingSystemStatusOrder.html", "cl": 0, "ucl": 12, "cal": 12, "tl": 29, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OrderDailySummaryServices.OrderDailySummary", "rp": "Services_OrderDailySummary.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 29, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OrderDailySummaryServices.OrderDailySummaryService", "rp": "Services_OrderDailySummaryService.html", "cl": 72, "ucl": 20, "cal": 92, "tl": 124, "cb": 1, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3304,22 +3348,27 @@ var assemblies = [
       { "name": "Services.OzonHandoverServices.OzonHandoverImportService", "rp": "Services_OzonHandoverImportService.html", "cl": 210, "ucl": 1, "cal": 211, "tl": 301, "cb": 56, "tb": 96, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverItemDto", "rp": "Services_OzonHandoverItemDto.html", "cl": 34, "ucl": 0, "cal": 34, "tl": 321, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverMatchedOrderDto", "rp": "Services_OzonHandoverMatchedOrderDto.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 321, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonHandoverServices.OzonHandoverPhotoNetworkPolicy", "rp": "Services_OzonHandoverPhotoNetworkPolicy.html", "cl": 31, "ucl": 14, "cal": 45, "tl": 73, "cb": 75, "tb": 96, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverPhotoStorage", "rp": "Services_OzonHandoverPhotoStorage.html", "cl": 29, "ucl": 0, "cal": 29, "tl": 55, "cb": 22, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverStoredPhoto", "rp": "Services_OzonHandoverStoredPhoto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 11, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverSummaryBucketDto", "rp": "Services_OzonHandoverSummaryBucketDto.html", "cl": 0, "ucl": 2, "cal": 2, "tl": 321, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonHandoverServices.OzonHandoverSummaryDto", "rp": "Services_OzonHandoverSummaryDto.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 321, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonHandoverServices.OzonReturnDecisionStatusService", "rp": "Services_OzonReturnDecisionStatusService.html", "cl": 96, "ucl": 1, "cal": 97, "tl": 176, "cb": 40, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonHandoverServices.ReturnDecisionItem", "rp": "Services_ReturnDecisionItem.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 176, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonHandoverServices.ReturnDecisionStatusRequest", "rp": "Services_ReturnDecisionStatusRequest.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 176, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonHandoverServices.ReturnDecisionStatusResult", "rp": "Services_ReturnDecisionStatusResult.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 176, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.ClientLoadTotals", "rp": "Services_ClientLoadTotals.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 91, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.LoadOzonReturnsJob", "rp": "Services_LoadOzonReturnsJob.html", "cl": 0, "ucl": 25, "cal": 25, "tl": 100, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.NullReturnsLoadProgress", "rp": "Services_NullReturnsLoadProgress.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 59, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.OrderReturnSyncRunStore", "rp": "Services_OrderReturnSyncRunStore.html", "cl": 48, "ucl": 5, "cal": 53, "tl": 106, "cb": 15, "tb": 16, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OzonReturnsServices.OzonReturnsSyncService", "rp": "Services_OzonReturnsSyncService.html", "cl": 13, "ucl": 157, "cal": 170, "tl": 364, "cb": 6, "tb": 72, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonReturnsServices.OzonReturnsSyncService", "rp": "Services_OzonReturnsSyncService.html", "cl": 20, "ucl": 158, "cal": 178, "tl": 384, "cb": 7, "tb": 76, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.ReturnsIncrementalWindow", "rp": "Services_ReturnsIncrementalWindow.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 48, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.ReturnsLoadOutcome", "rp": "Services_ReturnsLoadOutcome.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 91, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.ReturnsRunSummary", "rp": "Services_ReturnsRunSummary.html", "cl": 31, "ucl": 1, "cal": 32, "tl": 91, "cb": 20, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonReturnsServices.SignalRReturnsLoadProgress", "rp": "Services_SignalRReturnsLoadProgress.html", "cl": 0, "ucl": 8, "cal": 8, "tl": 59, "cb": 0, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Handlers.NewPostingNotificationHandler", "rp": "Services_NewPostingNotificationHandler.html", "cl": 58, "ucl": 21, "cal": 79, "tl": 170, "cb": 25, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Handlers.PostingCancelledNotificationHandler", "rp": "Services_PostingCancelledNotificationHandler.html", "cl": 99, "ucl": 8, "cal": 107, "tl": 200, "cb": 36, "tb": 44, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler", "rp": "Services_StateChangedNotificationHandler.html", "cl": 89, "ucl": 3, "cal": 92, "tl": 188, "cb": 48, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler", "rp": "Services_StateChangedNotificationHandler.html", "cl": 91, "ucl": 3, "cal": 94, "tl": 191, "cb": 54, "tb": 60, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Handlers.WebhookHandlingResult", "rp": "Services_WebhookHandlingResult.html", "cl": 2, "ucl": 1, "cal": 3, "tl": 54, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Models.OzonCancelReason", "rp": "Services_OzonCancelReason.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 580, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Models.OzonChatClosedNotification", "rp": "Services_OzonChatClosedNotification.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 580, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3345,7 +3394,7 @@ var assemblies = [
       { "name": "Services.OzonWebhookServices.Models.OzonUpdateMessageNotification", "rp": "Services_OzonUpdateMessageNotification.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 580, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Models.OzonWarehouseStock", "rp": "Services_OzonWarehouseStock.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 580, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityJob", "rp": "Services_OzonWebhookAvailabilityJob.html", "cl": 17, "ucl": 1, "cal": 18, "tl": 53, "cb": 8, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "rp": "Services_OzonWebhookAvailabilityService.html", "cl": 62, "ucl": 166, "cal": 228, "tl": 455, "cb": 40, "tb": 118, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "rp": "Services_OzonWebhookAvailabilityService.html", "cl": 114, "ucl": 114, "cal": 228, "tl": 461, "cb": 47, "tb": 118, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilitySnapshot", "rp": "Services_OzonWebhookAvailabilitySnapshot.html", "cl": 34, "ucl": 1, "cal": 35, "tl": 157, "cb": 30, "tb": 34, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityStore", "rp": "Services_OzonWebhookAvailabilityStore.html", "cl": 31, "ucl": 6, "cal": 37, "tl": 101, "cb": 18, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.OzonWebhookServices.Monitoring.OzonWebhookCabinetState", "rp": "Services_OzonWebhookCabinetState.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 157, "cb": 1, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3379,8 +3428,8 @@ var assemblies = [
       { "name": "Services.PartnerServices.PartnerCodeRequestResult", "rp": "Services_PartnerCodeRequestResult.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 310, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerDetailsDto", "rp": "Services_PartnerDetailsDto.html", "cl": 5, "ucl": 9, "cal": 14, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerEmail", "rp": "Services_PartnerEmail.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 2756, "cb": 8, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerFilterOption", "rp": "Services_PartnerFilterOption.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerLabelFile", "rp": "Services_PartnerLabelFile.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerFilterOption", "rp": "Services_PartnerFilterOption.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerLabelFile", "rp": "Services_PartnerLabelFile.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerListItemDto", "rp": "Services_PartnerListItemDto.html", "cl": 9, "ucl": 1, "cal": 10, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerLogin", "rp": "Services_PartnerLogin.html", "cl": 0, "ucl": 1, "cal": 1, "tl": 310, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerLoginMailer", "rp": "Services_PartnerLoginMailer.html", "cl": 79, "ucl": 2, "cal": 81, "tl": 110, "cb": 5, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3388,20 +3437,22 @@ var assemblies = [
       { "name": "Services.PartnerServices.PartnerManagementService", "rp": "Services_PartnerManagementService.html", "cl": 171, "ucl": 27, "cal": 198, "tl": 345, "cb": 134, "tb": 172, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerOfficeOptions", "rp": "Services_PartnerOfficeOptions.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerOpResult\u003CT\u003E", "rp": "Services_PartnerOpResult_1.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrderDetailsDto", "rp": "Services_PartnerOrderDetailsDto.html", "cl": 4, "ucl": 4, "cal": 8, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrderFilters", "rp": "Services_PartnerOrderFilters.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrderListItemDto", "rp": "Services_PartnerOrderListItemDto.html", "cl": 30, "ucl": 0, "cal": 30, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrderQuery", "rp": "Services_PartnerOrderQuery.html", "cl": 21, "ucl": 0, "cal": 21, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderDetailsDto", "rp": "Services_PartnerOrderDetailsDto.html", "cl": 4, "ucl": 4, "cal": 8, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderFilters", "rp": "Services_PartnerOrderFilters.html", "cl": 9, "ucl": 0, "cal": 9, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderGroupCounts", "rp": "Services_PartnerOrderGroupCounts.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderListItemDto", "rp": "Services_PartnerOrderListItemDto.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderQuery", "rp": "Services_PartnerOrderQuery.html", "cl": 22, "ucl": 0, "cal": 22, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerOrderScope", "rp": "Services_PartnerOrderScope.html", "cl": 69, "ucl": 3, "cal": 72, "tl": 160, "cb": 43, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrdersRevision", "rp": "Services_PartnerOrdersRevision.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrdersService", "rp": "Services_PartnerOrdersService.html", "cl": 165, "ucl": 0, "cal": 165, "tl": 299, "cb": 66, "tb": 78, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderShelfDto", "rp": "Services_PartnerOrderShelfDto.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrdersRevision", "rp": "Services_PartnerOrdersRevision.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrdersService", "rp": "Services_PartnerOrdersService.html", "cl": 211, "ucl": 1, "cal": 212, "tl": 372, "cb": 109, "tb": 126, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerOrderStatusRules", "rp": "Services_PartnerOrderStatusRules.html", "cl": 30, "ucl": 2, "cal": 32, "tl": 75, "cb": 17, "tb": 20, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerOrderSuggestion", "rp": "Services_PartnerOrderSuggestion.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerPage\u003CT\u003E", "rp": "Services_PartnerPage_1.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerOrderSuggestion", "rp": "Services_PartnerOrderSuggestion.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerPage\u003CT\u003E", "rp": "Services_PartnerPage_1.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerPermissionService", "rp": "Services_PartnerPermissionService.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 17, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerRuleConditionDto", "rp": "Services_PartnerRuleConditionDto.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerRuleDto", "rp": "Services_PartnerRuleDto.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.PartnerServices.PartnerRulesPreview", "rp": "Services_PartnerRulesPreview.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 99, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.PartnerServices.PartnerRulesPreview", "rp": "Services_PartnerRulesPreview.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 120, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.PartnerWording", "rp": "Services_PartnerWording.html", "cl": 8, "ucl": 1, "cal": 9, "tl": 2839, "cb": 6, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.PartnerServices.UpdatePartnerRequest", "rp": "Services_UpdatePartnerRequest.html", "cl": 8, "ucl": 0, "cal": 8, "tl": 71, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.Price\u0421lculationServices.CurrencyRateFetcher", "rp": "Services_CurrencyRateFetcher.html", "cl": 0, "ucl": 37, "cal": 37, "tl": 81, "cb": 0, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3411,7 +3462,7 @@ var assemblies = [
       { "name": "Services.ProducerAliases.ProducerBrandAliasService", "rp": "Services_ProducerBrandAliasService.html", "cl": 28, "ucl": 0, "cal": 28, "tl": 65, "cb": 18, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.ReleasServices.ReleaseManager.ReleaseManager", "rp": "Services_ReleaseManager.html", "cl": 0, "ucl": 21, "cal": 21, "tl": 68, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.SearchServices.OrderSearch.OrderChangeNotifier", "rp": "Services_OrderChangeNotifier.html", "cl": 0, "ucl": 13, "cal": 13, "tl": 44, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "rp": "Services_OrderElasticsearchService.html", "cl": 139, "ucl": 432, "cal": 571, "tl": 1008, "cb": 37, "tb": 236, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "rp": "Services_OrderElasticsearchService.html", "cl": 139, "ucl": 433, "cal": 572, "tl": 1011, "cb": 37, "tb": 238, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.SearchServices.OrderSearch.OrderSearchDiagnosticsService", "rp": "Services_OrderSearchDiagnosticsService.html", "cl": 116, "ucl": 0, "cal": 116, "tl": 184, "cb": 41, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.SearchServices.OrderSearch.OrderSearchDiagnosticsSnapshot", "rp": "Services_OrderSearchDiagnosticsSnapshot.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 167, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.SearchServices.OrderSearch.OrderSearchDiagnosticsStore", "rp": "Services_OrderSearchDiagnosticsStore.html", "cl": 44, "ucl": 1, "cal": 45, "tl": 92, "cb": 4, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3517,14 +3568,15 @@ var assemblies = [
       { "name": "Services.TransactionUtilsServices.TransactionManager", "rp": "Services_TransactionManager.html", "cl": 39, "ucl": 0, "cal": 39, "tl": 120, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.TransactionUtilsServices.TransactionTimeTrackingService", "rp": "Services_TransactionTimeTrackingService.html", "cl": 71, "ucl": 0, "cal": 71, "tl": 146, "cb": 21, "tb": 22, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.TransactionUtilsServices.WarehouseMappingSupplierResolver", "rp": "Services_WarehouseMappingSupplierResolver.html", "cl": 27, "ucl": 0, "cal": 27, "tl": 56, "cb": 21, "tb": 26, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "Services.WaybillServices.WaybillInputValidation", "rp": "Services_WaybillInputValidation.html", "cl": 25, "ucl": 1, "cal": 26, "tl": 51, "cb": 51, "tb": 54, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.YandexServices.YandexOrderStatusSyncResult", "rp": "Services_YandexOrderStatusSyncResult.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 235, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "Services.YandexServices.YandexOrderStatusSyncService", "rp": "Services_YandexOrderStatusSyncService.html", "cl": 94, "ucl": 2, "cal": 96, "tl": 235, "cb": 34, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "ShippedToSellerPdfBuilder", "rp": "Services_ShippedToSellerPdfBuilder.html", "cl": 0, "ucl": 174, "cal": 174, "tl": 329, "cb": 0, "tb": 76, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SlqStudio.Application.Services.AppSettingsServices.AppSettingsBuilder", "rp": "Services_AppSettingsBuilder.html", "cl": 0, "ucl": 15, "cal": 15, "tl": 46, "cb": 0, "tb": 10, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SlqStudio.Application.Services.AppSettingsServices.AppSettingsService", "rp": "Services_AppSettingsService.html", "cl": 0, "ucl": 5, "cal": 5, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SlqStudio.Application.Services.EmailService.Implementation.EmailService", "rp": "Services_EmailService.html", "cl": 0, "ucl": 45, "cal": 45, "tl": 89, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "SlqStudio.Application.Services.EmailService.Implementation.HtmlEmailSender", "rp": "Services_HtmlEmailSender.html", "cl": 0, "ucl": 21, "cal": 21, "tl": 41, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "SlqStudio.Application.Services.EmailService.Models.SmtpSettings", "rp": "Services_SmtpSettings.html", "cl": 0, "ucl": 7, "cal": 7, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "SlqStudio.Application.Services.EmailService.Implementation.HtmlEmailSender", "rp": "Services_HtmlEmailSender.html", "cl": 31, "ucl": 9, "cal": 40, "tl": 87, "cb": 12, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "SlqStudio.Application.Services.EmailService.Models.SmtpSettings", "rp": "Services_SmtpSettings.html", "cl": 4, "ucl": 3, "cal": 7, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "StockItemForUpdate", "rp": "Services_StockItemForUpdate.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 16, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "SupplierResponse", "rp": "Services_SupplierResponse.html", "cl": 3, "ucl": 1, "cal": 4, "tl": 12, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "System.Text.RegularExpressions.Generated", "rp": "Services_Generated.html", "cl": 4032, "ucl": 4513, "cal": 8545, "tl": 24176, "cb": 2650, "tb": 6447, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
@@ -3866,7 +3918,7 @@ var riskHotspots = [
       { "value": 203, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 1, "line": 510,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 1, "line": 514,
     "metrics": [
       { "value": 16770, "exceeded": true },
       { "value": 129, "exceeded": true },
@@ -4004,6 +4056,12 @@ var riskHotspots = [
       { "value": 108, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "TransferByClientCoreAsync()", "methodShortName": "TransferByClientCoreAsync()", "fileIndex": 0, "line": 521,
+    "metrics": [
+      { "value": 11772, "exceeded": true },
+      { "value": 108, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_WarehouseMapping_Create", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_WarehouseMapping_Create.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 184,
     "metrics": [
       { "value": 11342, "exceeded": true },
@@ -4071,12 +4129,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Partials_Transaction__TransactionTableHead", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_Partials_Transaction__TransactionTableHead.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 4,
-    "metrics": [
-      { "value": 10100, "exceeded": true },
-      { "value": 100, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "TransferByClientCoreAsync()", "methodShortName": "TransferByClientCoreAsync()", "fileIndex": 0, "line": 521,
     "metrics": [
       { "value": 10100, "exceeded": true },
       { "value": 100, "exceeded": true },
@@ -4490,6 +4542,12 @@ var riskHotspots = [
       { "value": 98, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 11,
+    "metrics": [
+      { "value": 4422, "exceeded": true },
+      { "value": 66, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.JobLogsController", "reportPath": "OzonOrdersWeb_JobLogsController.html", "methodName": "BuildOrderExecutionLookupAsync()", "methodShortName": "BuildOrderExecutionLookupAsync()", "fileIndex": 1, "line": 460,
     "metrics": [
       { "value": 4422, "exceeded": true },
@@ -4509,6 +4567,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.TransactionController", "reportPath": "OzonOrdersWeb_TransactionController.html", "methodName": "ApplySortOrder()", "methodShortName": "ApplySortOrder()", "fileIndex": 0, "line": 554,
+    "metrics": [
+      { "value": 4290, "exceeded": true },
+      { "value": 65, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "reportPath": "OzonOrdersWeb_OrdersGridFacetsService.html", "methodName": "GetFacetsAsync()", "methodShortName": "GetFacetsAsync()", "fileIndex": 0, "line": 79,
     "metrics": [
       { "value": 4290, "exceeded": true },
       { "value": 65, "exceeded": true },
@@ -4568,12 +4632,6 @@ var riskHotspots = [
       { "value": 62, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 11,
-    "metrics": [
-      { "value": 3906, "exceeded": true },
-      { "value": 62, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.JobLogsController", "reportPath": "OzonOrdersWeb_JobLogsController.html", "methodName": "Index()", "methodShortName": "Index()", "fileIndex": 1, "line": 164,
     "metrics": [
       { "value": 3906, "exceeded": true },
@@ -4590,12 +4648,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 3906, "exceeded": true },
       { "value": 62, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "reportPath": "OzonOrdersWeb_OrdersGridFacetsService.html", "methodName": "GetFacetsAsync()", "methodShortName": "GetFacetsAsync()", "fileIndex": 0, "line": 76,
-    "metrics": [
-      { "value": 3782, "exceeded": true },
-      { "value": 61, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridGrouping", "reportPath": "OzonOrdersWeb_OrdersGridGrouping.html", "methodName": "ApplyOrder(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,System.String)", "methodShortName": "ApplyOrder(...)", "fileIndex": 0, "line": 28,
@@ -4682,6 +4734,12 @@ var riskHotspots = [
       { "value": 58, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.OzonReturnsServices.OzonReturnsSyncService", "reportPath": "Services_OzonReturnsSyncService.html", "methodName": "LoadAsync()", "methodShortName": "LoadAsync()", "fileIndex": 0, "line": 97,
+    "metrics": [
+      { "value": 3422, "exceeded": true },
+      { "value": 58, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.SupplierCartController", "reportPath": "OzonOrdersWeb_SupplierCartController.html", "methodName": "RefreshLocalCartStatusesAsync()", "methodShortName": "RefreshLocalCartStatusesAsync()", "fileIndex": 0, "line": 1243,
     "metrics": [
       { "value": 3306, "exceeded": true },
@@ -4730,18 +4788,6 @@ var riskHotspots = [
       { "value": 56, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonOzonStockReader", "reportPath": "Services_OneCOzonOzonStockReader.html", "methodName": "ReadAsync()", "methodShortName": "ReadAsync()", "fileIndex": 0, "line": 64,
-    "metrics": [
-      { "value": 3192, "exceeded": true },
-      { "value": 56, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.OzonReturnsServices.OzonReturnsSyncService", "reportPath": "Services_OzonReturnsSyncService.html", "methodName": "LoadAsync()", "methodShortName": "LoadAsync()", "fileIndex": 0, "line": 97,
-    "metrics": [
-      { "value": 3192, "exceeded": true },
-      { "value": 56, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_DataScopes_FromTemplate", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_DataScopes_FromTemplate.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 16,
     "metrics": [
       { "value": 2970, "exceeded": true },
@@ -4749,12 +4795,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_OrderReturns__ReturnDetailsPartial", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_OrderReturns__ReturnDetailsPartial.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 6,
-    "metrics": [
-      { "value": 2970, "exceeded": true },
-      { "value": 54, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Marks()", "methodShortName": "Marks()", "fileIndex": 0, "line": 211,
     "metrics": [
       { "value": 2970, "exceeded": true },
       { "value": 54, "exceeded": true },
@@ -4796,7 +4836,7 @@ var riskHotspots = [
       { "value": 54, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnWithOneCAsync()", "methodShortName": "ProcessCustomerReturnWithOneCAsync()", "fileIndex": 0, "line": 1663,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnWithOneCAsync()", "methodShortName": "ProcessCustomerReturnWithOneCAsync()", "fileIndex": 0, "line": 1691,
     "metrics": [
       { "value": 2970, "exceeded": true },
       { "value": 54, "exceeded": true },
@@ -4814,12 +4854,6 @@ var riskHotspots = [
       { "value": 80, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionTable", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionTable.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 5,
-    "metrics": [
-      { "value": 2756, "exceeded": true },
-      { "value": 52, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ApiSupplierSettingsController", "reportPath": "OzonOrdersWeb_ApiSupplierSettingsController.html", "methodName": "PopulateModelAsync()", "methodShortName": "PopulateModelAsync()", "fileIndex": 0, "line": 767,
     "metrics": [
       { "value": 2756, "exceeded": true },
@@ -4833,6 +4867,18 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "PrintOrdersExcelForClient()", "methodShortName": "PrintOrdersExcelForClient()", "fileIndex": 3, "line": 215,
+    "metrics": [
+      { "value": 2756, "exceeded": true },
+      { "value": 52, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "UpdateOrdersStatus()", "methodShortName": "UpdateOrdersStatus()", "fileIndex": 6, "line": 873,
+    "metrics": [
+      { "value": 2756, "exceeded": true },
+      { "value": 52, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncService", "reportPath": "OzonOrdersWeb_OrdersClientStatusSyncService.html", "methodName": "SyncOrderStatusesAsync()", "methodShortName": "SyncOrderStatusesAsync()", "fileIndex": 0, "line": 70,
     "metrics": [
       { "value": 2756, "exceeded": true },
       { "value": 52, "exceeded": true },
@@ -4880,19 +4926,13 @@ var riskHotspots = [
       { "value": 50, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Shared__TransactionTable", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_Shared__TransactionTable.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 5,
+    "metrics": [
+      { "value": 2550, "exceeded": true },
+      { "value": 50, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SetInfoMessage()", "methodShortName": "SetInfoMessage()", "fileIndex": 2, "line": 1990,
-    "metrics": [
-      { "value": 2550, "exceeded": true },
-      { "value": 50, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "UpdateOrdersStatus()", "methodShortName": "UpdateOrdersStatus()", "fileIndex": 6, "line": 812,
-    "metrics": [
-      { "value": 2550, "exceeded": true },
-      { "value": 50, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.OrdersClientStatusSyncService", "reportPath": "OzonOrdersWeb_OrdersClientStatusSyncService.html", "methodName": "SyncOrderStatusesAsync()", "methodShortName": "SyncOrderStatusesAsync()", "fileIndex": 0, "line": 70,
     "metrics": [
       { "value": 2550, "exceeded": true },
       { "value": 50, "exceeded": true },
@@ -4970,10 +5010,10 @@ var riskHotspots = [
       { "value": 47, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters", "reportPath": "OzonOrdersWeb_OrdersGridMultiValueFilters.html", "methodName": "Apply(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E\u003E,OzonRepositories.Context.ApplicationDbContext)", "methodShortName": "Apply(...)", "fileIndex": 0, "line": 28,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 38,
     "metrics": [
-      { "value": 2256, "exceeded": true },
-      { "value": 47, "exceeded": true },
+      { "value": 2162, "exceeded": true },
+      { "value": 46, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionsGrid_Index", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_TransactionsGrid_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 5,
@@ -5096,7 +5136,7 @@ var riskHotspots = [
       { "value": 44, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "PostTransactionsTo1CAsync()", "methodShortName": "PostTransactionsTo1CAsync()", "fileIndex": 0, "line": 1107,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "PostTransactionsTo1CAsync()", "methodShortName": "PostTransactionsTo1CAsync()", "fileIndex": 0, "line": 1135,
     "metrics": [
       { "value": 1980, "exceeded": true },
       { "value": 44, "exceeded": true },
@@ -5132,12 +5172,6 @@ var riskHotspots = [
       { "value": 42, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 39,
-    "metrics": [
-      { "value": 1806, "exceeded": true },
-      { "value": 42, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_ReturnToSupplierTransaction_CreateReturnToSupplierTransaction", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_ReturnToSupplierTransaction_CreateReturnToSupplierTransaction.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 8,
     "metrics": [
       { "value": 1806, "exceeded": true },
@@ -5151,6 +5185,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Views_Shared__Layout", "reportPath": "OzonOrdersWeb_Views_Shared__Layout.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 18,
+    "metrics": [
+      { "value": 1806, "exceeded": true },
+      { "value": 42, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "reportPath": "OzonOrdersWeb_ExternalLoginModel.html", "methodName": "OnGetCallbackAsync()", "methodShortName": "OnGetCallbackAsync()", "fileIndex": 0, "line": 62,
     "metrics": [
       { "value": 1806, "exceeded": true },
       { "value": 42, "exceeded": true },
@@ -5174,7 +5214,7 @@ var riskHotspots = [
       { "value": 42, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GenerateYandexLabels()", "methodShortName": "GenerateYandexLabels()", "fileIndex": 6, "line": 1215,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GenerateYandexLabels()", "methodShortName": "GenerateYandexLabels()", "fileIndex": 6, "line": 1286,
     "metrics": [
       { "value": 1806, "exceeded": true },
       { "value": 42, "exceeded": true },
@@ -5378,6 +5418,12 @@ var riskHotspots = [
       { "value": 38, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.OzonReturnDecisionStatusController", "reportPath": "OzonOrdersWeb_OzonReturnDecisionStatusController.html", "methodName": "Post()", "methodShortName": "Post()", "fileIndex": 0, "line": 39,
+    "metrics": [
+      { "value": 1482, "exceeded": true },
+      { "value": 38, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.MikadoMskHod20Controller", "reportPath": "OzonOrdersWeb_MikadoMskHod20Controller.html", "methodName": "Read()", "methodShortName": "Read()", "fileIndex": 0, "line": 33,
     "metrics": [
       { "value": 1482, "exceeded": true },
@@ -5456,7 +5502,7 @@ var riskHotspots = [
       { "value": 38, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "ApplyFilter(OServices.FiltersServices.FilterModels.OrderFilterModel,System.String,OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem)", "methodShortName": "ApplyFilter(...)", "fileIndex": 0, "line": 173,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "ApplyFilter(OServices.FiltersServices.FilterModels.OrderFilterModel,System.String,OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem)", "methodShortName": "ApplyFilter(...)", "fileIndex": 0, "line": 174,
     "metrics": [
       { "value": 1439, "exceeded": true },
       { "value": 156, "exceeded": true },
@@ -5510,7 +5556,7 @@ var riskHotspots = [
       { "value": 36, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Changes()", "methodShortName": "Changes()", "fileIndex": 0, "line": 373,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Changes()", "methodShortName": "Changes()", "fileIndex": 0, "line": 566,
     "metrics": [
       { "value": 1332, "exceeded": true },
       { "value": 36, "exceeded": true },
@@ -5547,6 +5593,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.ApiServices.OzonApi.OzonApiDataManager", "reportPath": "Services_OzonApiDataManager.html", "methodName": "WaitForReportReady()", "methodShortName": "WaitForReportReady()", "fileIndex": 0, "line": 234,
+    "metrics": [
+      { "value": 1332, "exceeded": true },
+      { "value": 36, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "BuildSearchQuery(OServices.FiltersServices.FilterModels.OrderFilterModel,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E)", "methodShortName": "BuildSearchQuery(...)", "fileIndex": 0, "line": 609,
     "metrics": [
       { "value": 1332, "exceeded": true },
       { "value": 36, "exceeded": true },
@@ -5684,7 +5736,7 @@ var riskHotspots = [
       { "value": 34, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterData()", "methodShortName": "FilterByFilterData()", "fileIndex": 0, "line": 1038,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterData()", "methodShortName": "FilterByFilterData()", "fileIndex": 0, "line": 1040,
     "metrics": [
       { "value": 1190, "exceeded": true },
       { "value": 34, "exceeded": true },
@@ -5714,12 +5766,6 @@ var riskHotspots = [
       { "value": 34, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "BuildSearchQuery(OServices.FiltersServices.FilterModels.OrderFilterModel,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E)", "methodShortName": "BuildSearchQuery(...)", "fileIndex": 0, "line": 609,
-    "metrics": [
-      { "value": 1190, "exceeded": true },
-      { "value": 34, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "Services.ApiServices.YandexApi.YandexDataManager", "reportPath": "Services_YandexDataManager.html", "methodName": "\u003CGetOrders()", "methodShortName": "\u003CGetOrders()", "fileIndex": 0, "line": 352,
     "metrics": [
       { "value": 1137, "exceeded": true },
@@ -5730,6 +5776,18 @@ var riskHotspots = [
     "metrics": [
       { "value": 1119, "exceeded": true },
       { "value": 52, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Index", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
+    "metrics": [
+      { "value": 1056, "exceeded": true },
+      { "value": 32, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Invoice", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Invoice.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
+    "metrics": [
+      { "value": 1056, "exceeded": true },
+      { "value": 32, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Sviat_Invoice", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Sviat_Invoice.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
@@ -5804,13 +5862,19 @@ var riskHotspots = [
       { "value": 32, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "MultiplayEditV2()", "methodShortName": "MultiplayEditV2()", "fileIndex": 1, "line": 370,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "MultiplayEditV2()", "methodShortName": "MultiplayEditV2()", "fileIndex": 1, "line": 374,
     "metrics": [
       { "value": 1056, "exceeded": true },
       { "value": 32, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.OrderFilterListsService", "reportPath": "OzonOrdersWeb_OrderFilterListsService.html", "methodName": "ApplyDataScopeToFilterListsAsync()", "methodShortName": "ApplyDataScopeToFilterListsAsync()", "fileIndex": 0, "line": 566,
+    "metrics": [
+      { "value": 1056, "exceeded": true },
+      { "value": 32, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "Program", "reportPath": "OzonOrdersWeb_Program.html", "methodName": "\u003CMain\u003E$()", "methodShortName": "\u003CMain\u003E$()", "fileIndex": 0, "line": 30,
     "metrics": [
       { "value": 1056, "exceeded": true },
       { "value": 32, "exceeded": true },
@@ -5865,12 +5929,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_DataScopes_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_DataScopes_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 20,
-    "metrics": [
-      { "value": 930, "exceeded": true },
-      { "value": 30, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Invoice", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Invoice.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
     "metrics": [
       { "value": 930, "exceeded": true },
       { "value": 30, "exceeded": true },
@@ -6044,7 +6102,7 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterTransactionsOrdersByFilterData()", "methodShortName": "FilterTransactionsOrdersByFilterData()", "fileIndex": 0, "line": 1302,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterTransactionsOrdersByFilterData()", "methodShortName": "FilterTransactionsOrdersByFilterData()", "fileIndex": 0, "line": 1304,
     "metrics": [
       { "value": 930, "exceeded": true },
       { "value": 30, "exceeded": true },
@@ -6060,12 +6118,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 930, "exceeded": true },
       { "value": 30, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand", "reportPath": "OzonOrdersWeb_ApiProviderBrand.html", "methodName": "LogoUrl(System.String)", "methodShortName": "LogoUrl(...)", "fileIndex": 0, "line": 34,
-    "metrics": [
-      { "value": 861, "exceeded": true },
-      { "value": 74, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "System.Text.RegularExpressions.Generated", "reportPath": "OzonOrdersWeb_Generated.html", "methodName": "TryMatchAtCurrentPosition(System.ReadOnlySpan\u00601\u003CSystem.Char\u003E)", "methodShortName": "TryMatchAtCurrentPosition(...)", "fileIndex": 0, "line": 4214,
@@ -6104,7 +6156,7 @@ var riskHotspots = [
       { "value": 28, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Armtek_Index", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Armtek_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Home_Index", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Home_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 4,
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
@@ -6164,7 +6216,7 @@ var riskHotspots = [
       { "value": 28, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "reportPath": "OzonOrdersWeb_ExternalLoginModel.html", "methodName": "OnGetCallbackAsync()", "methodShortName": "OnGetCallbackAsync()", "fileIndex": 0, "line": 56,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.OzonShelfWarehouseStockController", "reportPath": "OzonOrdersWeb_OzonShelfWarehouseStockController.html", "methodName": "Post()", "methodShortName": "Post()", "fileIndex": 0, "line": 31,
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
@@ -6218,7 +6270,19 @@ var riskHotspots = [
       { "value": 28, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "\u003CPrintOrdersLable()", "methodShortName": "\u003CPrintOrdersLable()", "fileIndex": 6, "line": 65,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "\u003CPrintOrdersLable()", "methodShortName": "\u003CPrintOrdersLable()", "fileIndex": 6, "line": 107,
+    "metrics": [
+      { "value": 812, "exceeded": true },
+      { "value": 28, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GenerateLabels()", "methodShortName": "GenerateLabels()", "fileIndex": 6, "line": 1067,
+    "metrics": [
+      { "value": 812, "exceeded": true },
+      { "value": 28, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "PrintOrdersLable()", "methodShortName": "PrintOrdersLable()", "fileIndex": 6, "line": 65,
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
@@ -6272,7 +6336,13 @@ var riskHotspots = [
       { "value": 28, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "CreateTransactionsAsync()", "methodShortName": "CreateTransactionsAsync()", "fileIndex": 0, "line": 955,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "TryPostWithStockAccountAlignmentAsync()", "methodShortName": "TryPostWithStockAccountAlignmentAsync()", "fileIndex": 0, "line": 836,
+    "metrics": [
+      { "value": 812, "exceeded": true },
+      { "value": 28, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "CreateTransactionsAsync()", "methodShortName": "CreateTransactionsAsync()", "fileIndex": 0, "line": 983,
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
@@ -6302,7 +6372,7 @@ var riskHotspots = [
       { "value": 28, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterDataFromList(System.Collections.Generic.List\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,OzonDomains.Models.AccessControl.AccessProfile)", "methodShortName": "FilterByFilterDataFromList(...)", "fileIndex": 0, "line": 1496,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterDataFromList(System.Collections.Generic.List\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,OzonDomains.Models.AccessControl.AccessProfile)", "methodShortName": "FilterByFilterDataFromList(...)", "fileIndex": 0, "line": 1498,
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
@@ -6330,6 +6400,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 812, "exceeded": true },
       { "value": 28, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridMultiValueFilters", "reportPath": "OzonOrdersWeb_OrdersGridMultiValueFilters.html", "methodName": "Apply(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E\u003E,OzonRepositories.Context.ApplicationDbContext,System.Boolean)", "methodShortName": "Apply(...)", "fileIndex": 0, "line": 29,
+    "metrics": [
+      { "value": 805, "exceeded": true },
+      { "value": 47, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService", "reportPath": "OzonOrdersWeb_PartnerOrderActionsService.html", "methodName": "PrintLabelAsync()", "methodShortName": "PrintLabelAsync()", "fileIndex": 0, "line": 179,
@@ -6398,25 +6474,13 @@ var riskHotspots = [
       { "value": 26, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "UploadPhoto()", "methodShortName": "UploadPhoto()", "fileIndex": 0, "line": 315,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 0, "line": 77,
     "metrics": [
       { "value": 702, "exceeded": true },
       { "value": 26, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 0, "line": 73,
-    "metrics": [
-      { "value": 702, "exceeded": true },
-      { "value": 26, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "reportPath": "OzonOrdersWeb_ExternalLoginModel.html", "methodName": "UpdateGoogleProfileAsync()", "methodShortName": "UpdateGoogleProfileAsync()", "fileIndex": 0, "line": 175,
-    "metrics": [
-      { "value": 702, "exceeded": true },
-      { "value": 26, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "reportPath": "OzonOrdersWeb_LoginModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 135,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.ExternalLoginModel", "reportPath": "OzonOrdersWeb_ExternalLoginModel.html", "methodName": "UpdateGoogleProfileAsync()", "methodShortName": "UpdateGoogleProfileAsync()", "fileIndex": 0, "line": 204,
     "metrics": [
       { "value": 702, "exceeded": true },
       { "value": 26, "exceeded": true },
@@ -6453,18 +6517,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.JobController", "reportPath": "OzonOrdersWeb_JobController.html", "methodName": "TryGetPeriodStatusUpdateState(Hangfire.Storage.IMonitoringApi,System.String\u0026,System.String\u0026,System.Nullable\u00601\u003CSystem.DateTime\u003E\u0026)", "methodShortName": "TryGetPeriodStatusUpdateState(...)", "fileIndex": 0, "line": 194,
-    "metrics": [
-      { "value": 702, "exceeded": true },
-      { "value": 26, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GenerateLabels()", "methodShortName": "GenerateLabels()", "fileIndex": 6, "line": 1003,
-    "metrics": [
-      { "value": 702, "exceeded": true },
-      { "value": 26, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "PrintOrdersLable()", "methodShortName": "PrintOrdersLable()", "fileIndex": 6, "line": 23,
     "metrics": [
       { "value": 702, "exceeded": true },
       { "value": 26, "exceeded": true },
@@ -6534,6 +6586,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 660, "exceeded": true },
       { "value": 48, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerInternalAsync()", "methodShortName": "ProcessShippedToCommissionerInternalAsync()", "fileIndex": 0, "line": 396,
+    "metrics": [
+      { "value": 655, "exceeded": true },
+      { "value": 26, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.ViewModels.TransactionTimeTracking.TransactionTimeTrackingChartStyle", "reportPath": "OzonOrdersWeb_TransactionTimeTrackingChartStyle.html", "methodName": "GetChartColorHex(System.String)", "methodShortName": "GetChartColorHex(...)", "fileIndex": 0, "line": 28,
@@ -6668,6 +6726,18 @@ var riskHotspots = [
       { "value": 24, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.WaybillsBotApiController", "reportPath": "OzonOrdersWeb_WaybillsBotApiController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 0, "line": 55,
+    "metrics": [
+      { "value": 600, "exceeded": true },
+      { "value": 24, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "reportPath": "OzonOrdersWeb_LoginModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 135,
+    "metrics": [
+      { "value": 600, "exceeded": true },
+      { "value": 24, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.AiAssistantController", "reportPath": "OzonOrdersWeb_AiAssistantController.html", "methodName": "BuildSummaryContext(Services.ApiServices.OpenRouterApi.Models.AiExecuteActionRequest,Services.ApiServices.OpenRouterApi.Models.AiExecuteActionResponse)", "methodShortName": "BuildSummaryContext(...)", "fileIndex": 0, "line": 351,
     "metrics": [
       { "value": 600, "exceeded": true },
@@ -6752,7 +6822,7 @@ var riskHotspots = [
       { "value": 24, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "CheckLabelsInDropbox()", "methodShortName": "CheckLabelsInDropbox()", "fileIndex": 6, "line": 597,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "CheckLabelsInDropbox()", "methodShortName": "CheckLabelsInDropbox()", "fileIndex": 6, "line": 657,
     "metrics": [
       { "value": 600, "exceeded": true },
       { "value": 24, "exceeded": true },
@@ -6765,12 +6835,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.TransactionServices.FavoritPartsCartService", "reportPath": "OzonOrdersWeb_FavoritPartsCartService.html", "methodName": "QueueAsync()", "methodShortName": "QueueAsync()", "fileIndex": 0, "line": 191,
-    "metrics": [
-      { "value": 600, "exceeded": true },
-      { "value": 24, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "Program", "reportPath": "OzonOrdersWeb_Program.html", "methodName": "\u003CMain\u003E$()", "methodShortName": "\u003CMain\u003E$()", "fileIndex": 0, "line": 30,
     "metrics": [
       { "value": 600, "exceeded": true },
       { "value": 24, "exceeded": true },
@@ -6831,12 +6895,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.ApiServices.TelegramBotApi.TelegramBotApiClient", "reportPath": "Services_TelegramBotApiClient.html", "methodName": "SendDocumentAsync()", "methodShortName": "SendDocumentAsync()", "fileIndex": 0, "line": 41,
-    "metrics": [
-      { "value": 600, "exceeded": true },
-      { "value": 24, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerInternalAsync()", "methodShortName": "ProcessShippedToCommissionerInternalAsync()", "fileIndex": 0, "line": 386,
     "metrics": [
       { "value": 600, "exceeded": true },
       { "value": 24, "exceeded": true },
@@ -6926,12 +6984,6 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Home_Index", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Home_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 4,
-    "metrics": [
-      { "value": 506, "exceeded": true },
-      { "value": 22, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_AccessProfiles_Index", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_AccessProfiles_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 5,
     "metrics": [
       { "value": 506, "exceeded": true },
@@ -7016,6 +7068,12 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "List()", "methodShortName": "List()", "fileIndex": 0, "line": 48,
+    "metrics": [
+      { "value": 506, "exceeded": true },
+      { "value": 22, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.RolesController", "reportPath": "OzonOrdersWeb_RolesController.html", "methodName": "SavePagePermissionsBulk()", "methodShortName": "SavePagePermissionsBulk()", "fileIndex": 0, "line": 274,
     "metrics": [
       { "value": 506, "exceeded": true },
@@ -7088,7 +7146,7 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "DownloadLabels()", "methodShortName": "DownloadLabels()", "fileIndex": 6, "line": 1453,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "DownloadLabels()", "methodShortName": "DownloadLabels()", "fileIndex": 6, "line": 1524,
     "metrics": [
       { "value": 506, "exceeded": true },
       { "value": 22, "exceeded": true },
@@ -7106,7 +7164,7 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "LockUser()", "methodShortName": "LockUser()", "fileIndex": 0, "line": 355,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "LockUser()", "methodShortName": "LockUser()", "fileIndex": 0, "line": 361,
     "metrics": [
       { "value": 506, "exceeded": true },
       { "value": 22, "exceeded": true },
@@ -7238,7 +7296,7 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "IsTransientElasticsearchResponse(Nest.IResponse)", "methodShortName": "IsTransientElasticsearchResponse(...)", "fileIndex": 0, "line": 969,
+    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "IsTransientElasticsearchResponse(Nest.IResponse)", "methodShortName": "IsTransientElasticsearchResponse(...)", "fileIndex": 0, "line": 972,
     "metrics": [
       { "value": 506, "exceeded": true },
       { "value": 22, "exceeded": true },
@@ -7248,6 +7306,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 506, "exceeded": true },
       { "value": 22, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Helpers.ApiProviderBrand", "reportPath": "OzonOrdersWeb_ApiProviderBrand.html", "methodName": "LogoUrl(System.String)", "methodShortName": "LogoUrl(...)", "fileIndex": 0, "line": 34,
+    "metrics": [
+      { "value": 505, "exceeded": true },
+      { "value": 74, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridComputedFilters", "reportPath": "OzonOrdersWeb_OrdersGridComputedFilters.html", "methodName": "Predicate(System.Linq.Expressions.Expression,OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridComputedFilters/ComputedFilter)", "methodShortName": "Predicate(...)", "fileIndex": 0, "line": 35,
@@ -7280,6 +7344,12 @@ var riskHotspots = [
       { "value": 62, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "List()", "methodShortName": "List()", "fileIndex": 0, "line": 140,
+    "metrics": [
+      { "value": 432, "exceeded": true },
+      { "value": 100, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Index", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_AuditLog_Index.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 2,
     "metrics": [
       { "value": 420, "exceeded": true },
@@ -7304,7 +7374,7 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 65,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 15,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -7394,13 +7464,7 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Counts()", "methodShortName": "Counts()", "fileIndex": 0, "line": 345,
-    "metrics": [
-      { "value": 420, "exceeded": true },
-      { "value": 20, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Events()", "methodShortName": "Events()", "fileIndex": 0, "line": 405,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Events()", "methodShortName": "Events()", "fileIndex": 0, "line": 600,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -7484,19 +7548,19 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "\u003CGenerateYandexLabels()", "methodShortName": "\u003CGenerateYandexLabels()", "fileIndex": 6, "line": 1287,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "\u003CGenerateYandexLabels()", "methodShortName": "\u003CGenerateYandexLabels()", "fileIndex": 6, "line": 1358,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOrderProducts()", "methodShortName": "GetOrderProducts()", "fileIndex": 6, "line": 240,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOrderProducts()", "methodShortName": "GetOrderProducts()", "fileIndex": 6, "line": 287,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SetOzonExemplars()", "methodShortName": "SetOzonExemplars()", "fileIndex": 6, "line": 451,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SetOzonExemplars()", "methodShortName": "SetOzonExemplars()", "fileIndex": 6, "line": 498,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -7640,7 +7704,7 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ResolveCustomerReturnWarehousesAsync()", "methodShortName": "ResolveCustomerReturnWarehousesAsync()", "fileIndex": 0, "line": 1435,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ResolveCustomerReturnWarehousesAsync()", "methodShortName": "ResolveCustomerReturnWarehousesAsync()", "fileIndex": 0, "line": 1463,
     "metrics": [
       { "value": 420, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -7670,6 +7734,12 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "ShipPendingPostingsAsync()", "methodShortName": "ShipPendingPostingsAsync()", "fileIndex": 0, "line": 307,
+    "metrics": [
+      { "value": 420, "exceeded": true },
+      { "value": 20, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.ParserServices.FielParsers.ExcelParser", "reportPath": "Services_ExcelParser.html", "methodName": "GetTableDataFromXls(System.IO.Stream,System.Int32,System.Int32)", "methodShortName": "GetTableDataFromXls(...)", "fileIndex": 0, "line": 343,
     "metrics": [
       { "value": 420, "exceeded": true },
@@ -7694,9 +7764,9 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterDataQueryable(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,OzonDomains.Models.AccessControl.AccessProfile)", "methodShortName": "FilterByFilterDataQueryable(...)", "fileIndex": 0, "line": 703,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByFilterDataQueryable(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,OzonDomains.Models.AccessControl.AccessProfile)", "methodShortName": "FilterByFilterDataQueryable(...)", "fileIndex": 0, "line": 704,
     "metrics": [
-      { "value": 407, "exceeded": true },
+      { "value": 416, "exceeded": true },
       { "value": 56, "exceeded": true },
     ]},
   {
@@ -7724,7 +7794,7 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 14,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 104,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
@@ -7832,13 +7902,19 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "CheckPhotoAccessAsync()", "methodShortName": "CheckPhotoAccessAsync()", "fileIndex": 0, "line": 255,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveAllowedIps()", "methodShortName": "SaveAllowedIps()", "fileIndex": 0, "line": 547,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "Import()", "methodShortName": "Import()", "fileIndex": 0, "line": 265,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "Import()", "methodShortName": "Import()", "fileIndex": 0, "line": 297,
+    "metrics": [
+      { "value": 342, "exceeded": true },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.WaybillsController", "reportPath": "OzonOrdersWeb_WaybillsController.html", "methodName": "Grid()", "methodShortName": "Grid()", "fileIndex": 0, "line": 47,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
@@ -7916,6 +7992,12 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Authorization.TurnstileValidator", "reportPath": "OzonOrdersWeb_TurnstileValidator.html", "methodName": "ValidateAsync()", "methodShortName": "ValidateAsync()", "fileIndex": 0, "line": 10,
+    "metrics": [
+      { "value": 342, "exceeded": true },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.JobController", "reportPath": "OzonOrdersWeb_JobController.html", "methodName": "Map()", "methodShortName": "Map()", "fileIndex": 0, "line": 250,
     "metrics": [
       { "value": 342, "exceeded": true },
@@ -7928,13 +8010,13 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "ResolvePostingProductImage(Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.String\u003E,OzonDomains.Models.Order)", "methodShortName": "ResolvePostingProductImage(...)", "fileIndex": 6, "line": 334,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "ResolvePostingProductImage(Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.String\u003E,OzonDomains.Models.Order)", "methodShortName": "ResolvePostingProductImage(...)", "fileIndex": 6, "line": 381,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SetOzonProductCountries()", "methodShortName": "SetOzonProductCountries()", "fileIndex": 6, "line": 545,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SetOzonProductCountries()", "methodShortName": "SetOzonProductCountries()", "fileIndex": 6, "line": 595,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
@@ -8090,6 +8172,12 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "DiagnoseStockAccountsAsync()", "methodShortName": "DiagnoseStockAccountsAsync()", "fileIndex": 0, "line": 935,
+    "metrics": [
+      { "value": 342, "exceeded": true },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "TransferStockToTransitWarehouses()", "methodShortName": "TransferStockToTransitWarehouses()", "fileIndex": 0, "line": 315,
     "metrics": [
       { "value": 342, "exceeded": true },
@@ -8144,7 +8232,7 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MatchOrdersByShipmentAsync()", "methodShortName": "MatchOrdersByShipmentAsync()", "fileIndex": 0, "line": 1362,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MatchOrdersByShipmentAsync()", "methodShortName": "MatchOrdersByShipmentAsync()", "fileIndex": 0, "line": 1390,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
@@ -8157,12 +8245,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.DataServices.OrderCartServices", "reportPath": "Services_OrderCartServices.html", "methodName": "CreateCartItem()", "methodShortName": "CreateCartItem()", "fileIndex": 0, "line": 39,
-    "metrics": [
-      { "value": 342, "exceeded": true },
-      { "value": 18, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "ShipPendingPostingsAsync()", "methodShortName": "ShipPendingPostingsAsync()", "fileIndex": 0, "line": 307,
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
@@ -8202,12 +8284,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 342, "exceeded": true },
       { "value": 18, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "List()", "methodShortName": "List()", "fileIndex": 0, "line": 80,
-    "metrics": [
-      { "value": 334, "exceeded": true },
-      { "value": 78, "exceeded": true },
     ]},
   {
     "assembly": "OzonRepositories", "class": "OzonRepositories.Data.EtProducerMarketPrefixResolver", "reportPath": "OzonRepositories_EtProducerMarketPrefixResolver.html", "methodName": "Resolve(OzonRepositories.Data.EtProducerMarketPrefixResolver/ProducerRow,System.Collections.Generic.IReadOnlyList\u00601\u003COzonRepositories.Data.EtProducerMarketPrefixResolver/ProducerRow\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003COzonRepositories.Data.EtProducerMarketPrefixResolver/ManufacturerRow\u003E)", "methodShortName": "Resolve(...)", "fileIndex": 0, "line": 17,
@@ -8354,7 +8430,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 31,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 46,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8378,7 +8454,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SavePageOverride()", "methodShortName": "SavePageOverride()", "fileIndex": 0, "line": 566,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SavePageOverride()", "methodShortName": "SavePageOverride()", "fileIndex": 0, "line": 616,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8522,7 +8598,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "LoadOzonStatusesAsync()", "methodShortName": "LoadOzonStatusesAsync()", "fileIndex": 6, "line": 760,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "LoadOzonStatusesAsync()", "methodShortName": "LoadOzonStatusesAsync()", "fileIndex": 6, "line": 821,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8654,25 +8730,25 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices.OzonApi.OzonApiDataManager", "reportPath": "Services_OzonApiDataManager.html", "methodName": "GetProductStocks()", "methodShortName": "GetProductStocks()", "fileIndex": 0, "line": 1109,
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "LoadInvoiceAsync()", "methodShortName": "LoadInvoiceAsync()", "fileIndex": 0, "line": 342,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCustomerReturnPostedAsync()", "methodShortName": "LogCustomerReturnPostedAsync()", "fileIndex": 0, "line": 1951,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCustomerReturnPostedAsync()", "methodShortName": "LogCustomerReturnPostedAsync()", "fileIndex": 0, "line": 1979,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MaybeScheduleRetryAsync()", "methodShortName": "MaybeScheduleRetryAsync()", "fileIndex": 0, "line": 637,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MaybeScheduleRetryAsync()", "methodShortName": "MaybeScheduleRetryAsync()", "fileIndex": 0, "line": 665,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ResolveCommissionerSenderWarehousesAsync()", "methodShortName": "ResolveCommissionerSenderWarehousesAsync()", "fileIndex": 0, "line": 836,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ResolveCommissionerSenderWarehousesAsync()", "methodShortName": "ResolveCommissionerSenderWarehousesAsync()", "fileIndex": 0, "line": 864,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8726,7 +8802,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "reportPath": "Services_OzonWebhookAvailabilityService.html", "methodName": "HealAsync()", "methodShortName": "HealAsync()", "fileIndex": 0, "line": 204,
+    "assembly": "Services", "class": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "reportPath": "Services_OzonWebhookAvailabilityService.html", "methodName": "HealAsync()", "methodShortName": "HealAsync()", "fileIndex": 0, "line": 208,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8756,7 +8832,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "IsTransientElasticsearchException(System.Exception)", "methodShortName": "IsTransientElasticsearchException(...)", "fileIndex": 0, "line": 990,
+    "assembly": "Services", "class": "Services.SearchServices.OrderSearch.OrderElasticsearchService", "reportPath": "Services_OrderElasticsearchService.html", "methodName": "IsTransientElasticsearchException(System.Exception)", "methodShortName": "IsTransientElasticsearchException(...)", "fileIndex": 0, "line": 993,
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -8876,7 +8952,13 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 142,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 164,
+    "metrics": [
+      { "value": 210, "exceeded": true },
+      { "value": 14, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 66,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9050,6 +9132,12 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.WaybillsBotApiController", "reportPath": "OzonOrdersWeb_WaybillsBotApiController.html", "methodName": "PossibleDuplicates()", "methodShortName": "PossibleDuplicates()", "fileIndex": 0, "line": 38,
+    "metrics": [
+      { "value": 210, "exceeded": true },
+      { "value": 14, "exceeded": false },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.FieldsController", "reportPath": "OzonOrdersWeb_FieldsController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 178,
     "metrics": [
       { "value": 210, "exceeded": true },
@@ -9074,7 +9162,7 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "reportPath": "OzonOrdersWeb_LogoutModel.html", "methodName": "OnGetAsync()", "methodShortName": "OnGetAsync()", "fileIndex": 0, "line": 42,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "reportPath": "OzonOrdersWeb_LogoutModel.html", "methodName": "OnGetAsync()", "methodShortName": "OnGetAsync()", "fileIndex": 0, "line": 43,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9086,13 +9174,13 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "Sync(OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController/SyncRequest)", "methodShortName": "Sync(...)", "fileIndex": 0, "line": 241,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "Sync(OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController/SyncRequest)", "methodShortName": "Sync(...)", "fileIndex": 0, "line": 273,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "SyncStatus(System.String)", "methodShortName": "SyncStatus(...)", "fileIndex": 0, "line": 304,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "SyncStatus(System.String)", "methodShortName": "SyncStatus(...)", "fileIndex": 0, "line": 336,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9326,7 +9414,7 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UserList()", "methodShortName": "UserList()", "fileIndex": 0, "line": 106,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UserList()", "methodShortName": "UserList()", "fileIndex": 0, "line": 108,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9488,13 +9576,13 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ApplyCommissionerStatusOnlyAsync()", "methodShortName": "ApplyCommissionerStatusOnlyAsync()", "fileIndex": 0, "line": 1520,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ApplyCommissionerStatusOnlyAsync()", "methodShortName": "ApplyCommissionerStatusOnlyAsync()", "fileIndex": 0, "line": 1548,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MatchOrdersInDatabaseAsync()", "methodShortName": "MatchOrdersInDatabaseAsync()", "fileIndex": 0, "line": 712,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "MatchOrdersInDatabaseAsync()", "methodShortName": "MatchOrdersInDatabaseAsync()", "fileIndex": 0, "line": 740,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9512,13 +9600,7 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.DataServices.EtProducerDataServices", "reportPath": "Services_EtProducerDataServices.html", "methodName": "CreateNewProducer()", "methodShortName": "CreateNewProducer()", "fileIndex": 0, "line": 170,
-    "metrics": [
-      { "value": 210, "exceeded": true },
-      { "value": 14, "exceeded": false },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.DataServices.EtProducerDataServices", "reportPath": "Services_EtProducerDataServices.html", "methodName": "UpdateExistingProducer()", "methodShortName": "UpdateExistingProducer()", "fileIndex": 0, "line": 147,
+    "assembly": "Services", "class": "Services.DataServices.EtProducerDataServices", "reportPath": "Services_EtProducerDataServices.html", "methodName": "CreateNewProducer()", "methodShortName": "CreateNewProducer()", "fileIndex": 0, "line": 153,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9536,13 +9618,13 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterOrdersByColumns(System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E,System.Collections.Generic.IEnumerable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)", "methodShortName": "FilterOrdersByColumns(...)", "fileIndex": 0, "line": 1886,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterOrdersByColumns(System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E,System.Collections.Generic.IEnumerable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)", "methodShortName": "FilterOrdersByColumns(...)", "fileIndex": 0, "line": 1889,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyFilters(OzonDomains.Models.Order,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E)", "methodShortName": "ApplyFilters(...)", "fileIndex": 0, "line": 1912,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyFilters(OzonDomains.Models.Order,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.String\u003E)", "methodShortName": "ApplyFilters(...)", "fileIndex": 0, "line": 1915,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9566,7 +9648,7 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "reportPath": "Services_OzonWebhookAvailabilityService.html", "methodName": "UpdateAsync()", "methodShortName": "UpdateAsync()", "fileIndex": 0, "line": 169,
+    "assembly": "Services", "class": "Services.OzonWebhookServices.Monitoring.OzonWebhookAvailabilityService", "reportPath": "Services_OzonWebhookAvailabilityService.html", "methodName": "UpdateAsync()", "methodShortName": "UpdateAsync()", "fileIndex": 0, "line": 173,
     "metrics": [
       { "value": 210, "exceeded": true },
       { "value": 14, "exceeded": false },
@@ -9620,16 +9702,16 @@ var riskHotspots = [
       { "value": 14, "exceeded": false },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "reportPath": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "methodName": "WriteRequestLog(Microsoft.AspNetCore.Http.HttpContext,System.Int64,System.String,System.Exception,Microsoft.AspNetCore.Http.BadHttpRequestException)", "methodShortName": "WriteRequestLog(...)", "fileIndex": 0, "line": 97,
+    "metrics": [
+      { "value": 206, "exceeded": true },
+      { "value": 206, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFormulaTranslator", "reportPath": "OzonOrdersWeb_OrdersGridFormulaTranslator.html", "methodName": "Unify(System.Linq.Expressions.Expression\u0026,System.Linq.Expressions.Expression\u0026)", "methodShortName": "Unify(...)", "fileIndex": 0, "line": 350,
     "metrics": [
       { "value": 206, "exceeded": true },
       { "value": 18, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "reportPath": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "methodName": "WriteRequestLog(Microsoft.AspNetCore.Http.HttpContext,System.Int64,System.String,System.Exception,Microsoft.AspNetCore.Http.BadHttpRequestException)", "methodShortName": "WriteRequestLog(...)", "fileIndex": 0, "line": 91,
-    "metrics": [
-      { "value": 204, "exceeded": true },
-      { "value": 204, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Transactions.Fixes.TransactionFixLinks", "reportPath": "OzonOrdersWeb_TransactionFixLinks.html", "methodName": "For(OzonOrdersWeb.WebServices.Transactions.Fixes.TransactionIssue,OzonOrdersWeb.WebServices.Transactions.Fixes.TransactionFixContext,OzonDomains.Models.Order,System.String,System.String)", "methodShortName": "For(...)", "fileIndex": 0, "line": 61,
@@ -9660,6 +9742,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 190, "exceeded": true },
       { "value": 30, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Waybills.WaybillSaveService", "reportPath": "OzonOrdersWeb_WaybillSaveService.html", "methodName": "SaveAsync()", "methodShortName": "SaveAsync()", "fileIndex": 0, "line": 28,
+    "metrics": [
+      { "value": 189, "exceeded": true },
+      { "value": 66, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.OutboundTransportFailureClassifier", "reportPath": "OzonOrdersWeb_OutboundTransportFailureClassifier.html", "methodName": "IsThirdPartyUnavailable(System.Net.Http.HttpRequestException,System.Uri)", "methodShortName": "IsThirdPartyUnavailable(...)", "fileIndex": 0, "line": 54,
@@ -9860,19 +9948,19 @@ var riskHotspots = [
       { "value": 12, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Label()", "methodShortName": "Label()", "fileIndex": 0, "line": 109,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Label()", "methodShortName": "Label()", "fileIndex": 0, "line": 124,
     "metrics": [
       { "value": 156, "exceeded": true },
       { "value": 12, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ChangeEmail()", "methodShortName": "ChangeEmail()", "fileIndex": 0, "line": 247,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ChangeEmail()", "methodShortName": "ChangeEmail()", "fileIndex": 0, "line": 257,
     "metrics": [
       { "value": 156, "exceeded": true },
       { "value": 12, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "reportPath": "OzonOrdersWeb_LogoutModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 70,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LogoutModel", "reportPath": "OzonOrdersWeb_LogoutModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 71,
     "metrics": [
       { "value": 156, "exceeded": true },
       { "value": 12, "exceeded": false },
@@ -10100,7 +10188,7 @@ var riskHotspots = [
       { "value": 12, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController", "reportPath": "OzonOrdersWeb_TransactionJobManagementController.html", "methodName": "TriggerSchedule()", "methodShortName": "TriggerSchedule()", "fileIndex": 0, "line": 167,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController", "reportPath": "OzonOrdersWeb_TransactionJobManagementController.html", "methodName": "TriggerSchedule()", "methodShortName": "TriggerSchedule()", "fileIndex": 0, "line": 174,
     "metrics": [
       { "value": 156, "exceeded": true },
       { "value": 12, "exceeded": false },
@@ -10376,7 +10464,7 @@ var riskHotspots = [
       { "value": 12, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetArticleForNomenclatureSearch(OzonDomains.Models.Order)", "methodShortName": "GetArticleForNomenclatureSearch(...)", "fileIndex": 0, "line": 956,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetArticleForNomenclatureSearch(OzonDomains.Models.Order)", "methodShortName": "GetArticleForNomenclatureSearch(...)", "fileIndex": 0, "line": 1138,
     "metrics": [
       { "value": 156, "exceeded": true },
       { "value": 12, "exceeded": false },
@@ -10604,6 +10692,12 @@ var riskHotspots = [
       { "value": 60, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnInternalAsync()", "methodShortName": "ProcessCustomerReturnInternalAsync()", "fileIndex": 0, "line": 252,
+    "metrics": [
+      { "value": 141, "exceeded": true },
+      { "value": 12, "exceeded": false },
+    ]},
+  {
     "assembly": "Services", "class": "System.Text.RegularExpressions.Generated", "reportPath": "Services_Generated.html", "methodName": "TryMatchAtCurrentPosition(System.ReadOnlySpan\u00601\u003CSystem.Char\u003E)", "methodShortName": "TryMatchAtCurrentPosition(...)", "fileIndex": 0, "line": 18589,
     "metrics": [
       { "value": 140, "exceeded": true },
@@ -10706,13 +10800,13 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.BackgroundJobScheduleService", "reportPath": "Services_BackgroundJobScheduleService.html", "methodName": "FormatCronExpression(System.String)", "methodShortName": "FormatCronExpression(...)", "fileIndex": 0, "line": 265,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.BackgroundJobScheduleService", "reportPath": "Services_BackgroundJobScheduleService.html", "methodName": "FormatCronExpression(System.String)", "methodShortName": "FormatCronExpression(...)", "fileIndex": 0, "line": 281,
     "metrics": [
       { "value": 114, "exceeded": true },
       { "value": 24, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "GetRelatedArticlesSync(System.String)", "methodShortName": "GetRelatedArticlesSync(...)", "fileIndex": 0, "line": 2073,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "GetRelatedArticlesSync(System.String)", "methodShortName": "GetRelatedArticlesSync(...)", "fileIndex": 0, "line": 2076,
     "metrics": [
       { "value": 112, "exceeded": true },
       { "value": 16, "exceeded": true },
@@ -10743,12 +10837,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_CategoryTree_Views_Shared__CategoryTree", "reportPath": "OzonOrdersWeb_Areas_CategoryTree_Views_Shared__CategoryTree.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 5,
-    "metrics": [
-      { "value": 110, "exceeded": true },
-      { "value": 10, "exceeded": false },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Identity_Pages_Account_Login", "reportPath": "OzonOrdersWeb_Areas_Identity_Pages_Account_Login.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 61,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -10946,37 +11034,31 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerAuthController", "reportPath": "OzonOrdersWeb_PartnerAuthController.html", "methodName": "VerifyCode()", "methodShortName": "VerifyCode()", "fileIndex": 0, "line": 73,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerAuthController", "reportPath": "OzonOrdersWeb_PartnerAuthController.html", "methodName": "VerifyCode()", "methodShortName": "VerifyCode()", "fileIndex": 0, "line": 76,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "TryParseIds(System.String,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.Int32\u003E\u0026)", "methodShortName": "TryParseIds(...)", "fileIndex": 0, "line": 59,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "TryParseIds(System.String,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.Int32\u003E\u0026)", "methodShortName": "TryParseIds(...)", "fileIndex": 0, "line": 68,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "List()", "methodShortName": "List()", "fileIndex": 0, "line": 46,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveDataScopes()", "methodShortName": "SaveDataScopes()", "fileIndex": 0, "line": 686,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveDataScopes()", "methodShortName": "SaveDataScopes()", "fileIndex": 0, "line": 636,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveFieldOverride()", "methodShortName": "SaveFieldOverride()", "fileIndex": 0, "line": 651,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveFieldOverride()", "methodShortName": "SaveFieldOverride()", "fileIndex": 0, "line": 601,
-    "metrics": [
-      { "value": 110, "exceeded": true },
-      { "value": 10, "exceeded": false },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveRoles()", "methodShortName": "SaveRoles()", "fileIndex": 0, "line": 535,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SaveRoles()", "methodShortName": "SaveRoles()", "fileIndex": 0, "line": 585,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -10994,7 +11076,7 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.RegisterModel", "reportPath": "OzonOrdersWeb_RegisterModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 110,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.RegisterModel", "reportPath": "OzonOrdersWeb_RegisterModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 111,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11030,7 +11112,7 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.AssemblyListController", "reportPath": "OzonOrdersWeb_AssemblyListController.2.html", "methodName": "ImageProxy()", "methodShortName": "ImageProxy()", "fileIndex": 0, "line": 490,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.AssemblyListController", "reportPath": "OzonOrdersWeb_AssemblyListController.2.html", "methodName": "ImageProxy()", "methodShortName": "ImageProxy()", "fileIndex": 0, "line": 491,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11078,13 +11160,13 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ManufacturersController", "reportPath": "OzonOrdersWeb_ManufacturersController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 74,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ManufacturersController", "reportPath": "OzonOrdersWeb_ManufacturersController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 75,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProducersController", "reportPath": "OzonOrdersWeb_ProducersController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 133,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Directories.ProducersController", "reportPath": "OzonOrdersWeb_ProducersController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 134,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11444,13 +11526,13 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonCountryRequirements()", "methodShortName": "GetOzonCountryRequirements()", "fileIndex": 6, "line": 352,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonCountryRequirements()", "methodShortName": "GetOzonCountryRequirements()", "fileIndex": 6, "line": 399,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonExemplarRequirements()", "methodShortName": "GetOzonExemplarRequirements()", "fileIndex": 6, "line": 403,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonExemplarRequirements()", "methodShortName": "GetOzonExemplarRequirements()", "fileIndex": 6, "line": 450,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11480,19 +11562,19 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "EditUserAccess()", "methodShortName": "EditUserAccess()", "fileIndex": 0, "line": 206,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "EditUserAccess()", "methodShortName": "EditUserAccess()", "fileIndex": 0, "line": 208,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UnlockUser()", "methodShortName": "UnlockUser()", "fileIndex": 0, "line": 315,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UnlockUser()", "methodShortName": "UnlockUser()", "fileIndex": 0, "line": 321,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UserList()", "methodShortName": "UserList()", "fileIndex": 0, "line": 136,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "UserList()", "methodShortName": "UserList()", "fileIndex": 0, "line": 138,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11504,7 +11586,7 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Extensions.PartnerOfficeExtensions", "reportPath": "OzonOrdersWeb_PartnerOfficeExtensions.html", "methodName": "ValidatePartnerSessionAsync()", "methodShortName": "ValidatePartnerSessionAsync()", "fileIndex": 0, "line": 80,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Extensions.PartnerOfficeExtensions", "reportPath": "OzonOrdersWeb_PartnerOfficeExtensions.html", "methodName": "ValidatePartnerSessionAsync()", "methodShortName": "ValidatePartnerSessionAsync()", "fileIndex": 0, "line": 83,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11762,6 +11844,12 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices.StudioApi.InterpartsDataManager", "reportPath": "Services_InterpartsDataManager.html", "methodName": "GetProducerByIdWithRealId()", "methodShortName": "GetProducerByIdWithRealId()", "fileIndex": 0, "line": 310,
+    "metrics": [
+      { "value": 110, "exceeded": true },
+      { "value": 10, "exceeded": false },
+    ]},
+  {
     "assembly": "Services", "class": "Services.ApiServices.StudioApi.InterpartsDataManager", "reportPath": "Services_InterpartsDataManager.html", "methodName": "GetProducerByNameOrPrefixWithFallback()", "methodShortName": "GetProducerByNameOrPrefixWithFallback()", "fileIndex": 0, "line": 216,
     "metrics": [
       { "value": 110, "exceeded": true },
@@ -11769,18 +11857,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.ApiServices.TelegramBotApi.TelegramNotifier", "reportPath": "Services_TelegramNotifier.html", "methodName": "GetPinnedAsync()", "methodShortName": "GetPinnedAsync()", "fileIndex": 0, "line": 102,
-    "metrics": [
-      { "value": 110, "exceeded": true },
-      { "value": 10, "exceeded": false },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "LoadInvoiceAsync()", "methodShortName": "LoadInvoiceAsync()", "fileIndex": 0, "line": 297,
-    "metrics": [
-      { "value": 110, "exceeded": true },
-      { "value": 10, "exceeded": false },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnInternalAsync()", "methodShortName": "ProcessCustomerReturnInternalAsync()", "fileIndex": 0, "line": 244,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11804,7 +11880,7 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.DataServices.OrdersDataServices", "reportPath": "Services_OrdersDataServices.html", "methodName": "SaveClientStatusUpdatesAsync()", "methodShortName": "SaveClientStatusUpdatesAsync()", "fileIndex": 0, "line": 2500,
+    "assembly": "Services", "class": "Services.DataServices.OrdersDataServices", "reportPath": "Services_OrdersDataServices.html", "methodName": "SaveClientStatusUpdatesAsync()", "methodShortName": "SaveClientStatusUpdatesAsync()", "fileIndex": 0, "line": 2512,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11822,19 +11898,19 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyPrimaryTextSearchInMemory(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "ApplyPrimaryTextSearchInMemory(...)", "fileIndex": 0, "line": 644,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyPrimaryTextSearchInMemory(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "ApplyPrimaryTextSearchInMemory(...)", "fileIndex": 0, "line": 645,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "CountNonEmptyPriorityFields(OzonDomains.Models.Order,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)", "methodShortName": "CountNonEmptyPriorityFields(...)", "fileIndex": 0, "line": 1955,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "CountNonEmptyPriorityFields(OzonDomains.Models.Order,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)", "methodShortName": "CountNonEmptyPriorityFields(...)", "fileIndex": 0, "line": 1958,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByRadioButton()", "methodShortName": "FilterByRadioButton()", "fileIndex": 0, "line": 319,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "FilterByRadioButton()", "methodShortName": "FilterByRadioButton()", "fileIndex": 0, "line": 320,
     "metrics": [
       { "value": 110, "exceeded": true },
       { "value": 10, "exceeded": false },
@@ -11918,6 +11994,12 @@ var riskHotspots = [
       { "value": 104, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonOzonStockReader", "reportPath": "Services_OneCOzonOzonStockReader.html", "methodName": "ReadAsync()", "methodShortName": "ReadAsync()", "fileIndex": 0, "line": 64,
+    "metrics": [
+      { "value": 105, "exceeded": true },
+      { "value": 56, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridExtraFilters", "reportPath": "OzonOrdersWeb_OrdersGridExtraFilters.html", "methodName": "Supports(System.String,System.String)", "methodShortName": "Supports(...)", "fileIndex": 0, "line": 59,
     "metrics": [
       { "value": 103, "exceeded": true },
@@ -11960,16 +12042,16 @@ var riskHotspots = [
       { "value": 12, "exceeded": false },
     ]},
   {
+    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier", "reportPath": "Services_OneCOzonOzonErrorClassifier.html", "methodName": "Classify(System.String,System.String,System.Nullable\u00601\u003CSystem.Int32\u003E)", "methodShortName": "Classify(...)", "fileIndex": 0, "line": 29,
+    "metrics": [
+      { "value": 95, "exceeded": true },
+      { "value": 94, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Extensions.AuthorizationExtensions", "reportPath": "OzonOrdersWeb_AuthorizationExtensions.html", "methodName": "AddAppAuthorization(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)", "methodShortName": "AddAppAuthorization(...)", "fileIndex": 0, "line": 26,
     "metrics": [
       { "value": 93, "exceeded": true },
       { "value": 20, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonOzonErrorClassifier", "reportPath": "Services_OneCOzonOzonErrorClassifier.html", "methodName": "Classify(System.String,System.String,System.Nullable\u00601\u003CSystem.Int32\u003E)", "methodShortName": "Classify(...)", "fileIndex": 0, "line": 29,
-    "metrics": [
-      { "value": 93, "exceeded": true },
-      { "value": 92, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Transactions.Grid.SupplierCarts.SupplierCartsProcessor", "reportPath": "OzonOrdersWeb_SupplierCartsProcessor.html", "methodName": "GetBergBasketAppendixAsync()", "methodShortName": "GetBergBasketAppendixAsync()", "fileIndex": 0, "line": 728,
@@ -11982,6 +12064,18 @@ var riskHotspots = [
     "metrics": [
       { "value": 92, "exceeded": true },
       { "value": 12, "exceeded": false },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.OzonHandoverServices.OzonHandoverPhotoNetworkPolicy", "reportPath": "Services_OzonHandoverPhotoNetworkPolicy.html", "methodName": "IsPublicAddress(System.Net.IPAddress)", "methodShortName": "IsPublicAddress(...)", "fileIndex": 0, "line": 48,
+    "metrics": [
+      { "value": 92, "exceeded": true },
+      { "value": 92, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnService", "reportPath": "OzonOrdersWeb_PartnerShelfReturnService.html", "methodName": "ReturnAsync()", "methodShortName": "ReturnAsync()", "fileIndex": 0, "line": 30,
+    "metrics": [
+      { "value": 91, "exceeded": true },
+      { "value": 76, "exceeded": true },
     ]},
   {
     "assembly": "OzonRepositories", "class": "OzonRepositories.Data.OrderReturnRepository", "reportPath": "OzonRepositories_OrderReturnRepository.html", "methodName": "UpsertBatchFromOzonReturnsAsync()", "methodShortName": "UpsertBatchFromOzonReturnsAsync()", "fileIndex": 0, "line": 269,
@@ -12006,6 +12100,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 86, "exceeded": true },
       { "value": 66, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService", "reportPath": "OzonOrdersWeb_PartnerOrderStatusService.html", "methodName": "ChangeAsync()", "methodShortName": "ChangeAsync()", "fileIndex": 0, "line": 46,
+    "metrics": [
+      { "value": 85, "exceeded": true },
+      { "value": 68, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.InterpartsPriceApiController", "reportPath": "OzonOrdersWeb_InterpartsPriceApiController.html", "methodName": "Search()", "methodShortName": "Search()", "fileIndex": 0, "line": 68,
@@ -12098,12 +12198,6 @@ var riskHotspots = [
       { "value": 62, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices.OzonApi.OzonApiDataManager", "reportPath": "Services_OzonApiDataManager.html", "methodName": "ReadWarehouseStockPagesAsync()", "methodShortName": "ReadWarehouseStockPagesAsync()", "fileIndex": 0, "line": 898,
-    "metrics": [
-      { "value": 73, "exceeded": true },
-      { "value": 22, "exceeded": true },
-    ]},
-  {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_DataScopes_FromTemplate", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_DataScopes_FromTemplate.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 131,
     "metrics": [
       { "value": 72, "exceeded": true },
@@ -12117,6 +12211,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Create", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Create.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
+    "metrics": [
+      { "value": 72, "exceeded": true },
+      { "value": 8, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 39,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -12297,6 +12397,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Partials_Transaction__TransactionTableBody", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_Partials_Transaction__TransactionTableBody.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 736,
+    "metrics": [
+      { "value": 72, "exceeded": true },
+      { "value": 8, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_Producers_Edit", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_Producers_Edit.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -12536,19 +12642,19 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 37,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 52,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 47,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 62,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 129,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Studio2_Views_User_UserList", "reportPath": "OzonOrdersWeb_Areas_Studio2_Views_User_UserList.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 144,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -12602,7 +12708,13 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "ValidPhotoId(System.String)", "methodShortName": "ValidPhotoId(...)", "fileIndex": 0, "line": 283,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Filters()", "methodShortName": "Filters()", "fileIndex": 0, "line": 84,
+    "metrics": [
+      { "value": 72, "exceeded": true },
+      { "value": 8, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Suggestions()", "methodShortName": "Suggestions()", "fileIndex": 0, "line": 99,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -12632,19 +12744,13 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ChangePassword()", "methodShortName": "ChangePassword()", "fileIndex": 0, "line": 421,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ChangePassword()", "methodShortName": "ChangePassword()", "fileIndex": 0, "line": 431,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.Manage.EnableAuthenticatorModel", "reportPath": "OzonOrdersWeb_EnableAuthenticatorModel.html", "methodName": "OnPostAsync()", "methodShortName": "OnPostAsync()", "fileIndex": 0, "line": 102,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Public.Controllers.AssemblyListController", "reportPath": "OzonOrdersWeb_AssemblyListController.html", "methodName": "IsValidOzonUrl(System.String,System.Uri\u0026)", "methodShortName": "IsValidOzonUrl(...)", "fileIndex": 0, "line": 328,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13298,7 +13404,7 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SendFilesToUser(System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Byte[]\u003E)", "methodShortName": "SendFilesToUser(...)", "fileIndex": 6, "line": 1554,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "SendFilesToUser(System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Byte[]\u003E)", "methodShortName": "SendFilesToUser(...)", "fileIndex": 6, "line": 1625,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13328,7 +13434,7 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 0, "line": 249,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "Create()", "methodShortName": "Create()", "fileIndex": 0, "line": 254,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13748,25 +13854,25 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetZasylValue(OzonDomains.Models.Order)", "methodShortName": "GetZasylValue(...)", "fileIndex": 0, "line": 868,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetZasylValue(OzonDomains.Models.Order)", "methodShortName": "GetZasylValue(...)", "fileIndex": 0, "line": 1050,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetEffectiveWarehouseName(OzonDomains.Models.Order)", "methodShortName": "GetEffectiveWarehouseName(...)", "fileIndex": 0, "line": 874,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetEffectiveWarehouseName(OzonDomains.Models.Order)", "methodShortName": "GetEffectiveWarehouseName(...)", "fileIndex": 0, "line": 1056,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetEffectiveWarehouseName(OzonDomains.Models.Order,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,System.String\u003E)", "methodShortName": "GetEffectiveWarehouseName(...)", "fileIndex": 0, "line": 880,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "GetEffectiveWarehouseName(OzonDomains.Models.Order,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,System.String\u003E)", "methodShortName": "GetEffectiveWarehouseName(...)", "fileIndex": 0, "line": 1062,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "DiagnoseShortageAsync()", "methodShortName": "DiagnoseShortageAsync()", "fileIndex": 0, "line": 779,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "DiagnoseShortageAsync()", "methodShortName": "DiagnoseShortageAsync()", "fileIndex": 0, "line": 794,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13892,19 +13998,13 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices.StudioApi.InterpartsDataManager", "reportPath": "Services_InterpartsDataManager.html", "methodName": "GetProducerByIdWithRealId()", "methodShortName": "GetProducerByIdWithRealId()", "fileIndex": 0, "line": 300,
-    "metrics": [
-      { "value": 72, "exceeded": true },
-      { "value": 8, "exceeded": false },
-    ]},
-  {
     "assembly": "Services", "class": "Services.ApiServices.TelegramBotApi.NewOrdersTelegramNotifier", "reportPath": "Services_NewOrdersTelegramNotifier.html", "methodName": "NotifyAsync()", "methodShortName": "NotifyAsync()", "fileIndex": 0, "line": 11,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "FilterEligibleOrdersAsync()", "methodShortName": "FilterEligibleOrdersAsync()", "fileIndex": 0, "line": 806,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "FilterEligibleOrdersAsync()", "methodShortName": "FilterEligibleOrdersAsync()", "fileIndex": 0, "line": 834,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13964,7 +14064,7 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyArticleFilter(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.IEnumerable\u00601\u003CSystem.String\u003E)", "methodShortName": "ApplyArticleFilter(...)", "fileIndex": 0, "line": 426,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyArticleFilter(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.IEnumerable\u00601\u003CSystem.String\u003E)", "methodShortName": "ApplyArticleFilter(...)", "fileIndex": 0, "line": 427,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -13982,7 +14082,7 @@ var riskHotspots = [
       { "value": 8, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintErrorHelper", "reportPath": "Services_OzonLabelPrintErrorHelper.html", "methodName": "NeedsCurrentOzonStatus(System.String)", "methodShortName": "NeedsCurrentOzonStatus(...)", "fileIndex": 0, "line": 45,
+    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintErrorHelper", "reportPath": "Services_OzonLabelPrintErrorHelper.html", "methodName": "NeedsCurrentOzonStatus(System.String)", "methodShortName": "NeedsCurrentOzonStatus(...)", "fileIndex": 0, "line": 61,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },
@@ -14120,6 +14220,12 @@ var riskHotspots = [
       { "value": 54, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Marks()", "methodShortName": "Marks()", "fileIndex": 0, "line": 289,
+    "metrics": [
+      { "value": 68, "exceeded": true },
+      { "value": 64, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.FiltersServices.SortManagers.OrderSortManager", "reportPath": "Services_OrderSortManager.html", "methodName": "ApplySortOrderQueryable(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,Services.FiltersServices.SortModels.OrderSortState)", "methodShortName": "ApplySortOrderQueryable(...)", "fileIndex": 0, "line": 10,
     "metrics": [
       { "value": 67, "exceeded": true },
@@ -14162,6 +14268,12 @@ var riskHotspots = [
       { "value": 37, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices.OzonApi.OzonApiDataManager", "reportPath": "Services_OzonApiDataManager.html", "methodName": "ReadWarehouseStockPagesAsync()", "methodShortName": "ReadWarehouseStockPagesAsync()", "fileIndex": 0, "line": 898,
+    "metrics": [
+      { "value": 65, "exceeded": true },
+      { "value": 22, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.BackgroundJobsServices.WarehouseSelectionResolver", "reportPath": "Services_WarehouseSelectionResolver.html", "methodName": "ResolveCustomerReturnRecipientByOrderAsync()", "methodShortName": "ResolveCustomerReturnRecipientByOrderAsync()", "fileIndex": 0, "line": 313,
     "metrics": [
       { "value": 65, "exceeded": true },
@@ -14186,12 +14298,6 @@ var riskHotspots = [
       { "value": 10, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Ttn()", "methodShortName": "Ttn()", "fileIndex": 0, "line": 488,
-    "metrics": [
-      { "value": 62, "exceeded": true },
-      { "value": 50, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "System.Text.RegularExpressions.Generated", "reportPath": "Services_Generated.html", "methodName": "TryMatchAtCurrentPosition(System.ReadOnlySpan\u00601\u003CSystem.Char\u003E)", "methodShortName": "TryMatchAtCurrentPosition(...)", "fileIndex": 0, "line": 23303,
     "metrics": [
       { "value": 62, "exceeded": true },
@@ -14202,6 +14308,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 62, "exceeded": true },
       { "value": 54, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Ttn()", "methodShortName": "Ttn()", "fileIndex": 0, "line": 686,
+    "metrics": [
+      { "value": 61, "exceeded": true },
+      { "value": 50, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridComputedColumns", "reportPath": "OzonOrdersWeb_OrdersGridComputedColumns.html", "methodName": "Validate(System.String,System.Collections.Generic.IEnumerable\u00601\u003CSystem.String\u003E)", "methodShortName": "Validate(...)", "fileIndex": 1, "line": 27,
@@ -14258,22 +14370,22 @@ var riskHotspots = [
       { "value": 58, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService", "reportPath": "OzonOrdersWeb_PartnerOrderStatusService.html", "methodName": "ChangeAsync()", "methodShortName": "ChangeAsync()", "fileIndex": 0, "line": 46,
-    "metrics": [
-      { "value": 57, "exceeded": true },
-      { "value": 50, "exceeded": true },
-    ]},
-  {
     "assembly": "TreeGrouping.Application", "class": "ConsoleApp1.StoredProcedureTypeExtensions", "reportPath": "TreeGrouping.Application_StoredProcedureTypeExtensions.html", "methodName": "GetParameter(ConsoleApp1.StoredProcedureType,System.Object)", "methodShortName": "GetParameter(...)", "fileIndex": 0, "line": 32,
     "metrics": [
       { "value": 57, "exceeded": true },
       { "value": 57, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Failure(OzonOrdersWeb.WebServices.Partners.PartnerActionResult)", "methodShortName": "Failure(...)", "fileIndex": 0, "line": 244,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "Failure(OzonOrdersWeb.WebServices.Partners.PartnerActionResult)", "methodShortName": "Failure(...)", "fileIndex": 0, "line": 278,
     "metrics": [
       { "value": 56, "exceeded": true },
       { "value": 7, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel", "reportPath": "OzonOrdersWeb_ArmtekInvoicePageViewModel.html", "methodName": "Build(System.String,System.String,OzonDomains.Models.ArmtekEtp.ArmtekInvoice,OzonDomains.Models.ArmtekEtp.ArmtekSettlement)", "methodShortName": "Build(...)", "fileIndex": 0, "line": 48,
+    "metrics": [
+      { "value": 56, "exceeded": true },
+      { "value": 56, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.InfrastructureNoiseLogFilter", "reportPath": "OzonOrdersWeb_InfrastructureNoiseLogFilter.html", "methodName": "IsTransientInfrastructureNoise(Serilog.Events.LogEvent)", "methodShortName": "IsTransientInfrastructureNoise(...)", "fileIndex": 0, "line": 277,
@@ -14318,10 +14430,16 @@ var riskHotspots = [
       { "value": 55, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintErrorHelper", "reportPath": "Services_OzonLabelPrintErrorHelper.html", "methodName": "FormatShipmentError(System.String,System.String,System.String)", "methodShortName": "FormatShipmentError(...)", "fileIndex": 0, "line": 53,
+    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintErrorHelper", "reportPath": "Services_OzonLabelPrintErrorHelper.html", "methodName": "FormatShipmentError(System.String,System.String,System.String)", "methodShortName": "FormatShipmentError(...)", "fileIndex": 0, "line": 69,
     "metrics": [
       { "value": 54, "exceeded": true },
       { "value": 26, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler", "reportPath": "Services_StateChangedNotificationHandler.html", "methodName": "HandleAsync()", "methodShortName": "HandleAsync()", "fileIndex": 0, "line": 61,
+    "metrics": [
+      { "value": 54, "exceeded": true },
+      { "value": 54, "exceeded": true },
     ]},
   {
     "assembly": "Services", "class": "Services.SupplierStatusServices.Providers.ProfitLigaSupplierStatusProvider", "reportPath": "Services_ProfitLigaSupplierStatusProvider.html", "methodName": "FetchOrderAsync()", "methodShortName": "FetchOrderAsync()", "fileIndex": 0, "line": 41,
@@ -14330,7 +14448,7 @@ var riskHotspots = [
       { "value": 54, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Mark()", "methodShortName": "Mark()", "fileIndex": 0, "line": 151,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Mark()", "methodShortName": "Mark()", "fileIndex": 0, "line": 229,
     "metrics": [
       { "value": 53, "exceeded": true },
       { "value": 52, "exceeded": true },
@@ -14340,12 +14458,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 53, "exceeded": true },
       { "value": 48, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Models.ArmtekInvoicePageViewModel", "reportPath": "OzonOrdersWeb_ArmtekInvoicePageViewModel.html", "methodName": "Build(System.String,System.String,OzonDomains.Models.ArmtekEtp.ArmtekInvoice,OzonDomains.Models.ArmtekEtp.ArmtekSettlement)", "methodShortName": "Build(...)", "fileIndex": 0, "line": 46,
-    "metrics": [
-      { "value": 52, "exceeded": true },
-      { "value": 52, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.SystemAlerts.SystemAlertIncidentStore", "reportPath": "OzonOrdersWeb_SystemAlertIncidentStore.html", "methodName": "SyncAsync()", "methodShortName": "SyncAsync()", "fileIndex": 0, "line": 92,
@@ -14378,6 +14490,12 @@ var riskHotspots = [
       { "value": 32, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "GetLabelBytesAsync()", "methodShortName": "GetLabelBytesAsync()", "fileIndex": 0, "line": 457,
+    "metrics": [
+      { "value": 52, "exceeded": true },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.MoskvorechieIstraPriceController", "reportPath": "OzonOrdersWeb_MoskvorechieIstraPriceController.html", "methodName": "Search()", "methodShortName": "Search()", "fileIndex": 0, "line": 29,
     "metrics": [
       { "value": 51, "exceeded": true },
@@ -14402,7 +14520,7 @@ var riskHotspots = [
       { "value": 50, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyPrimaryTextSearchQueryable(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,System.Boolean)", "methodShortName": "ApplyPrimaryTextSearchQueryable(...)", "fileIndex": 0, "line": 591,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "ApplyPrimaryTextSearchQueryable(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,OServices.FiltersServices.FilterModels.OrderFilterModel,System.Boolean)", "methodShortName": "ApplyPrimaryTextSearchQueryable(...)", "fileIndex": 0, "line": 592,
     "metrics": [
       { "value": 49, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -14439,12 +14557,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.LabelServices.LabelCatalogService", "reportPath": "Services_LabelCatalogService.html", "methodName": "BuildRows(System.Collections.Generic.IEnumerable\u00601\u003CServices.FileStorageServices.ServerFileInfo\u003E,System.Collections.Generic.IEnumerable\u00601\u003CServices.LabelServices.LabelCatalogService/CatalogOrder\u003E,System.Collections.Generic.IEnumerable\u00601\u003COzonDomains.Models.LabelPrintLog\u003E)", "methodShortName": "BuildRows(...)", "fileIndex": 0, "line": 149,
-    "metrics": [
-      { "value": 48, "exceeded": true },
-      { "value": 48, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.OzonWebhookServices.Handlers.StateChangedNotificationHandler", "reportPath": "Services_StateChangedNotificationHandler.html", "methodName": "HandleAsync()", "methodShortName": "HandleAsync()", "fileIndex": 0, "line": 61,
     "metrics": [
       { "value": 48, "exceeded": true },
       { "value": 48, "exceeded": true },
@@ -14546,12 +14658,6 @@ var riskHotspots = [
       { "value": 32, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "GetLabelBytesAsync()", "methodShortName": "GetLabelBytesAsync()", "fileIndex": 0, "line": 456,
-    "metrics": [
-      { "value": 43, "exceeded": true },
-      { "value": 16, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "Services.PartnerServices.PartnerManagementService", "reportPath": "Services_PartnerManagementService.html", "methodName": "ValidateRules(System.Collections.Generic.IReadOnlyList\u00601\u003CServices.PartnerServices.PartnerRuleDto\u003E)", "methodShortName": "ValidateRules(...)", "fileIndex": 0, "line": 238,
     "metrics": [
       { "value": 43, "exceeded": true },
@@ -14582,13 +14688,13 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 70,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 243,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 221,
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Admin_Views_Users_Edit", "reportPath": "OzonOrdersWeb_Areas_Admin_Views_Users_Edit.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 92,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -14631,6 +14737,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Public_Views_AssemblyList_AccessDenied", "reportPath": "OzonOrdersWeb_Areas_Public_Views_AssemblyList_AccessDenied.html", "methodName": "\u003CExecuteAsync()", "methodShortName": "\u003CExecuteAsync()", "fileIndex": 0, "line": 10,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "AspNetCoreGeneratedDocument.Areas_Settlements_Views_Waybills_Details", "reportPath": "OzonOrdersWeb_Areas_Settlements_Views_Waybills_Details.html", "methodName": "ExecuteAsync()", "methodShortName": "ExecuteAsync()", "fileIndex": 0, "line": 3,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -15104,13 +15216,31 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "PrintLabel()", "methodShortName": "PrintLabel()", "fileIndex": 0, "line": 197,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerGiveoutController", "reportPath": "OzonOrdersWeb_PartnerGiveoutController.html", "methodName": "Pdf()", "methodShortName": "Pdf()", "fileIndex": 0, "line": 148,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Photo()", "methodShortName": "Photo()", "fileIndex": 0, "line": 298,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerOrdersController", "reportPath": "OzonOrdersWeb_PartnerOrdersController.html", "methodName": "PrintLabel()", "methodShortName": "PrintLabel()", "fileIndex": 0, "line": 212,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "OpenAsync()", "methodShortName": "OpenAsync()", "fileIndex": 0, "line": 78,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 30, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Photo()", "methodShortName": "Photo()", "fileIndex": 0, "line": 413,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.WaybillsBotApiController", "reportPath": "OzonOrdersWeb_WaybillsBotApiController.html", "methodName": "Suppliers()", "methodShortName": "Suppliers()", "fileIndex": 0, "line": 21,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -15158,25 +15288,19 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ApproveSignIn()", "methodShortName": "ApproveSignIn()", "fileIndex": 0, "line": 357,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "ApproveSignIn()", "methodShortName": "ApproveSignIn()", "fileIndex": 0, "line": 367,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SendEmailConfirmation()", "methodShortName": "SendEmailConfirmation()", "fileIndex": 0, "line": 309,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Controllers.UsersController", "reportPath": "OzonOrdersWeb_UsersController.html", "methodName": "SendEmailConfirmation()", "methodShortName": "SendEmailConfirmation()", "fileIndex": 0, "line": 319,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "reportPath": "OzonOrdersWeb_LoginModel.html", "methodName": "SendAccountLockedNotificationAsync()", "methodShortName": "SendAccountLockedNotificationAsync()", "fileIndex": 0, "line": 311,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "reportPath": "OzonOrdersWeb_LoginModel.html", "methodName": "SendFailedLoginNotificationAsync()", "methodShortName": "SendFailedLoginNotificationAsync()", "fileIndex": 0, "line": 259,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Identity.Pages.Account.LoginModel", "reportPath": "OzonOrdersWeb_LoginModel.html", "methodName": "SendAccountLockedNotificationAsync()", "methodShortName": "SendAccountLockedNotificationAsync()", "fileIndex": 0, "line": 258,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -15248,13 +15372,13 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "FacetsAsync()", "methodShortName": "FacetsAsync()", "fileIndex": 0, "line": 346,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "FacetsAsync()", "methodShortName": "FacetsAsync()", "fileIndex": 0, "line": 378,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "PageAsync()", "methodShortName": "PageAsync()", "fileIndex": 0, "line": 329,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Settlements.Controllers.ArmtekController", "reportPath": "OzonOrdersWeb_ArmtekController.html", "methodName": "PageAsync()", "methodShortName": "PageAsync()", "fileIndex": 0, "line": 361,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -15866,6 +15990,12 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController", "reportPath": "OzonOrdersWeb_TransactionJobManagementController.html", "methodName": "TriggerManual()", "methodShortName": "TriggerManual()", "fileIndex": 0, "line": 217,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.OrderedToSellerTransactionController", "reportPath": "OzonOrdersWeb_OrderedToSellerTransactionController.html", "methodName": "ApplyWarehouseMappingSuppliersAsync()", "methodShortName": "ApplyWarehouseMappingSuppliersAsync()", "fileIndex": 0, "line": 80,
     "metrics": [
       { "value": 42, "exceeded": true },
@@ -16088,7 +16218,19 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonProductCountries()", "methodShortName": "GetOzonProductCountries()", "fileIndex": 6, "line": 517,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "GetOzonProductCountries()", "methodShortName": "GetOzonProductCountries()", "fileIndex": 6, "line": 567,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "RecordOzonLabelFailuresAsync()", "methodShortName": "RecordOzonLabelFailuresAsync()", "fileIndex": 6, "line": 24,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.OrdersController", "reportPath": "OzonOrdersWeb_OrdersController.html", "methodName": "RecordOzonLabelRequestFailureAsync()", "methodShortName": "RecordOzonLabelRequestFailureAsync()", "fileIndex": 6, "line": 44,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -16100,19 +16242,19 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "CreateRole()", "methodShortName": "CreateRole()", "fileIndex": 0, "line": 74,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "CreateRole()", "methodShortName": "CreateRole()", "fileIndex": 0, "line": 76,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 189,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "Edit()", "methodShortName": "Edit()", "fileIndex": 0, "line": 191,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "SetAccessProfile()", "methodShortName": "SetAccessProfile()", "fileIndex": 0, "line": 291,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Controllers.UserController", "reportPath": "OzonOrdersWeb_UserController.html", "methodName": "SetAccessProfile()", "methodShortName": "SetAccessProfile()", "fileIndex": 0, "line": 297,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -16274,7 +16416,7 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService", "reportPath": "OzonOrdersWeb_OrdersGridSidebarPresetsService.html", "methodName": "CountAsync()", "methodShortName": "CountAsync()", "fileIndex": 0, "line": 176,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService", "reportPath": "OzonOrdersWeb_OrdersGridSidebarPresetsService.html", "methodName": "CountAsync()", "methodShortName": "CountAsync()", "fileIndex": 0, "line": 177,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -16664,7 +16806,7 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "NormalizeUserName(System.String)", "methodShortName": "NormalizeUserName(...)", "fileIndex": 0, "line": 932,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "NormalizeUserName(System.String)", "methodShortName": "NormalizeUserName(...)", "fileIndex": 0, "line": 1114,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -16784,49 +16926,49 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "MapApiInvoice(OzonDomains.Models.ArmtekEtp.ArmtekInvoice,Services.ApiServices.ArmtekApi.Models.Response.ArmtekGetInvoiceResponse,System.Collections.Generic.IReadOnlyList\u00601\u003CServices.ApiServices.ArmtekApi.Models.Response.ArmtekOrderReportItem\u003E,Services.ApiServices.ArmtekApi.Models.Response.ArmtekBuyerItem,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.ValueTuple\u00602\u003CSystem.Int32,System.String\u003E,System.String\u003E)", "methodShortName": "MapApiInvoice(...)", "fileIndex": 0, "line": 338,
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "MapApiInvoice(OzonDomains.Models.ArmtekEtp.ArmtekInvoice,Services.ApiServices.ArmtekApi.Models.Response.ArmtekGetInvoiceResponse,System.Collections.Generic.IReadOnlyList\u00601\u003CServices.ApiServices.ArmtekApi.Models.Response.ArmtekOrderReportItem\u003E,Services.ApiServices.ArmtekApi.Models.Response.ArmtekBuyerItem,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.ValueTuple\u00602\u003CSystem.Int32,System.String\u003E,System.String\u003E)", "methodShortName": "MapApiInvoice(...)", "fileIndex": 0, "line": 388,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 42, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCommissionerProcessingSkippedAsync()", "methodShortName": "LogCommissionerProcessingSkippedAsync()", "fileIndex": 0, "line": 1607,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCustomerReturnSkippedAsync()", "methodShortName": "LogCustomerReturnSkippedAsync()", "fileIndex": 0, "line": 1634,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCommissionerProcessingSkippedAsync()", "methodShortName": "LogCommissionerProcessingSkippedAsync()", "fileIndex": 0, "line": 1635,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "PostCustomerReturnTo1CWithRetryAsync()", "methodShortName": "PostCustomerReturnTo1CWithRetryAsync()", "fileIndex": 0, "line": 1903,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "LogCustomerReturnSkippedAsync()", "methodShortName": "LogCustomerReturnSkippedAsync()", "fileIndex": 0, "line": 1662,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnAsync()", "methodShortName": "ProcessCustomerReturnAsync()", "fileIndex": 0, "line": 182,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "PostCustomerReturnTo1CWithRetryAsync()", "methodShortName": "PostCustomerReturnTo1CWithRetryAsync()", "fileIndex": 0, "line": 1931,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnScheduledRetryAsync()", "methodShortName": "ProcessCustomerReturnScheduledRetryAsync()", "fileIndex": 0, "line": 211,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnAsync()", "methodShortName": "ProcessCustomerReturnAsync()", "fileIndex": 0, "line": 190,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerAsync()", "methodShortName": "ProcessShippedToCommissionerAsync()", "fileIndex": 0, "line": 120,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessCustomerReturnScheduledRetryAsync()", "methodShortName": "ProcessCustomerReturnScheduledRetryAsync()", "fileIndex": 0, "line": 219,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerScheduledRetryAsync()", "methodShortName": "ProcessShippedToCommissionerScheduledRetryAsync()", "fileIndex": 0, "line": 155,
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerAsync()", "methodShortName": "ProcessShippedToCommissionerAsync()", "fileIndex": 0, "line": 128,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.BackgroundJobsServices.AutomatedTransactionProcessingService", "reportPath": "Services_AutomatedTransactionProcessingService.html", "methodName": "ProcessShippedToCommissionerScheduledRetryAsync()", "methodShortName": "ProcessShippedToCommissionerScheduledRetryAsync()", "fileIndex": 0, "line": 163,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -17000,7 +17142,7 @@ var riskHotspots = [
       { "value": 6, "exceeded": false },
     ]},
   {
-    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "reportPath": "Services_OneCOzonSyncRunner.html", "methodName": "SkipTitle(Services.OneCOzonSyncServices.OneCOzonReserveSkip)", "methodShortName": "SkipTitle(...)", "fileIndex": 0, "line": 965,
+    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "reportPath": "Services_OneCOzonSyncRunner.html", "methodName": "SkipTitle(Services.OneCOzonSyncServices.OneCOzonReserveSkip)", "methodShortName": "SkipTitle(...)", "fileIndex": 0, "line": 968,
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
@@ -17040,6 +17182,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 42, "exceeded": true },
       { "value": 6, "exceeded": false },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.PartnerServices.PartnerOrdersService", "reportPath": "Services_PartnerOrdersService.html", "methodName": "ApplyFilters(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,Services.PartnerServices.PartnerOrderQuery)", "methodShortName": "ApplyFilters(...)", "fileIndex": 0, "line": 260,
+    "metrics": [
+      { "value": 42, "exceeded": true },
+      { "value": 42, "exceeded": true },
     ]},
   {
     "assembly": "Services", "class": "Services.Price\u0421lculationServices.OrderPriceManager", "reportPath": "Services_OrderPriceManager.html", "methodName": "LogRecalculationSkipped()", "methodShortName": "LogRecalculationSkipped()", "fileIndex": 0, "line": 487,
@@ -17082,6 +17230,12 @@ var riskHotspots = [
     "metrics": [
       { "value": 41, "exceeded": true },
       { "value": 38, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncJob", "reportPath": "Services_ArmtekEtpSyncJob.html", "methodName": "ScheduleContinuation(Services.ArmtekEtpServices.ArmtekEtpSyncResult,System.DateTime,System.DateTime,System.String,System.DateTime)", "methodShortName": "ScheduleContinuation(...)", "fileIndex": 0, "line": 54,
+    "metrics": [
+      { "value": 41, "exceeded": true },
+      { "value": 20, "exceeded": true },
     ]},
   {
     "assembly": "Services", "class": "Services.DataServices.OrdersDataServices", "reportPath": "Services_OrdersDataServices.html", "methodName": "CompareObjects(System.Object,System.Object,System.Collections.Generic.List\u00601\u003CSystem.String\u003E,System.String[])", "methodShortName": "CompareObjects(...)", "fileIndex": 0, "line": 1115,
@@ -17138,6 +17292,12 @@ var riskHotspots = [
       { "value": 40, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "FindInvoicesAsync()", "methodShortName": "FindInvoicesAsync()", "fileIndex": 0, "line": 303,
+    "metrics": [
+      { "value": 40, "exceeded": true },
+      { "value": 40, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.BackgroundJobsServices.WarehouseSelectionResolver", "reportPath": "Services_WarehouseSelectionResolver.html", "methodName": "ResolveRecipientByOrderAsync()", "methodShortName": "ResolveRecipientByOrderAsync()", "fileIndex": 0, "line": 237,
     "metrics": [
       { "value": 40, "exceeded": true },
@@ -17145,12 +17305,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.DataServices.OrderCalculationSnapshotService", "reportPath": "Services_OrderCalculationSnapshotService.html", "methodName": "CaptureAsync()", "methodShortName": "CaptureAsync()", "fileIndex": 0, "line": 24,
-    "metrics": [
-      { "value": 40, "exceeded": true },
-      { "value": 40, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.PartnerServices.PartnerOrdersService", "reportPath": "Services_PartnerOrdersService.html", "methodName": "ApplyFilters(System.Linq.IQueryable\u00601\u003COzonDomains.Models.Order\u003E,Services.PartnerServices.PartnerOrderQuery)", "methodShortName": "ApplyFilters(...)", "fileIndex": 0, "line": 207,
     "metrics": [
       { "value": 40, "exceeded": true },
       { "value": 40, "exceeded": true },
@@ -17312,19 +17466,25 @@ var riskHotspots = [
       { "value": 38, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "PutPhoto()", "methodShortName": "PutPhoto()", "fileIndex": 0, "line": 456,
+    "metrics": [
+      { "value": 37, "exceeded": true },
+      { "value": 36, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.MlAutoPriceController", "reportPath": "OzonOrdersWeb_MlAutoPriceController.html", "methodName": "Search()", "methodShortName": "Search()", "fileIndex": 0, "line": 43,
     "metrics": [
       { "value": 37, "exceeded": true },
       { "value": 36, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "EnsureRequiredFieldsAsync()", "methodShortName": "EnsureRequiredFieldsAsync()", "fileIndex": 14, "line": 777,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "EnsureRequiredFieldsAsync()", "methodShortName": "EnsureRequiredFieldsAsync()", "fileIndex": 14, "line": 780,
     "metrics": [
       { "value": 37, "exceeded": true },
       { "value": 36, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "EnsureRequiredFieldsAsync()", "methodShortName": "EnsureRequiredFieldsAsync()", "fileIndex": 0, "line": 777,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "EnsureRequiredFieldsAsync()", "methodShortName": "EnsureRequiredFieldsAsync()", "fileIndex": 0, "line": 780,
     "metrics": [
       { "value": 37, "exceeded": true },
       { "value": 36, "exceeded": true },
@@ -17384,6 +17544,12 @@ var riskHotspots = [
       { "value": 36, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "AreAllPropertiesNull(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "AreAllPropertiesNull(...)", "fileIndex": 0, "line": 1752,
+    "metrics": [
+      { "value": 36, "exceeded": true },
+      { "value": 36, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncExcelBuilder", "reportPath": "Services_OneCOzonSyncExcelBuilder.html", "methodName": "Parameters(ClosedXML.Excel.IXLWorksheet,Services.OneCOzonSyncServices.OneCOzonSyncReportData)", "methodShortName": "Parameters(...)", "fileIndex": 0, "line": 189,
     "metrics": [
       { "value": 36, "exceeded": true },
@@ -17432,7 +17598,7 @@ var riskHotspots = [
       { "value": 35, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "reportPath": "OzonOrdersWeb_OrdersGridFacetsService.html", "methodName": "Supports(System.String)", "methodShortName": "Supports(...)", "fileIndex": 0, "line": 69,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFacetsService", "reportPath": "OzonOrdersWeb_OrdersGridFacetsService.html", "methodName": "Supports(System.String)", "methodShortName": "Supports(...)", "fileIndex": 0, "line": 72,
     "metrics": [
       { "value": 35, "exceeded": true },
       { "value": 35, "exceeded": true },
@@ -17450,7 +17616,7 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "BuildElasticsearchFilterSummary(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "BuildElasticsearchFilterSummary(...)", "fileIndex": 0, "line": 286,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "BuildElasticsearchFilterSummary(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "BuildElasticsearchFilterSummary(...)", "fileIndex": 0, "line": 287,
     "metrics": [
       { "value": 35, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -17546,12 +17712,6 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "AreAllPropertiesNull(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "AreAllPropertiesNull(...)", "fileIndex": 0, "line": 1750,
-    "metrics": [
-      { "value": 34, "exceeded": true },
-      { "value": 34, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "Services.Price\u0421lculationServices.OrderPriceManager", "reportPath": "Services_OrderPriceManager.html", "methodName": "CalculateProfit()", "methodShortName": "CalculateProfit()", "fileIndex": 0, "line": 139,
     "metrics": [
       { "value": 34, "exceeded": true },
@@ -17588,13 +17748,13 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "FindExistingAsync()", "methodShortName": "FindExistingAsync()", "fileIndex": 14, "line": 535,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "FindExistingAsync()", "methodShortName": "FindExistingAsync()", "fileIndex": 14, "line": 538,
     "metrics": [
       { "value": 33, "exceeded": true },
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "FindExistingAsync()", "methodShortName": "FindExistingAsync()", "fileIndex": 0, "line": 535,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "FindExistingAsync()", "methodShortName": "FindExistingAsync()", "fileIndex": 0, "line": 538,
     "metrics": [
       { "value": 33, "exceeded": true },
       { "value": 20, "exceeded": true },
@@ -17732,7 +17892,7 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "ShelfAck()", "methodShortName": "ShelfAck()", "fileIndex": 0, "line": 437,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "ShelfAck()", "methodShortName": "ShelfAck()", "fileIndex": 0, "line": 634,
     "metrics": [
       { "value": 30, "exceeded": false },
       { "value": 30, "exceeded": true },
@@ -17750,7 +17910,7 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "IsNativelySupported(System.String,System.String)", "methodShortName": "IsNativelySupported(...)", "fileIndex": 0, "line": 154,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "IsNativelySupported(System.String,System.String)", "methodShortName": "IsNativelySupported(...)", "fileIndex": 0, "line": 155,
     "metrics": [
       { "value": 30, "exceeded": false },
       { "value": 30, "exceeded": true },
@@ -17768,7 +17928,7 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "reportPath": "Services_OneCWarehouseStockService.html", "methodName": "EnrichAsync()", "methodShortName": "EnrichAsync()", "fileIndex": 0, "line": 519,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "reportPath": "Services_OneCWarehouseStockService.html", "methodName": "EnrichAsync()", "methodShortName": "EnrichAsync()", "fileIndex": 0, "line": 579,
     "metrics": [
       { "value": 30, "exceeded": false },
       { "value": 30, "exceeded": true },
@@ -17804,6 +17964,12 @@ var riskHotspots = [
       { "value": 30, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.OzonHandoverServices.OzonReturnDecisionStatusService", "reportPath": "Services_OzonReturnDecisionStatusService.html", "methodName": "ApplyAsync()", "methodShortName": "ApplyAsync()", "fileIndex": 0, "line": 60,
+    "metrics": [
+      { "value": 30, "exceeded": false },
+      { "value": 30, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.PartnerServices.PartnerAuthService", "reportPath": "Services_PartnerAuthService.html", "methodName": "SignInWithCodeAsync()", "methodShortName": "SignInWithCodeAsync()", "fileIndex": 0, "line": 125,
     "metrics": [
       { "value": 30, "exceeded": false },
@@ -17814,6 +17980,18 @@ var riskHotspots = [
     "metrics": [
       { "value": 30, "exceeded": false },
       { "value": 30, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.WaybillServices.WaybillInputValidation", "reportPath": "Services_WaybillInputValidation.html", "methodName": "IsValidDocumentJson(System.String)", "methodShortName": "IsValidDocumentJson(...)", "fileIndex": 0, "line": 28,
+    "metrics": [
+      { "value": 30, "exceeded": false },
+      { "value": 30, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "UploadPhoto()", "methodShortName": "UploadPhoto()", "fileIndex": 0, "line": 430,
+    "metrics": [
+      { "value": 28, "exceeded": false },
+      { "value": 28, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.TransactionServices.ForumAutoCartService", "reportPath": "OzonOrdersWeb_ForumAutoCartService.html", "methodName": "CheckoutDirectAsync()", "methodShortName": "CheckoutDirectAsync()", "fileIndex": 0, "line": 274,
@@ -17984,6 +18162,18 @@ var riskHotspots = [
       { "value": 26, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "GetOrCreateCoreAsync()", "methodShortName": "GetOrCreateCoreAsync()", "fileIndex": 14, "line": 278,
+    "metrics": [
+      { "value": 26, "exceeded": false },
+      { "value": 26, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "GetOrCreateCoreAsync()", "methodShortName": "GetOrCreateCoreAsync()", "fileIndex": 0, "line": 278,
+    "metrics": [
+      { "value": 26, "exceeded": false },
+      { "value": 26, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.ApiServices._1CApi.Stock.Confirmations.OneCStockConfirmationService", "reportPath": "Services_OneCStockConfirmationService.html", "methodName": "SaveAsync()", "methodShortName": "SaveAsync()", "fileIndex": 0, "line": 88,
     "metrics": [
       { "value": 26, "exceeded": false },
@@ -18020,7 +18210,7 @@ var riskHotspots = [
       { "value": 26, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "ImportSettlementsAsync()", "methodShortName": "ImportSettlementsAsync()", "fileIndex": 0, "line": 476,
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "ImportSettlementsAsync()", "methodShortName": "ImportSettlementsAsync()", "fileIndex": 0, "line": 526,
     "metrics": [
       { "value": 26, "exceeded": false },
       { "value": 26, "exceeded": true },
@@ -18044,7 +18234,7 @@ var riskHotspots = [
       { "value": 26, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "GenerateLabelsInParallelAsync()", "methodShortName": "GenerateLabelsInParallelAsync()", "fileIndex": 0, "line": 368,
+    "assembly": "Services", "class": "Services.LabelServices.OzonLabelPrintService", "reportPath": "Services_OzonLabelPrintService.html", "methodName": "GenerateLabelsInParallelAsync()", "methodShortName": "GenerateLabelsInParallelAsync()", "fileIndex": 0, "line": 369,
     "metrics": [
       { "value": 29, "exceeded": false },
       { "value": 26, "exceeded": true },
@@ -18102,12 +18292,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 30, "exceeded": false },
       { "value": 26, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "OpenAsync()", "methodShortName": "OpenAsync()", "fileIndex": 0, "line": 53,
-    "metrics": [
-      { "value": 25, "exceeded": false },
-      { "value": 24, "exceeded": true },
     ]},
   {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.MlAutoPriceController", "reportPath": "OzonOrdersWeb_MlAutoPriceController.html", "methodName": "Map(Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.String\u003E,System.Nullable\u00601\u003CSystem.Int32\u003E,System.Nullable\u00601\u003COzonDomains.CurrencyCode\u003E,System.Decimal,Services.ApiSupplierSettingsServices.MlAutoDeliveryAddressSelection,System.String,System.String)", "methodShortName": "Map(...)", "fileIndex": 0, "line": 128,
@@ -18176,19 +18360,7 @@ var riskHotspots = [
       { "value": 24, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "GetOrCreateCoreAsync()", "methodShortName": "GetOrCreateCoreAsync()", "fileIndex": 14, "line": 278,
-    "metrics": [
-      { "value": 24, "exceeded": false },
-      { "value": 24, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "ResolveProducerForCreationAsync()", "methodShortName": "ResolveProducerForCreationAsync()", "fileIndex": 15, "line": 231,
-    "metrics": [
-      { "value": 24, "exceeded": false },
-      { "value": 24, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "GetOrCreateCoreAsync()", "methodShortName": "GetOrCreateCoreAsync()", "fileIndex": 0, "line": 278,
     "metrics": [
       { "value": 24, "exceeded": false },
       { "value": 24, "exceeded": true },
@@ -18200,7 +18372,7 @@ var riskHotspots = [
       { "value": 24, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "reportPath": "Services_OneCWarehouseStockService.html", "methodName": "QueryCoreAsync()", "methodShortName": "QueryCoreAsync()", "fileIndex": 0, "line": 129,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.Stock.OneCWarehouseStockService", "reportPath": "Services_OneCWarehouseStockService.html", "methodName": "QueryCoreAsync()", "methodShortName": "QueryCoreAsync()", "fileIndex": 0, "line": 189,
     "metrics": [
       { "value": 24, "exceeded": false },
       { "value": 24, "exceeded": true },
@@ -18326,6 +18498,18 @@ var riskHotspots = [
       { "value": 24, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerGiveoutController", "reportPath": "OzonOrdersWeb_PartnerGiveoutController.html", "methodName": "Share()", "methodShortName": "Share()", "fileIndex": 0, "line": 178,
+    "metrics": [
+      { "value": 22, "exceeded": false },
+      { "value": 22, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "Counts()", "methodShortName": "Counts()", "fileIndex": 0, "line": 537,
+    "metrics": [
+      { "value": 23, "exceeded": false },
+      { "value": 22, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.AnalysisServices.PurchaseRecommendationService", "reportPath": "OzonOrdersWeb_PurchaseRecommendationService.html", "methodName": "GenerateRecommendations(System.Collections.Generic.List\u00601\u003COzonDomains.Models.Order\u003E,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Int32\u003E,System.Int32,System.Double)", "methodShortName": "GenerateRecommendations(...)", "fileIndex": 0, "line": 44,
     "metrics": [
       { "value": 22, "exceeded": false },
@@ -18374,6 +18558,12 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "WithWaybillsAsync()", "methodShortName": "WithWaybillsAsync()", "fileIndex": 0, "line": 42,
+    "metrics": [
+      { "value": 22, "exceeded": false },
+      { "value": 22, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFormulaTranslator", "reportPath": "OzonOrdersWeb_OrdersGridFormulaTranslator.html", "methodName": "Build(OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridFormula/Node)", "methodShortName": "Build(...)", "fileIndex": 0, "line": 112,
     "metrics": [
       { "value": 28, "exceeded": false },
@@ -18404,19 +18594,19 @@ var riskHotspots = [
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "FindCoreAsync()", "methodShortName": "FindCoreAsync()", "fileIndex": 14, "line": 379,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData", "reportPath": "Services_OData.html", "methodName": "FindCoreAsync()", "methodShortName": "FindCoreAsync()", "fileIndex": 14, "line": 382,
     "metrics": [
       { "value": 22, "exceeded": false },
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "FindCoreAsync()", "methodShortName": "FindCoreAsync()", "fileIndex": 0, "line": 379,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OData.OneCNomenclatureService", "reportPath": "Services_OneCNomenclatureService.html", "methodName": "FindCoreAsync()", "methodShortName": "FindCoreAsync()", "fileIndex": 0, "line": 382,
     "metrics": [
       { "value": 22, "exceeded": false },
       { "value": 22, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "VerifyCreatedTransferDocumentContents(System.String,System.Collections.Generic.IReadOnlyCollection\u00601\u003CServices.ApiServices._1CApi.OData.Models.ODataTransferLine\u003E)", "methodShortName": "VerifyCreatedTransferDocumentContents(...)", "fileIndex": 0, "line": 827,
+    "assembly": "Services", "class": "Services.ApiServices._1CApi.OneCTransferManager", "reportPath": "Services_OneCTransferManager.html", "methodName": "VerifyCreatedTransferDocumentContents(System.String,System.Collections.Generic.IReadOnlyCollection\u00601\u003CServices.ApiServices._1CApi.OData.Models.ODataTransferLine\u003E)", "methodShortName": "VerifyCreatedTransferDocumentContents(...)", "fileIndex": 0, "line": 1009,
     "metrics": [
       { "value": 23, "exceeded": false },
       { "value": 22, "exceeded": true },
@@ -18572,6 +18762,12 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "OwnedRowAllowed(OzonOrdersWeb.Api.Partner.PartnerReturnRow,OzonOrdersWeb.Api.Partner.PartnerReturnsController/Gate,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E)", "methodShortName": "OwnedRowAllowed(...)", "fileIndex": 0, "line": 122,
+    "metrics": [
+      { "value": 20, "exceeded": false },
+      { "value": 20, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Services.DataScopeFilterSummaryService", "reportPath": "OzonOrdersWeb_DataScopeFilterSummaryService.html", "methodName": "TryParseRange(System.String)", "methodShortName": "TryParseRange(...)", "fileIndex": 0, "line": 265,
     "metrics": [
       { "value": 20, "exceeded": false },
@@ -18593,6 +18789,12 @@ var riskHotspots = [
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Studio2.Controllers.OneCStockController", "reportPath": "OzonOrdersWeb_OneCStockController.html", "methodName": "Confirm()", "methodShortName": "Confirm()", "fileIndex": 0, "line": 214,
     "metrics": [
       { "value": 21, "exceeded": false },
+      { "value": 20, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Middleware.UserIpAccessMiddleware", "reportPath": "OzonOrdersWeb_UserIpAccessMiddleware.html", "methodName": "InvokeAsync()", "methodShortName": "InvokeAsync()", "fileIndex": 0, "line": 14,
+    "metrics": [
+      { "value": 20, "exceeded": false },
       { "value": 20, "exceeded": true },
     ]},
   {
@@ -18677,12 +18879,6 @@ var riskHotspots = [
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridSidebarPresetsService", "reportPath": "OzonOrdersWeb_OrdersGridSidebarPresetsService.html", "methodName": "ParsePresets(System.String)", "methodShortName": "ParsePresets(...)", "fileIndex": 0, "line": 114,
     "metrics": [
       { "value": 20, "exceeded": false },
-      { "value": 20, "exceeded": true },
-    ]},
-  {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService", "reportPath": "OzonOrdersWeb_OrdersGridUserSettingsService.html", "methodName": "SaveAsync()", "methodShortName": "SaveAsync()", "fileIndex": 0, "line": 65,
-    "metrics": [
-      { "value": 21, "exceeded": false },
       { "value": 20, "exceeded": true },
     ]},
   {
@@ -18788,9 +18984,9 @@ var riskHotspots = [
       { "value": 20, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "LoadInvoicesFromApiAsync()", "methodShortName": "LoadInvoicesFromApiAsync()", "fileIndex": 0, "line": 189,
+    "assembly": "Services", "class": "Services.ArmtekEtpServices.ArmtekEtpSyncService", "reportPath": "Services_ArmtekEtpSyncService.html", "methodName": "LoadInvoicesFromApiAsync()", "methodShortName": "LoadInvoicesFromApiAsync()", "fileIndex": 0, "line": 191,
     "metrics": [
-      { "value": 22, "exceeded": false },
+      { "value": 21, "exceeded": false },
       { "value": 20, "exceeded": true },
     ]},
   {
@@ -18950,6 +19146,18 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerGiveoutController", "reportPath": "OzonOrdersWeb_PartnerGiveoutController.html", "methodName": "Get()", "methodShortName": "Get()", "fileIndex": 0, "line": 128,
+    "metrics": [
+      { "value": 18, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Api.Partner.PartnerReturnsController", "reportPath": "OzonOrdersWeb_PartnerReturnsController.html", "methodName": "CheckPhotoAccessAsync()", "methodShortName": "CheckPhotoAccessAsync()", "fileIndex": 0, "line": 346,
+    "metrics": [
+      { "value": 18, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
     "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Areas.Admin.Services.DataScopeFilterSummaryService", "reportPath": "OzonOrdersWeb_DataScopeFilterSummaryService.html", "methodName": "UnwrapParens(System.String)", "methodShortName": "UnwrapParens(...)", "fileIndex": 0, "line": 326,
     "metrics": [
       { "value": 18, "exceeded": false },
@@ -19016,19 +19224,19 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetScheduleText(System.String,System.String)", "methodShortName": "GetScheduleText(...)", "fileIndex": 0, "line": 48,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetScheduleText(System.String,System.String)", "methodShortName": "GetScheduleText(...)", "fileIndex": 0, "line": 96,
     "metrics": [
       { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetArmtekSummaryAsync()", "methodShortName": "GetArmtekSummaryAsync()", "fileIndex": 0, "line": 60,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetArmtekSummaryAsync()", "methodShortName": "GetArmtekSummaryAsync()", "fileIndex": 0, "line": 108,
     "metrics": [
       { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetSviatSummaryAsync()", "methodShortName": "GetSviatSummaryAsync()", "fileIndex": 0, "line": 96,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.ArmtekEtp.SettlementSuppliersOverview", "reportPath": "OzonOrdersWeb_SettlementSuppliersOverview.html", "methodName": "GetSviatSummaryAsync()", "methodShortName": "GetSviatSummaryAsync()", "fileIndex": 0, "line": 145,
     "metrics": [
       { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
@@ -19040,7 +19248,13 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "TextValue(OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem)", "methodShortName": "TextValue(...)", "fileIndex": 0, "line": 276,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Orders.Grid.AgGridRequestMapper", "reportPath": "OzonOrdersWeb_AgGridRequestMapper.html", "methodName": "TextValue(OzonOrdersWeb.WebServices.Orders.Grid.AgGridFilterModelItem)", "methodShortName": "TextValue(...)", "fileIndex": 0, "line": 277,
+    "metrics": [
+      { "value": 18, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Partners.PartnerShelfStockService", "reportPath": "OzonOrdersWeb_PartnerShelfStockService.html", "methodName": "ScopeAsync()", "methodShortName": "ScopeAsync()", "fileIndex": 0, "line": 53,
     "metrics": [
       { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
@@ -19262,7 +19476,13 @@ var riskHotspots = [
       { "value": 18, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "MatchesGlobalSearch(OzonDomains.Models.Order,System.String)", "methodShortName": "MatchesGlobalSearch(...)", "fileIndex": 0, "line": 537,
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "HasElasticsearchExactFilterCriteria(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "HasElasticsearchExactFilterCriteria(...)", "fileIndex": 0, "line": 252,
+    "metrics": [
+      { "value": 18, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "MatchesGlobalSearch(OzonDomains.Models.Order,System.String)", "methodShortName": "MatchesGlobalSearch(...)", "fileIndex": 0, "line": 538,
     "metrics": [
       { "value": 19, "exceeded": false },
       { "value": 18, "exceeded": true },
@@ -19293,6 +19513,12 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.OneCOzonSyncServices.Formulas.OneCOzonExpression", "reportPath": "Services_OneCOzonExpression.html", "methodName": "Eval(System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Decimal\u003E,System.Collections.Generic.List\u00601\u003CServices.OneCOzonSyncServices.Formulas.OneCOzonExpressionStep\u003E)", "methodShortName": "Eval(...)", "fileIndex": 0, "line": 401,
+    "metrics": [
+      { "value": 18, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "reportPath": "Services_OneCOzonSyncRunner.html", "methodName": "FinishAsync()", "methodShortName": "FinishAsync()", "fileIndex": 0, "line": 940,
     "metrics": [
       { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
@@ -19343,6 +19569,12 @@ var riskHotspots = [
     "assembly": "Services", "class": "Services.TransactionCommentAi.TransactionCommentAiPromptBuilder", "reportPath": "Services_TransactionCommentAiPromptBuilder.html", "methodName": "AppendOneC(System.Text.StringBuilder,Services.TransactionCommentAi.TransactionCommentAiOneCSummary)", "methodShortName": "AppendOneC(...)", "fileIndex": 0, "line": 120,
     "metrics": [
       { "value": 22, "exceeded": false },
+      { "value": 18, "exceeded": true },
+    ]},
+  {
+    "assembly": "Services", "class": "Services.WaybillServices.WaybillInputValidation", "reportPath": "Services_WaybillInputValidation.html", "methodName": "DetectImageType(System.ReadOnlySpan\u00601\u003CSystem.Byte\u003E)", "methodShortName": "DetectImageType(...)", "fileIndex": 0, "line": 17,
+    "metrics": [
+      { "value": 18, "exceeded": false },
       { "value": 18, "exceeded": true },
     ]},
   {
@@ -19412,7 +19644,7 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "reportPath": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "methodName": "ReadRequestPayloadAsync()", "methodShortName": "ReadRequestPayloadAsync()", "fileIndex": 0, "line": 348,
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.Observability.RequestObservabilityMiddleware", "reportPath": "OzonOrdersWeb_RequestObservabilityMiddleware.html", "methodName": "ReadRequestPayloadAsync()", "methodShortName": "ReadRequestPayloadAsync()", "fileIndex": 0, "line": 361,
     "metrics": [
       { "value": 16, "exceeded": false },
       { "value": 16, "exceeded": true },
@@ -19508,6 +19740,12 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
+    "assembly": "OzonOrdersWeb", "class": "OzonOrdersWeb.WebServices.Waybills.WaybillSaveService", "reportPath": "OzonOrdersWeb_WaybillSaveService.html", "methodName": "ReadString(System.Text.Json.JsonElement,System.String,System.Int32)", "methodShortName": "ReadString(...)", "fileIndex": 0, "line": 153,
+    "metrics": [
+      { "value": 16, "exceeded": false },
+      { "value": 16, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.AiAssistant.AiAssistantResponseGuard", "reportPath": "Services_AiAssistantResponseGuard.html", "methodName": "IgnoresDbFacts(System.String,System.Collections.Generic.IReadOnlyList\u00601\u003CServices.ApiServices.OpenRouterApi.Models.OrderSummaryDto\u003E,System.String)", "methodShortName": "IgnoresDbFacts(...)", "fileIndex": 0, "line": 41,
     "metrics": [
       { "value": 16, "exceeded": false },
@@ -19580,6 +19818,12 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
+    "assembly": "Services", "class": "Services.ApiServices.OzonApi.OzonApiDataManager", "reportPath": "Services_OzonApiDataManager.html", "methodName": "GetProductStocks()", "methodShortName": "GetProductStocks()", "fileIndex": 0, "line": 1109,
+    "metrics": [
+      { "value": 17, "exceeded": false },
+      { "value": 16, "exceeded": true },
+    ]},
+  {
     "assembly": "Services", "class": "Services.ApiServices.OzonApi.PackageLabelPollingHelper", "reportPath": "Services_PackageLabelPollingHelper.html", "methodName": "PollTasksParallelForFileUrlsAsync()", "methodShortName": "PollTasksParallelForFileUrlsAsync()", "fileIndex": 0, "line": 84,
     "metrics": [
       { "value": 16, "exceeded": false },
@@ -19634,12 +19878,6 @@ var riskHotspots = [
       { "value": 16, "exceeded": true },
     ]},
   {
-    "assembly": "Services", "class": "Services.FiltersServices.DataFilterManagers.OrderDataFilterManager", "reportPath": "Services_OrderDataFilterManager.html", "methodName": "HasElasticsearchExactFilterCriteria(OServices.FiltersServices.FilterModels.OrderFilterModel)", "methodShortName": "HasElasticsearchExactFilterCriteria(...)", "fileIndex": 0, "line": 252,
-    "metrics": [
-      { "value": 16, "exceeded": false },
-      { "value": 16, "exceeded": true },
-    ]},
-  {
     "assembly": "Services", "class": "Services.LabelServices.LabelExistenceService", "reportPath": "Services_LabelExistenceService.html", "methodName": "LoadFolderIndexAsync()", "methodShortName": "LoadFolderIndexAsync()", "fileIndex": 0, "line": 120,
     "metrics": [
       { "value": 17, "exceeded": false },
@@ -19665,12 +19903,6 @@ var riskHotspots = [
     ]},
   {
     "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "reportPath": "Services_OneCOzonSyncRunner.html", "methodName": "ApplyAsync()", "methodShortName": "ApplyAsync()", "fileIndex": 0, "line": 766,
-    "metrics": [
-      { "value": 16, "exceeded": false },
-      { "value": 16, "exceeded": true },
-    ]},
-  {
-    "assembly": "Services", "class": "Services.OneCOzonSyncServices.OneCOzonSyncRunner", "reportPath": "Services_OneCOzonSyncRunner.html", "methodName": "FinishAsync()", "methodShortName": "FinishAsync()", "fileIndex": 0, "line": 940,
     "metrics": [
       { "value": 16, "exceeded": false },
       { "value": 16, "exceeded": true },
