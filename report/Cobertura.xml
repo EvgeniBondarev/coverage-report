@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
-<coverage line-rate="0.08230510503477305" branch-rate="0.3160972542443932" lines-covered="63256" lines-valid="768555" branches-covered="30162" branches-valid="95420" complexity="110971" version="0" timestamp="1796153021">
+<coverage line-rate="0.08230380389171887" branch-rate="0.3160972542443932" lines-covered="63255" lines-valid="768555" branches-covered="30162" branches-valid="95420" complexity="110971" version="0" timestamp="1796258582">
   <sources>
     <source>/home/runner/work/Studio2Prod/Studio2Prod/</source>
   </sources>
@@ -65348,10 +65348,10 @@
               <lines>
                 <line number="34" hits="27" branch="false" />
                 <line number="35" hits="27" branch="false" />
-                <line number="36" hits="19" branch="false" />
-                <line number="37" hits="19" branch="false" />
+                <line number="36" hits="20" branch="false" />
+                <line number="37" hits="20" branch="false" />
                 <line number="38" hits="27" branch="false" />
-                <line number="39" hits="38" branch="true" condition-coverage="100% (2/2)" />
+                <line number="39" hits="40" branch="true" condition-coverage="100% (2/2)" />
                 <line number="40" hits="27" branch="false" />
                 <line number="44" hits="27" branch="false" />
                 <line number="46" hits="1" branch="false" />
@@ -65369,10 +65369,10 @@
             <line number="29" hits="2" branch="false" />
             <line number="34" hits="27" branch="false" />
             <line number="35" hits="27" branch="false" />
-            <line number="36" hits="19" branch="false" />
-            <line number="37" hits="19" branch="false" />
+            <line number="36" hits="20" branch="false" />
+            <line number="37" hits="20" branch="false" />
             <line number="38" hits="27" branch="false" />
-            <line number="39" hits="38" branch="true" condition-coverage="100% (2/2)" />
+            <line number="39" hits="40" branch="true" condition-coverage="100% (2/2)" />
             <line number="40" hits="27" branch="false" />
             <line number="44" hits="27" branch="false" />
             <line number="46" hits="1" branch="false" />
@@ -1461741,7 +1461741,7 @@
         </class>
       </classes>
     </package>
-    <package name="Services" line-rate="0.5311214351683412" branch-rate="0.4667653554007814" complexity="48159">
+    <package name="Services" line-rate="0.5311074417172763" branch-rate="0.4667653554007814" complexity="48159">
       <classes>
         <class name="AppRepository.ApiServices.OzonApi.Filters.Chat" filename="/home/runner/work/Studio2Prod/Studio2Prod/AppRepository/ApiServices/OzonApi/Filters/Chat.cs" line-rate="0" branch-rate="1" complexity="4">
           <methods>
@@ -1522583,9 +1522583,9 @@
                 <line number="246" hits="23" branch="false" />
                 <line number="247" hits="23" branch="false" />
                 <line number="249" hits="23" branch="false" />
-                <line number="251" hits="44" branch="true" condition-coverage="100% (4/4)" />
-                <line number="252" hits="44" branch="false" />
-                <line number="254" hits="21" branch="false" />
+                <line number="251" hits="29" branch="true" condition-coverage="100% (4/4)" />
+                <line number="252" hits="29" branch="false" />
+                <line number="254" hits="6" branch="false" />
                 <line number="257" hits="23" branch="true" condition-coverage="100% (2/2)" />
                 <line number="259" hits="2" branch="false" />
                 <line number="262" hits="23" branch="false" />
@@ -1522871,9 +1522871,9 @@
             <line number="246" hits="23" branch="false" />
             <line number="247" hits="23" branch="false" />
             <line number="249" hits="23" branch="false" />
-            <line number="251" hits="44" branch="true" condition-coverage="100% (4/4)" />
-            <line number="252" hits="44" branch="false" />
-            <line number="254" hits="21" branch="false" />
+            <line number="251" hits="29" branch="true" condition-coverage="100% (4/4)" />
+            <line number="252" hits="29" branch="false" />
+            <line number="254" hits="6" branch="false" />
             <line number="257" hits="23" branch="true" condition-coverage="100% (2/2)" />
             <line number="259" hits="2" branch="false" />
             <line number="262" hits="23" branch="false" />
@@ -1609425,7 +1609425,7 @@
             <line number="224" hits="0" branch="false" />
           </lines>
         </class>
-        <class name="Services.SignalRServices.NotificationService" filename="/home/runner/work/Studio2Prod/Studio2Prod/AppRepository/SignalRServices/NotificationService.cs" line-rate="0.5217391304347826" branch-rate="0.5" complexity="6">
+        <class name="Services.SignalRServices.NotificationService" filename="/home/runner/work/Studio2Prod/Studio2Prod/AppRepository/SignalRServices/NotificationService.cs" line-rate="0.4782608695652174" branch-rate="0.5" complexity="6">
           <methods>
             <method name="Initialize" signature="(Microsoft.AspNetCore.SignalR.IHubContext`1&lt;Services.SignalRServices.NotificationHub&gt;)" line-rate="1" branch-rate="1" complexity="1">
               <lines>
@@ -1609441,12 +1609441,12 @@
                 <line number="21" hits="0" branch="false" />
               </lines>
             </method>
-            <method name="NotifyAsync" signature="()" line-rate="1" branch-rate="1" complexity="1">
+            <method name="NotifyAsync" signature="()" line-rate="0.8" branch-rate="1" complexity="1">
               <lines>
                 <line number="25" hits="14" branch="false" />
-                <line number="26" hits="2" branch="false" />
-                <line number="28" hits="12" branch="false" />
-                <line number="29" hits="12" branch="false" />
+                <line number="26" hits="0" branch="false" />
+                <line number="28" hits="14" branch="false" />
+                <line number="29" hits="14" branch="false" />
                 <line number="30" hits="1" branch="false" />
               </lines>
             </method>
@@ -1609479,9 +1609479,9 @@
             <line number="20" hits="0" branch="false" />
             <line number="21" hits="0" branch="false" />
             <line number="25" hits="14" branch="false" />
-            <line number="26" hits="2" branch="false" />
-            <line number="28" hits="12" branch="false" />
-            <line number="29" hits="12" branch="false" />
+            <line number="26" hits="0" branch="false" />
+            <line number="28" hits="14" branch="false" />
+            <line number="29" hits="14" branch="false" />
             <line number="30" hits="1" branch="false" />
             <line number="34" hits="305" branch="false" />
             <line number="35" hits="0" branch="false" />

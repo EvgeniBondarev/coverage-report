@@ -3,15 +3,15 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/01/2026 - 19:23:44 |
-| Coverage date: | 12/01/2026 - 19:13:53 - 12/01/2026 - 19:23:15 |
+| Generated on: | 12/03/2026 - 00:43:03 |
+| Coverage date: | 12/03/2026 - 00:28:55 - 12/03/2026 - 00:42:34 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
 | Classes: | 3352 |
 | Files: | 2243 |
-| **Line coverage:** | 8.2% (63256 of 768555) |
-| Covered lines: | 63256 |
-| Uncovered lines: | 705299 |
+| **Line coverage:** | 8.2% (63255 of 768555) |
+| Covered lines: | 63255 |
+| Uncovered lines: | 705300 |
 | Coverable lines: | 768555 |
 | Total lines: | 955238 |
 | **Branch coverage:** | 31.6% (30162 of 95420) |
@@ -3231,7 +3231,7 @@
 |Services.SearchServices.OrderSearch.OrderSearchSyncService|88.6%|79.4%|
 |Services.SignalRServices.JobProgressHub|0%|0%|
 |Services.SignalRServices.NotificationHub|0%|0%|
-|Services.SignalRServices.NotificationService|52.1%|50%|
+|Services.SignalRServices.NotificationService|47.8%|50%|
 |Services.SignalRServices.OrderHistoryHub|0%|0%|
 |Services.SignalRServices.UserSessionInfo|0%||
 |Services.StockSyncServices.GoogleServiceAccountOptions|100%||
