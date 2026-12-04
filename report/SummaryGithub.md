@@ -3,20 +3,20 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/03/2026 - 00:43:03 |
-| Coverage date: | 12/03/2026 - 00:28:55 - 12/03/2026 - 00:42:34 |
+| Generated on: | 12/04/2026 - 03:31:27 |
+| Coverage date: | 12/04/2026 - 03:22:28 - 12/04/2026 - 03:31:01 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
-| Classes: | 3352 |
-| Files: | 2243 |
-| **Line coverage:** | 8.2% (63255 of 768555) |
-| Covered lines: | 63255 |
-| Uncovered lines: | 705300 |
-| Coverable lines: | 768555 |
-| Total lines: | 955238 |
-| **Branch coverage:** | 31.6% (30162 of 95420) |
-| Covered branches: | 30162 |
-| Total branches: | 95420 |
+| Classes: | 3373 |
+| Files: | 2252 |
+| **Line coverage:** | 8.2% (63331 of 768998) |
+| Covered lines: | 63331 |
+| Uncovered lines: | 705667 |
+| Coverable lines: | 768998 |
+| Total lines: | 956001 |
+| **Branch coverage:** | 31.5% (30206 of 95616) |
+| Covered branches: | 30206 |
+| Total branches: | 95616 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
 </details>
@@ -290,7 +290,7 @@
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonOrdersWeb**|**26.8%**|**19.4%**|
+|**OzonOrdersWeb**|**26.8%**|**19.5%**|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views__ViewStart|0%||
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Details|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Index|0%|0%|
@@ -606,6 +606,7 @@
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionJobs_ExecutionDe<br/>tails|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionJobs_Executions|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionJobs_Index|0%|0%|
+|AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionJournalGrid_Inde<br/>x|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionsGrid_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionTimeTrackingRepo<br/>rt_Index|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Studio2_Views_TransactionTypeSettings_Edi<br/>t|0%|0%|
@@ -699,6 +700,9 @@
 |OzonOrdersWeb.Api.Partner.PartnerShelfReservation|75%||
 |OzonOrdersWeb.Api.Partner.SetCountriesBody|0%||
 |OzonOrdersWeb.Api.Partner.SetExemplarsBody|0%||
+|OzonOrdersWeb.Api.SaturnReturnsApiKeyFilter|96%|91.6%|
+|OzonOrdersWeb.Api.SaturnReturnsController|0%|0%|
+|OzonOrdersWeb.Api.SaturnReturnsOptions|100%||
 |OzonOrdersWeb.Api.WaybillForm|0%||
 |OzonOrdersWeb.Api.WaybillsBotApiController|0%|0%|
 |OzonOrdersWeb.Areas.Admin.Controllers.AdminAreaControllerBase|0%|0%|
@@ -973,6 +977,7 @@
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionGridPreviewBody|0%||
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobManagementController|31.1%|5.8%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJobsController|0%|0%|
+|OzonOrdersWeb.Areas.Studio2.Controllers.TransactionJournalGridController|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.AcceptedToWarehouseTra<br/>nsactionController|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.CancelledTransactionCo<br/>ntroller|0%|0%|
 |OzonOrdersWeb.Areas.Studio2.Controllers.Transactions.CustomerReturnTransact<br/>ionController|0%|0%|
@@ -1500,12 +1505,18 @@
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshResult|100%||
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridStatusRefreshService|95%|75%|
 |OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserContext|100%||
-|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService|92.9%|78.1%|
+|OzonOrdersWeb.WebServices.Orders.Grid.OrdersGridUserSettingsService|93.5%|77.7%|
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductAnalogsDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardAnalogDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardBrandDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardCharacteristicDto|0%||
 |OzonOrdersWeb.WebServices.Orders.Grid.ProductCardDto|0%||
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalExport|100%|76.6%|
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalGroup|0%||
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalQuery|90%|80%|
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalRequest|0%||
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalResult|0%||
+|OzonOrdersWeb.WebServices.Orders.Grid.TransactionJournalService|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.OrderControlCandidateStatusSynchronizer|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.OrderCreateFormService|0%|0%|
 |OzonOrdersWeb.WebServices.Orders.OrderDataScopeIdFilterService|0%|0%|
@@ -1903,11 +1914,11 @@
 |OzonRepositories.Utils.TransactionHelper|83.6%|75%|
 
 </details>
-<details><summary>Services - 53.1%</summary>
+<details><summary>Services - 52.9%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Services**|**53.1%**|**46.6%**|
+|**Services**|**52.9%**|**46.6%**|
 |AppRepository.ApiServices.OzonApi.Filters.Chat|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatFilter|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatHistoryRequest|0%||
@@ -3207,6 +3218,16 @@
 |Services.ProducerAliases.ProducerBrandAliasMap|100%|100%|
 |Services.ProducerAliases.ProducerBrandAliasService|100%|100%|
 |Services.ReleasServices.ReleaseManager.ReleaseManager|0%|0%|
+|Services.SaturnReturns.SaturnOneCPostingDto|0%||
+|Services.SaturnReturns.SaturnOrderDto|0%||
+|Services.SaturnReturns.SaturnReturnDetailDto|0%||
+|Services.SaturnReturns.SaturnReturnListItemDto|0%||
+|Services.SaturnReturns.SaturnReturnsListQuery|0%||
+|Services.SaturnReturns.SaturnReturnsListResponse|0%||
+|Services.SaturnReturns.SaturnReturnsQueryService|0%|0%|
+|Services.SaturnReturns.SaturnSupplierDto|0%||
+|Services.SaturnReturns.SaturnTransactionDto|0%||
+|Services.SaturnReturns.SaturnWaybillDto|0%||
 |Services.SearchServices.OrderSearch.OrderChangeNotifier|0%|0%|
 |Services.SearchServices.OrderSearch.OrderElasticsearchService|24.3%|15.5%|
 |Services.SearchServices.OrderSearch.OrderSearchDiagnosticsService|100%|97.6%|
@@ -3231,7 +3252,7 @@
 |Services.SearchServices.OrderSearch.OrderSearchSyncService|88.6%|79.4%|
 |Services.SignalRServices.JobProgressHub|0%|0%|
 |Services.SignalRServices.NotificationHub|0%|0%|
-|Services.SignalRServices.NotificationService|47.8%|50%|
+|Services.SignalRServices.NotificationService|39.1%|0%|
 |Services.SignalRServices.OrderHistoryHub|0%|0%|
 |Services.SignalRServices.UserSessionInfo|0%||
 |Services.StockSyncServices.GoogleServiceAccountOptions|100%||
@@ -3316,7 +3337,7 @@
 |Services.TransactionUtilsServices.WarehouseMappingSupplierResolver|100%|80.7%|
 |Services.WaybillServices.WaybillInputValidation|96.1%|94.4%|
 |Services.YandexServices.YandexOrderStatusSyncResult|100%||
-|Services.YandexServices.YandexOrderStatusSyncService|97.9%|80.9%|
+|Services.YandexServices.YandexOrderStatusSyncService|97.8%|80.9%|
 |ShippedToSellerPdfBuilder|0%|0%|
 |SlqStudio.Application.Services.AppSettingsServices.AppSettingsBuilder|0%|0%|
 |SlqStudio.Application.Services.AppSettingsServices.AppSettingsService|0%||
