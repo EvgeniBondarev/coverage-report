@@ -3,20 +3,20 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/04/2026 - 03:31:27 |
-| Coverage date: | 12/04/2026 - 03:22:28 - 12/04/2026 - 03:31:01 |
+| Generated on: | 12/05/2026 - 11:00:14 |
+| Coverage date: | 12/05/2026 - 10:48:32 - 12/05/2026 - 10:59:46 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
-| Classes: | 3373 |
-| Files: | 2252 |
-| **Line coverage:** | 8.2% (63331 of 768998) |
-| Covered lines: | 63331 |
-| Uncovered lines: | 705667 |
-| Coverable lines: | 768998 |
-| Total lines: | 956001 |
-| **Branch coverage:** | 31.5% (30206 of 95616) |
-| Covered branches: | 30206 |
-| Total branches: | 95616 |
+| Classes: | 3375 |
+| Files: | 2254 |
+| **Line coverage:** | 8.2% (63346 of 769054) |
+| Covered lines: | 63346 |
+| Uncovered lines: | 705708 |
+| Coverable lines: | 769054 |
+| Total lines: | 956165 |
+| **Branch coverage:** | 31.5% (30216 of 95670) |
+| Covered branches: | 30216 |
+| Total branches: | 95670 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
 </details>
@@ -670,6 +670,7 @@
 |OzonOrdersWeb.Api.OzonHandoverPartnersController|100%|90%|
 |OzonOrdersWeb.Api.OzonHandoverPartnersResponse|100%||
 |OzonOrdersWeb.Api.OzonReturnDecisionStatusController|23.8%|0%|
+|OzonOrdersWeb.Api.OzonReturnPhotosController|100%|83.3%|
 |OzonOrdersWeb.Api.OzonReturnReviewNoticeController|78.5%|71.6%|
 |OzonOrdersWeb.Api.OzonShelfWarehouseStockController|0%|0%|
 |OzonOrdersWeb.Api.Partner.PartnerAuthController|0%|0%|
@@ -1914,11 +1915,11 @@
 |OzonRepositories.Utils.TransactionHelper|83.6%|75%|
 
 </details>
-<details><summary>Services - 52.9%</summary>
+<details><summary>Services - 52.8%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**Services**|**52.9%**|**46.6%**|
+|**Services**|**52.8%**|**46.5%**|
 |AppRepository.ApiServices.OzonApi.Filters.Chat|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatFilter|0%||
 |AppRepository.ApiServices.OzonApi.Filters.ChatHistoryRequest|0%||
@@ -2930,6 +2931,7 @@
 |Services.HangfireService.HangfireQueueRepair|1.8%|0%|
 |Services.HangfireService.HangfireSchedulerWatchdogAnalyzer|100%|100%|
 |Services.HangfireService.HangfireSchedulerWatchdogStorage|0%|0%|
+|Services.HangfireService.HangfireSchemaFixes|0%|0%|
 |Services.HangfireService.HangfireService|0%|0%|
 |Services.HangfireService.HangfireStorageConnection|0%||
 |Services.HangfireService.HangfireWatchdogObservation|100%||
