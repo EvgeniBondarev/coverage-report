@@ -3,19 +3,19 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/05/2026 - 11:00:14 |
-| Coverage date: | 12/05/2026 - 10:48:32 - 12/05/2026 - 10:59:46 |
+| Generated on: | 12/06/2026 - 10:36:00 |
+| Coverage date: | 12/06/2026 - 10:25:53 - 12/06/2026 - 10:35:33 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
 | Classes: | 3375 |
 | Files: | 2254 |
-| **Line coverage:** | 8.2% (63346 of 769054) |
-| Covered lines: | 63346 |
-| Uncovered lines: | 705708 |
+| **Line coverage:** | 8.2% (63349 of 769054) |
+| Covered lines: | 63349 |
+| Uncovered lines: | 705705 |
 | Coverable lines: | 769054 |
 | Total lines: | 956165 |
-| **Branch coverage:** | 31.5% (30216 of 95670) |
-| Covered branches: | 30216 |
+| **Branch coverage:** | 31.5% (30217 of 95670) |
+| Covered branches: | 30217 |
 | Total branches: | 95670 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
@@ -3254,7 +3254,7 @@
 |Services.SearchServices.OrderSearch.OrderSearchSyncService|88.6%|79.4%|
 |Services.SignalRServices.JobProgressHub|0%|0%|
 |Services.SignalRServices.NotificationHub|0%|0%|
-|Services.SignalRServices.NotificationService|39.1%|0%|
+|Services.SignalRServices.NotificationService|52.1%|50%|
 |Services.SignalRServices.OrderHistoryHub|0%|0%|
 |Services.SignalRServices.UserSessionInfo|0%||
 |Services.StockSyncServices.GoogleServiceAccountOptions|100%||
