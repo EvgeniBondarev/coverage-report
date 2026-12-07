@@ -3,20 +3,20 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/06/2026 - 10:36:00 |
-| Coverage date: | 12/06/2026 - 10:25:53 - 12/06/2026 - 10:35:33 |
+| Generated on: | 12/07/2026 - 11:43:04 |
+| Coverage date: | 12/07/2026 - 11:30:13 - 12/07/2026 - 11:42:35 |
 | Parser: | MultiReport (2x Cobertura) |
 | Assemblies: | 5 |
-| Classes: | 3375 |
+| Classes: | 3378 |
 | Files: | 2254 |
-| **Line coverage:** | 8.2% (63349 of 769054) |
-| Covered lines: | 63349 |
-| Uncovered lines: | 705705 |
-| Coverable lines: | 769054 |
-| Total lines: | 956165 |
-| **Branch coverage:** | 31.5% (30217 of 95670) |
-| Covered branches: | 30217 |
-| Total branches: | 95670 |
+| **Line coverage:** | 8.2% (63391 of 769136) |
+| Covered lines: | 63391 |
+| Uncovered lines: | 705745 |
+| Coverable lines: | 769136 |
+| Total lines: | 956358 |
+| **Branch coverage:** | 31.6% (30265 of 95744) |
+| Covered branches: | 30265 |
+| Total branches: | 95744 |
 | **Method coverage:** | [Feature is only available for sponsors](https://reportgenerator.io/pro) |
 
 </details>
@@ -286,11 +286,11 @@
 |System.Text.RegularExpressions.Generated.<RegexGenerator_g>FD1EB2003989FAC7<br/>9BE6464720841C72544341B3094C7BE296B61D2524CC4E18A__NumericTag_0|79.6%|70.5%|
 
 </details>
-<details><summary>OzonOrdersWeb - 26.8%</summary>
+<details><summary>OzonOrdersWeb - 26.9%</summary>
 
 |**Name**|**Line**|**Branch**|
 |:---|---:|---:|
-|**OzonOrdersWeb**|**26.8%**|**19.5%**|
+|**OzonOrdersWeb**|**26.9%**|**19.6%**|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views__ViewStart|0%||
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Details|0%|0%|
 |AspNetCoreGeneratedDocument.Areas_Admin_Views_AuditLog_Index|0%|0%|
@@ -1559,7 +1559,7 @@
 |OzonOrdersWeb.WebServices.Partners.PartnerGridRow|41.6%||
 |OzonOrdersWeb.WebServices.Partners.PartnerGridRows|82.7%|64.2%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOneCWarehouses|100%|90%|
-|OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService|24.4%|18.7%|
+|OzonOrdersWeb.WebServices.Partners.PartnerOrderActionsService|32.4%|46%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOrderStatusService|85.3%|64.2%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOzonAssembly|0%|0%|
 |OzonOrdersWeb.WebServices.Partners.PartnerOzonAssemblyResult|100%||
@@ -1568,6 +1568,9 @@
 |OzonOrdersWeb.WebServices.Partners.PartnerShelfReturnService|86.5%|70.1%|
 |OzonOrdersWeb.WebServices.Partners.PartnerShelfStockService|98.7%|82.6%|
 |OzonOrdersWeb.WebServices.Partners.PartnerShipRequirements|0%||
+|OzonOrdersWeb.WebServices.Partners.PartnerShipTariff|75%||
+|OzonOrdersWeb.WebServices.Partners.PartnerShipTariffScheduleStep|85.7%||
+|OzonOrdersWeb.WebServices.Partners.PartnerShipTariffStep|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerStatusChange|100%||
 |OzonOrdersWeb.WebServices.Partners.PartnerStatusNotifier|0%|0%|
 |OzonOrdersWeb.WebServices.Sidebar.NavigationPageRow|58.3%||
@@ -2569,7 +2572,7 @@
 |Services.ApiServices.OzonApi.Filters.WarehouseStockReportRequest|0%||
 |Services.ApiServices.OzonApi.GenerationRequest|0%||
 |Services.ApiServices.OzonApi.OzonApiClient|64.1%|61.2%|
-|Services.ApiServices.OzonApi.OzonApiDataManager|22.2%|11.3%|
+|Services.ApiServices.OzonApi.OzonApiDataManager|21.7%|10.8%|
 |Services.ApiServices.OzonApi.OzonCancelExecutionResult|0%||
 |Services.ApiServices.OzonApi.OzonCancelFormRequest|100%||
 |Services.ApiServices.OzonApi.OzonCancelReasonOption|66.6%||
@@ -3254,7 +3257,7 @@
 |Services.SearchServices.OrderSearch.OrderSearchSyncService|88.6%|79.4%|
 |Services.SignalRServices.JobProgressHub|0%|0%|
 |Services.SignalRServices.NotificationHub|0%|0%|
-|Services.SignalRServices.NotificationService|52.1%|50%|
+|Services.SignalRServices.NotificationService|47.8%|50%|
 |Services.SignalRServices.OrderHistoryHub|0%|0%|
 |Services.SignalRServices.UserSessionInfo|0%||
 |Services.StockSyncServices.GoogleServiceAccountOptions|100%||
